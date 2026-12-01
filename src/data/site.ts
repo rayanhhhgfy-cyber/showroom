@@ -104,7 +104,7 @@ export const ABOUT = {
     ["Speaks", "Arabic · English", "أتكلم", "العربية · الإنجليزية"],
     ["Currently", "Grade 10", "حالياً", "الصف العاشر"],
   ],
-  tools: ["Next.js", "React", "TypeScript", "Node.js", "Roblox Studio", "Figma"],
+  tools: ["Next.js", "React", "React Native", "TypeScript", "Node.js", "Roblox Studio", "Figma"],
 };
 
 /** what he does: one colour tile each */
