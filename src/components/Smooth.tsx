@@ -3,8 +3,10 @@ import { useEffect, useState } from "react";
 import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { SITE } from "@/data/site";
 import { Brand, Menu } from "@/components/Menu";
+import { LangToggle } from "@/components/LangToggle";
+import { pick, useLang } from "@/i18n";
+import { SITE } from "@/data/site";
 /** Smooth scrolling (Lenis) kept in step with ScrollTrigger; off for reduced motion. */
 export function Smooth() {
   useEffect(() => {
@@ -30,6 +32,7 @@ export function Smooth() {
 }
 /** A slim pill nav that appears once the hero has scrolled away. */
 export function FixedNav() {
+  const { lang } = useLang();
   const [on, setOn] = useState(false);
   useEffect(() => {
     const f = () => setOn(scrollY > innerHeight * 0.85);
@@ -40,7 +43,8 @@ export function FixedNav() {
     <nav className={`pill-nav${on ? " on" : ""}`} aria-label="Sections" aria-hidden={!on}>
       <Brand tab={on ? 0 : -1} />
       <Menu tab={on ? 0 : -1} />
-      <a className="pn-talk" href="#contact" tabIndex={on ? 0 : -1}>{SITE.talk} ↗</a>
+      <LangToggle />
+      <a className="pn-talk" href="#contact" tabIndex={on ? 0 : -1}>{pick(lang, SITE.talk, SITE.talkAr)} ↗</a>
     </nav>
   );
 }

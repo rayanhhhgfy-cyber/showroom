@@ -1,30 +1,46 @@
 /**
  * Everything you'd change lives here: who he is, the words, and the crowd of coloured cursors that builds the
  * hero when the page opens. Colours are in globals.css (--c1 … --c6).
+ * Every user-facing string has its Arabic next to it (`…Ar`); components pick the side with `pick(lang, en, ar)`.
+ * Proper names (project names, client names, team first names, tool names, the email address) stay as they are.
  */
 export const SITE = {
   logo: "rayyan.dev",
   title: "Rayyan Aljamal — full-stack developer building websites, apps and games",
   description: "Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.",
-  nav: ["Work", "About", "Services", "Contact"],
+  /** the nav links: `id` is the section anchor, `en`/`ar` the label */
+  nav: [
+    { id: "work", en: "Work", ar: "الأعمال" },
+    { id: "about", en: "About", ar: "عنّي" },
+    { id: "services", en: "Services", ar: "الخدمات" },
+    { id: "contact", en: "Contact", ar: "تواصل" },
+  ],
   talk: "Say hello",
+  talkAr: "قل مرحباً",
   /** his name: the first name is set huge behind him, the full name in the hello line */
   first: "Rayyan",
+  firstAr: "ريان",
   name: "Rayyan Aljamal",
+  nameAr: "ريان الجمل",
   hello: "Hi, I'm Rayyan",
+  helloAr: "مرحباً، أنا ريان",
   /** the line under the hello; [brackets] put a word in a colour block, {braces} give it a highlighter mark */
   line: ["I build [websites]", "people {love to use.}"],
+  lineAr: ["أبني [مواقع]", "{يحبها} الناس."],
   intro: "Full-stack developer from Jordan, building websites, web apps and games for clients worldwide. From the first idea to the live link — fast, modern, and in Arabic and English.",
-  primary: { label: "See my work", href: "#work" },
-  secondary: { label: "About me", href: "#about" },
+  introAr: "مطوّر متكامل من الأردن، أبني المواقع والتطبيقات والألعاب لعملاء حول العالم. من الفكرة الأولى إلى الرابط المباشر — بسرعة، وبشكل عصري، وبالعربية والإنجليزية.",
+  primary: { label: "See my work", labelAr: "شاهد أعمالي", href: "#work" },
+  secondary: { label: "About me", labelAr: "عنّي", href: "#about" },
   /** the comments pinned round him, like notes in a shared file (each in a cursor colour) */
   notes: ["Web apps", "Game dev", "AI tools"],
+  notesAr: ["تطبيقات ويب", "تطوير ألعاب", "أدوات ذكاء اصطناعي"],
   available: "Open for new projects",
-  /** the numbers, each counted up by a cursor */
+  availableAr: "متاح لمشاريع جديدة",
+  /** the numbers, each counted up by a cursor (Western digits in both languages) */
   stats: [
-    { value: 24, suffix: "+", label: "projects shipped" },
-    { value: 4, suffix: "", label: "years building" },
-    { value: 2, suffix: "", label: "Roblox games live" },
+    { value: 24, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
+    { value: 4, suffix: "", label: "years building", labelAr: "سنوات بناء" },
+    { value: 2, suffix: "", label: "Roblox games live", labelAr: "ألعاب روبلوكس مباشرة" },
   ],
   /**
    * His portrait: a cut-out on a transparent background (PNG or WebP), about 1024 × 1536, waist up.
@@ -32,6 +48,7 @@ export const SITE = {
    */
   portrait: "/portrait.webp",
   version: "© 2026 Rayyan Aljamal",
+  versionAr: "هذا الموقع بُني بالكامل بواسطة ريان الجمل",
   /** the people in the avatar stack (initials) */
   team: ["AA", "TA", "YA", "DJ", "MA", "RA"],
   /** how many cursors build the hero, and how many layers the status counts */
@@ -43,16 +60,36 @@ export const SITE = {
 export const CLIENTS = ["Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot"];
 
 /**
- * The work grid. `img` is a cover in public/work/ (3:2 works best; leave it empty for a colour stand-in), `tone`
- * is the colour behind it (1–6, the --c colours), `kind` the filter it sits under, `url` the live site.
+ * The work grid — all 24 projects from his showroom, in showroom order. `img` is a cover in public/work/
+ * (3:2 works best; leave it empty for a colour stand-in), `tone` is the colour behind it (1–6, the --c
+ * colours), `kind` the filter it sits under ("Web App" | "Store" | "AI"), `url` the live site.
+ * The card shows the category only — no year.
  */
 export const WORK = [
-  { id: "interview-copilot", name: "Interview Copilot", kind: "AI", what: "An Arabic AI interview coach that listens, transcribes and grades you", year: 2026, tone: 2, img: "/work/interview-copilot.jpg", url: "https://arabic-ai-interview-assistant.vercel.app" },
-  { id: "racket-lab", name: "Racket Lab", kind: "Store", what: "A padel racket store for a Jordanian shop, prices in JOD, COD across Jordan", year: 2026, tone: 1, img: "/work/racket-lab.jpg", url: "https://racket-lab-jo.com" },
-  { id: "future-thinkers", name: "Future Thinkers", kind: "Web App", what: "The club site for Jordanian students who read more and think deeper", year: 2026, tone: 6, img: "/work/future-thinkers.jpg", url: "https://f-thinkers.vercel.app" },
-  { id: "tall-order", name: "Tall Order", kind: "Store", what: "A burger bar site with booking, in English and Arabic", year: 2026, tone: 4, img: "/work/tall-order.jpg", url: "https://tall-order-burger-bar.vercel.app" },
-  { id: "tumble", name: "Tumble", kind: "Web App", what: "A coffee shop site with animation, in English and Arabic", year: 2026, tone: 5, img: "/work/tumble.jpg", url: "https://tumble-coffee-animation.vercel.app" },
-  { id: "kerb", name: "Kerb", kind: "Store", what: "A sneaker store with a loud, modern look", year: 2026, tone: 3, img: "/work/kerb.jpg", url: "https://kerb-sneaker-store.vercel.app" },
+  { id: "gathering-hub", name: "Gathering Hub", kind: "Web App", what: "21 party games for friends and family, played together on one phone", whatAr: "21 لعبة جماعية للأصدقاء والعائلة، تُلعب معاً على هاتف واحد", tone: 1, img: "/work/gathering-hub.jpg", url: "https://gatheringhub.vercel.app" },
+  { id: "konoz-bag", name: "Konoz Bag", kind: "Store", what: "An online shop for stylish, premium bags", whatAr: "متجر إلكتروني للحقائب الأنيقة والفاخرة", tone: 2, img: "/work/konoz-bag.jpg", url: "https://konoz-bag.vercel.app" },
+  { id: "quran-recitings", name: "Quran Recitations", kind: "Web App", what: "Quran memorization and review, with recitation playback and a plan", whatAr: "حفظ ومراجعة القرآن الكريم، مع تشغيل التلاوات وخطة حفظ", tone: 3, img: "/work/quran-recitings.jpg", url: "https://quran-recitings.vercel.app" },
+  { id: "un-lab", name: "UN Lab", kind: "Web App", what: "An interactive science lab: reactions, periodic table, 20 chemistry calculators", whatAr: "مختبر علوم تفاعلي: تفاعلات وجدول دوري و20 حاسبة كيميائية", tone: 4, img: "/work/un-lab.jpg", url: "https://un-lab.vercel.app" },
+  { id: "pos-rayyan", name: "POS Rayyan", kind: "Web App", what: "A point-of-sale system: sales, inventory and real-time reporting", whatAr: "نظام نقاط بيع: مبيعات ومخزون وتقارير فورية", tone: 5, img: "/work/pos-rayyan.jpg", url: "https://pos-rayyan.vercel.app" },
+  { id: "resume-creator", name: "Resume Creator", kind: "Web App", what: "A resume builder with templates, live preview and PDF export", whatAr: "أداة لإنشاء السيرة الذاتية بقوالب ومعاينة مباشرة وتصدير PDF", tone: 6, img: "/work/resume-creator.jpg", url: "https://resume-creator2.vercel.app" },
+  { id: "iq-test", name: "IQ Test", kind: "Web App", what: "Timed quizzes and logic puzzles with an instant score", whatAr: "اختبارات موقوتة وألغاز منطقية مع نتيجة فورية", tone: 1, img: "/work/iq-test.jpg", url: "https://IQ-test121.vercel.app" },
+  { id: "noda-websitebuilding", name: "Noda Website Building", kind: "Web App", what: "A website builder with a drag-and-drop interface", whatAr: "منصة لبناء المواقع بواجهة سحب وإفلات", tone: 2, img: "/work/noda-websitebuilding.jpg", url: "https://noda-websitebuilding.vercel.app" },
+  { id: "rayyanaljamal", name: "Rayyan Aljamal", kind: "Web App", what: "A bilingual personal portfolio and services site", whatAr: "موقع شخصي ثنائي اللغة لعرض الأعمال والخدمات", tone: 3, img: "/work/rayyanaljamal.jpg", url: "https://rayyanaljamal.vercel.app" },
+  { id: "karkabeh", name: "Karkabeh", kind: "Web App", what: "A demo site built to show design and functionality", whatAr: "موقع تجريبي بُني لعرض التصميم والوظائف", tone: 4, img: "/work/karkabeh.jpg", url: "https://karkabeh.vercel.app" },
+  { id: "auradirectory", name: "AuraDirectory", kind: "Web App", what: "A verified web directory and search engine for tools and sites", whatAr: "دليل ويب موثوق ومحرك بحث لاكتشاف الأدوات والمواقع", tone: 5, img: "/work/auradirectory.jpg", url: "https://auradirectory.vercel.app" },
+  { id: "qr-code-generator", name: "QR Code Generator", kind: "Web App", what: "Create, save, manage and edit custom QR codes", whatAr: "إنشاء وحفظ وإدارة وتعديل رموز QR مخصصة", tone: 6, img: "/work/qr-code-generator.jpg", url: "https://qr-code-generator-drab-theta.vercel.app" },
+  { id: "halal-currency", name: "Halal Currency", kind: "Web App", what: "Crypto prices and market caps, with a Shariah ruling for each coin", whatAr: "أسعار العملات الرقمية وقيمتها السوقية، مع الحكم الشرعي لكل عملة", tone: 1, img: "/work/halal-currency.jpg", url: "https://halal-currency.vercel.app" },
+  { id: "school-attendance", name: "School Attendance", kind: "Web App", what: "Attendance by period, timetables, and instant alerts to parents", whatAr: "حضور حسب الحصة وجداول وتنبيهات فورية لأولياء الأمور", tone: 2, img: "/work/school-attendance.jpg", url: "https://school-attendance-woad.vercel.app" },
+  { id: "racket-lab", name: "Racket Lab", kind: "Store", what: "A padel racket store for a Jordanian shop, prices in JOD, COD across Jordan", whatAr: "متجر مضارب بادل لمتجر أردني، بالدينار والدفع عند الاستلام", tone: 3, img: "/work/racket-lab.jpg", url: "https://racket-lab-jo.com" },
+  { id: "future-thinkers", name: "Future Thinkers", kind: "Web App", what: "The club site for Jordanian students who read more and think deeper", whatAr: "موقع النادي للطلاب الأردنيين الذين يقرؤون أكثر ويفكرون أعمق", tone: 4, img: "/work/future-thinkers.jpg", url: "https://f-thinkers.vercel.app" },
+  { id: "loot", name: "Loot Radar", kind: "Web App", what: "Tracks free games and giveaways across PC, PlayStation, Xbox and Switch", whatAr: "يتتبع الألعاب المجانية والعروض على PC وPlayStation وXbox وSwitch", tone: 5, img: "/work/loot.jpg", url: "https://loot-free.vercel.app" },
+  { id: "salaty", name: "Salaty Game Hall Management", kind: "Web App", what: "POS and management for billiard and PlayStation game halls, in Arabic", whatAr: "نقاط بيع وإدارة لصالات البلياردو والبلايستيشن، بالعربية", tone: 6, img: "/work/salaty.jpg", url: "https://salaty-app.vercel.app" },
+  { id: "noor", name: "NOOR Quran Recitation App", kind: "Web App", what: "Quran recitation and memorization: 114 surahs, eight reciters, prayer times", whatAr: "تلاوة وحفظ القرآن: 114 سورة وثمانية قرّاء ومواقيت صلاة", tone: 1, img: "/work/noor.jpg", url: "https://noor-two-blond.vercel.app" },
+  { id: "tall-order", name: "Tall Order", kind: "Store", what: "A burger bar site with booking, in English and Arabic", whatAr: "موقع بار برجر مع حجز، بالعربية والإنجليزية", tone: 2, img: "/work/tall-order.jpg", url: "https://tall-order-burger-bar.vercel.app" },
+  { id: "tumble", name: "Tumble", kind: "Store", what: "A coffee shop site with a working roast shop, in English and Arabic", whatAr: "موقع محمصة قهوة مع متجر تحميص يعمل، بالعربية والإنجليزية", tone: 3, img: "/work/tumble.jpg", url: "https://tumble-coffee-animation.vercel.app" },
+  { id: "kerb", name: "Kerb", kind: "Store", what: "A sneaker store with a loud, modern look", whatAr: "متجر أحذية رياضية بمظهر جريء وعصري", tone: 4, img: "/work/kerb.jpg", url: "https://kerb-sneaker-store.vercel.app" },
+  { id: "vesper", name: "Vesper", kind: "Web App", what: "A luxury watch maison site: viewing reservations and anatomy studies", whatAr: "موقع دار ساعات فاخرة: حجوزات معاينة ودراسات تشريحية", tone: 5, img: "/work/vesper.jpg", url: "https://vesper-web-development.vercel.app" },
+  { id: "interview-copilot", name: "Interview Copilot", kind: "AI", what: "An Arabic AI interview coach that listens, transcribes and grades you", whatAr: "مدرب مقابلات بالذكاء الاصطناعي يستمع ويفرّغ ويقيّم", tone: 6, img: "/work/interview-copilot.jpg", url: "https://arabic-ai-interview-assistant.vercel.app" },
 ];
 export const FILTERS = ["All", "Web App", "Store", "AI"];
 
@@ -60,24 +97,32 @@ export const FILTERS = ["All", "Web App", "Store", "AI"];
 export const ABOUT = {
   photo: "/about.jpg",
   lead: "I'm Rayyan. I started building websites at twelve and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.",
-  facts: [["Based in", "Irbid, Jordan"], ["Building since", "2022"], ["Speaks", "Arabic · English"], ["Currently", "Grade 10"]],
+  leadAr: "أنا ريان. بدأت ببناء المواقع في الثانية عشرة ولم أتوقف. اليوم أبني تطبيقات ويب متكاملة وألعاباً وأدوات ذكاء اصطناعي لعملاء في الأردن وخارجه — من الفكرة الأولى إلى الرابط المباشر.",
+  facts: [
+    ["Based in", "Irbid, Jordan", "مقيم في", "إربد، الأردن"],
+    ["Building since", "2022", "أبني منذ", "2022"],
+    ["Speaks", "Arabic · English", "أتكلم", "العربية · الإنجليزية"],
+    ["Currently", "Grade 10", "حالياً", "الصف العاشر"],
+  ],
   tools: ["Next.js", "React", "TypeScript", "Node.js", "Roblox Studio", "Figma"],
+  /** the note on the photo, from Dana */
+  note: { name: "Dana", nameAr: "دانا", text: "love this one ♥", textAr: "أحب هذه ♥" },
 };
 
 /** what he does: one colour tile each */
 export const SERVICES = [
-  { title: "Websites", text: "Sites that feel as good as they look, built to launch.", items: ["Web design", "Next.js", "Landing pages"], tone: 2 },
-  { title: "Web apps", text: "Full-stack apps with real backends, auth and data.", items: ["Next.js", "APIs", "Databases"], tone: 1 },
-  { title: "Games", text: "Roblox games with real systems, economies and playtests.", items: ["Roblox Studio", "Luau", "Live ops"], tone: 4 },
-  { title: "AI tools", text: "AI features that actually work: chat, voice and vision.", items: ["Chatbots", "Voice", "Vision"], tone: 3 },
+  { title: "Websites", titleAr: "مواقع", text: "Sites that feel as good as they look, built to launch.", textAr: "مواقع تبدو رائعة وتعمل بشكل أروع، جاهزة للإطلاق.", items: ["Web design", "Next.js", "Landing pages"], itemsAr: ["تصميم ويب", "Next.js", "صفحات هبوط"], tone: 2 },
+  { title: "Web apps", titleAr: "تطبيقات ويب", text: "Full-stack apps with real backends, auth and data.", textAr: "تطبيقات متكاملة بخوادم حقيقية ومصادقة وبيانات.", items: ["Next.js", "APIs", "Databases"], itemsAr: ["Next.js", "واجهات برمجية", "قواعد بيانات"], tone: 1 },
+  { title: "Games", titleAr: "ألعاب", text: "Roblox games with real systems, economies and playtests.", textAr: "ألعاب روبلوكس بأنظمة واقتصادات واختبارات لعب حقيقية.", items: ["Roblox Studio", "Luau", "Live ops"], itemsAr: ["Roblox Studio", "Luau", "تشغيل مباشر"], tone: 4 },
+  { title: "AI tools", titleAr: "أدوات ذكاء اصطناعي", text: "AI features that actually work: chat, voice and vision.", textAr: "مزايا ذكاء اصطناعي تعمل فعلاً: محادثة وصوت ورؤية.", items: ["Chatbots", "Voice", "Vision"], itemsAr: ["روبوتات محادثة", "صوت", "رؤية"], tone: 3 },
 ];
 
 /** how a project with him goes, one card per step on the sideways track */
 export const STEPS = [
-  { title: "Say hello", text: "Tell me what you're making. We talk for half an hour and I send you a plan and a price the same week.", out: "Call · Plan · Quote", tone: 5 },
-  { title: "Explore", text: "We sketch the idea together — pages, features and data — and pick the stack that fits it best.", out: "Sketches · Stack", tone: 6 },
-  { title: "Make", text: "The chosen idea made real: site, app or game, with you watching it come together live.", out: "Site · App · Game", tone: 2 },
-  { title: "Launch", text: "Every file, a simple guide and a launch-day checklist. I stay on call for the first month.", out: "Files · Guide · Launch", tone: 1 },
+  { title: "Say hello", titleAr: "قل مرحباً", text: "Tell me what you're making. We talk for half an hour and I send you a plan and a price the same week.", textAr: "أخبرني بما تصنعه. نتحدث نصف ساعة وأرسل لك خطة وسعراً في الأسبوع نفسه.", out: "Call · Plan · Quote", outAr: "مكالمة · خطة · عرض سعر", tone: 5 },
+  { title: "Explore", titleAr: "استكشاف", text: "We sketch the idea together — pages, features and data — and pick the stack that fits it best.", textAr: "نرسم الفكرة معاً — الصفحات والمزايا والبيانات — ونختار التقنية الأنسب لها.", out: "Sketches · Stack", outAr: "رسومات · تقنية", tone: 6 },
+  { title: "Make", titleAr: "التنفيذ", text: "The chosen idea made real: site, app or game, with you watching it come together live.", textAr: "تحويل الفكرة المختارة إلى واقع: موقع أو تطبيق أو لعبة، وأنت تشاهدها تتكون أمامك.", out: "Site · App · Game", outAr: "موقع · تطبيق · لعبة", tone: 2 },
+  { title: "Launch", titleAr: "الإطلاق", text: "Every file, a simple guide and a launch-day checklist. I stay on call for the first month.", textAr: "كل الملفات، ودليل بسيط، وقائمة تحقق ليوم الإطلاق. وأبقى متاحاً للشهر الأول.", out: "Files · Guide · Launch", outAr: "ملفات · دليل · إطلاق", tone: 1 },
 ];
 
 /**
@@ -91,19 +136,22 @@ export const TEAM = [
 
 /**
  * In his words — every line here is real: his own quality bar, his club's motto, and the credit line he puts on
- * every site he ships. No invented testimonials.
+ * every site he ships. No invented testimonials. The Arabic lines are the originals, not translations.
  */
 export const QUOTES = [
-  { text: "Make sure that you don't give me anything but the best you can do.", who: "Rayyan Aljamal", role: "Full-stack developer", tone: 2 },
-  { text: "We read more, think deeper, and build the future.", who: "Future Thinkers Club", role: "Club motto", tone: 4 },
-  { text: "This site was built entirely by Rayyan Aljamal.", who: "Rayyan Aljamal", role: "On every site he ships", tone: 3 },
+  { text: "Make sure that you don't give me anything but the best you can do.", textAr: "تأكد أنك لا تعطيني إلا أفضل ما تستطيع.", who: "Rayyan Aljamal", whoAr: "ريان الجمل", role: "Full-stack developer", roleAr: "مطوّر متكامل", tone: 2 },
+  { text: "We read more, think deeper, and build the future.", textAr: "«نقرأ أكثر، نفكر أعمق، ونصنع المستقبل»", who: "Future Thinkers Club", whoAr: "نادي مفكري المستقبل", role: "Club motto", roleAr: "شعار النادي", tone: 4 },
+  { text: "This site was built entirely by Rayyan Aljamal.", textAr: "«هذا الموقع بُني بالكامل بواسطة ريان الجمل»", who: "Rayyan Aljamal", whoAr: "ريان الجمل", role: "On every site he ships", roleAr: "على كل موقع ينشره", tone: 3 },
 ];
 
 export const CONTACT = {
   big: ["Let's make", "something [lovely]."],
+  bigAr: ["لنصنع", "شيئاً [جميلاً]."],
   line: "Tell me what you're making. I reply within a day, usually with too many ideas.",
+  lineAr: "أخبرني بما تصنعه. أرد خلال يوم، وغالباً بأفكار أكثر مما تحتاج.",
   email: "rayanaljamal550@gmail.com",
   zone: "Asia/Amman",
   city: "My time",
-  socials: [["GitHub", "https://github.com/rayanhhhgfy-cyber"], ["Telegram", "https://t.me/Rayyanall"], ["WhatsApp", "https://wa.me/962788809843"], ["Showroom", "https://rayyans-showroom.vercel.app"]],
+  cityAr: "وقتي",
+  socials: [["GitHub", "https://github.com/rayanhhhgfy-cyber"], ["Telegram", "https://t.me/Rayyanall"], ["WhatsApp", "https://wa.me/962788809843"]],
 };

@@ -7,6 +7,8 @@ import { AGENT_HTML, NAMES, buildScene, prepare } from "@/lib/build";
 import { T } from "@/components/T";
 import { Words } from "@/components/Heading";
 import { Brand, Menu } from "@/components/Menu";
+import { LangToggle } from "@/components/LangToggle";
+import { pick, useLang } from "@/i18n";
 /**
  * The hero: her first name set huge behind her, her portrait in front, and a few comments pinned round her like
  * notes in a shared design file. When the page opens a crowd of coloured cursors builds it live:
@@ -14,9 +16,10 @@ import { Brand, Menu } from "@/components/Menu";
  *   2. guides draw, and every element gets a dashed skeleton in the colour of the cursor that drew it
  *   3. they type her name and the line, scan her portrait in, pin the comments and count the numbers
  *   4. the scaffolding falls away and the cursors leave; the status pill says how long it took
- * Replay runs the build again.
+ * Replay runs the build again. Switching language rebuilds it too, so the cursors measure the new words.
  */
 export function Hero() {
+  const { lang, t, lbl } = useLang();
   const root = useRef<HTMLElement>(null);
   const [run, setRun] = useState(0);
   const [done, setDone] = useState(false);
@@ -24,57 +27,63 @@ export function Hero() {
   useEffect(() => {
     const el = root.current!;
     let ctx: gsap.Context | null = null, killed = false, layer: HTMLElement | null = null;
+    setDone(false);
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) { queueMicrotask(() => { setReady(true); setDone(true); }); return; }
     document.fonts.ready.then(() => {
       if (killed) return;
       ctx = gsap.context(() => {
         prepare(el);
         setReady(true);
-        const b = buildScene(el, { agents: [...el.querySelectorAll<HTMLElement>(".agent")], cluster: true, status: el.querySelector<HTMLElement>(".status"), layers: SITE.layers, every: 0.05, fillEvery: 0.13, onDone: () => setDone(true) });
+        const b = buildScene(el, { agents: [...el.querySelectorAll<HTMLElement>(".agent")], cluster: true, status: el.querySelector<HTMLElement>(".status"), layers: SITE.layers, every: 0.05, fillEvery: 0.13, lang, onDone: () => setDone(true) });
         layer = b.layer;
       }, el);
     });
     return () => { killed = true; ctx?.revert(); layer?.remove(); };
-  }, [run]);
+  }, [run, lang]);
+  const name = pick(lang, SITE.name, SITE.nameAr);
+  const notes = pick(lang, SITE.notes, SITE.notesAr);
   return (
-    <section className={`hero${ready ? "" : " pre"}${done ? " is-done" : ""}`} ref={root} data-scene="" aria-label={`${SITE.name}, designer`}>
+    <section className={`hero${ready ? "" : " pre"}${done ? " is-done" : ""}`} ref={root} data-scene="" aria-label={`${name}, ${t.heroRole}`}>
       {/* her first name, huge, behind her */}
-      <p className="bigname" aria-hidden="true"><span data-o="1" data-b="type" data-label="Display"><T s={SITE.first} /></span></p>
+      <p className="bigname" aria-hidden="true"><span data-o="1" data-b="type" data-label={lbl("Display")}><T s={pick(lang, SITE.first, SITE.firstAr)} /></span></p>
       {/* her portrait */}
-      <div className="portrait" data-o="12" data-b="scan" data-label="Image · cut-out">
+      <div className="portrait" data-o="12" data-b="scan" data-label={lbl("Image · cut-out")}>
         {/* eslint-disable-next-line @next/next/no-img-element -- a cut-out PNG, shown as is */}
-        {SITE.portrait ? <img src={asset(SITE.portrait)} alt={SITE.name} /> : <Silhouette />}
+        {SITE.portrait ? <img src={asset(SITE.portrait)} alt={name} /> : <Silhouette />}
       </div>
       {/* the comments pinned round her, each by its own coloured cursor */}
-      {SITE.notes.map((n, k) => (
-        <span className={`note n${k + 1}`} key={n} data-o={14 + k} data-b="pop" data-label="Comment" style={{ "--c": `var(--c${[2, 1, 6][k % 3]})` } as React.CSSProperties}>
+      {notes.map((n, k) => (
+        <span className={`note n${k + 1}`} key={n} data-o={14 + k} data-b="pop" data-label={lbl("Comment")} style={{ "--c": `var(--c${[2, 1, 6][k % 3]})` } as React.CSSProperties}>
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 2.5l15 8.2-6.6 1.6-3.1 6.9z" /></svg>
           <b>{NAMES[[1, 0, 5][k % 3]]}</b>{n}
         </span>
       ))}
       {/* the bar along the top */}
       <header className="nav">
-        <span className="nav-brand" data-o="30" data-b="fade" data-label="Logo"><Brand /></span>
-        <nav className="links" data-o="31" data-b="fade" data-label="Menu · 4 links" aria-label="Sections"><Menu /></nav>
-        <a className="talk" href="#contact" data-o="32" data-b="fade" data-label="Button">{SITE.talk} <span aria-hidden="true">↗</span></a>
+        <span className="nav-brand" data-o="30" data-b="fade" data-label={lbl("Logo")}><Brand /></span>
+        <nav className="links" data-o="31" data-b="fade" data-label={lbl("Menu · 4 links")} aria-label="Sections"><Menu /></nav>
+        <span className="nav-end" data-o="32" data-b="fade" data-label={lbl("Button")}>
+          <LangToggle />
+          <a className="talk" href="#contact">{pick(lang, SITE.talk, SITE.talkAr)} <span aria-hidden="true">↗</span></a>
+        </span>
       </header>
       {/* the words, bottom left */}
       <div className="copy">
-        <p className="hello"><span data-o="2" data-b="type" data-label="Text"><T s={SITE.hello} /></span><i aria-hidden="true" data-o="11" data-b="pop" data-label="Emoji">👋</i></p>
-        <h1 className="line"><Words lines={SITE.line} o={3} /></h1>
-        <p className="intro" data-o="20" data-b="fade" data-label="Paragraph">{SITE.intro}</p>
-        <div className="ctas" data-o="21" data-b="fade" data-label="Buttons">
-          <a className="btn" href={SITE.primary.href}>{SITE.primary.label} <span aria-hidden="true">→</span></a>
-          <a className="btn ghost" href={SITE.secondary.href}>{SITE.secondary.label}</a>
+        <p className="hello"><span data-o="2" data-b="type" data-label={lbl("Text")}><T s={pick(lang, SITE.hello, SITE.helloAr)} /></span><i aria-hidden="true" data-o="11" data-b="pop" data-label={lbl("Emoji")}>👋</i></p>
+        <h1 className="line"><Words lines={pick(lang, SITE.line, SITE.lineAr)} o={3} /></h1>
+        <p className="intro" data-o="20" data-b="fade" data-label={lbl("Paragraph")}>{pick(lang, SITE.intro, SITE.introAr)}</p>
+        <div className="ctas" data-o="21" data-b="fade" data-label={lbl("Buttons")}>
+          <a className="btn" href={SITE.primary.href}>{pick(lang, SITE.primary.label, SITE.primary.labelAr)} <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span></a>
+          <a className="btn ghost" href={SITE.secondary.href}>{pick(lang, SITE.secondary.label, SITE.secondary.labelAr)}</a>
         </div>
       </div>
       {/* the numbers and availability, bottom right */}
       <div className="side">
-        <p className="avail" data-o="22" data-b="fade" data-label="Status"><i />{SITE.available}</p>
+        <p className="avail" data-o="22" data-b="fade" data-label={lbl("Status")}><i />{pick(lang, SITE.available, SITE.availableAr)}</p>
         <ul className="stats">
           {SITE.stats.map((s, i) => (
-            <li key={s.label} data-o={23 + i} data-b="count" data-label="Number">
-              <b data-n={s.value} data-suffix={s.suffix}>{s.value}{s.suffix}</b><span>{s.label}</span>
+            <li key={s.label} data-o={23 + i} data-b="count" data-label={lbl("Number")}>
+              <b data-n={s.value} data-suffix={s.suffix}>{s.value}{s.suffix}</b><span>{pick(lang, s.label, s.labelAr)}</span>
             </li>
           ))}
         </ul>
@@ -83,9 +92,9 @@ export function Hero() {
       <div className="agents" aria-hidden="true">
         {Array.from({ length: SITE.agents }, (_, i) => <div className="agent" key={i} dangerouslySetInnerHTML={{ __html: AGENT_HTML(i) }} />)}
       </div>
-      <div className="status" aria-live="polite"><i /><span className="st-text">Everyone&apos;s joining…</span><span className="st-bar"><b /></span></div>
+      <div className="status" aria-live="polite"><i /><span className="st-text">{t.joining}</span><span className="st-bar"><b /></span></div>
       <button type="button" className={`replay${done ? " on" : ""}`} onClick={() => { setDone(false); setRun((r) => r + 1); }}>
-        <span aria-hidden="true">↺</span> Replay the build
+        <span aria-hidden="true">↺</span> {t.replay}
       </button>
     </section>
   );

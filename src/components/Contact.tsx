@@ -4,10 +4,12 @@ import { useEffect, useState } from "react";
 import { CONTACT, SITE } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { useBuildScene } from "@/components/SectionBuild";
+import { pick, useLang } from "@/i18n";
 
 /** Contact: the big line, his email with a copy button, his live time, and the footer. */
 export function Contact() {
-  const ref = useBuildScene<HTMLElement>("Contact", { layers: 91, count: 10 });
+  const { lang, t, lbl } = useLang();
+  const ref = useBuildScene<HTMLElement>(t.contactLabel, { layers: 91, count: 10, lang });
   const [copied, setCopied] = useState(false);
   const [time, setTime] = useState("");
   useEffect(() => {
@@ -27,43 +29,43 @@ export function Contact() {
     setTimeout(() => setCopied(false), 2000);
   };
   return (
-    <section className="contact" id="contact" data-scene ref={ref} aria-label="Contact">
+    <section className="contact" id="contact" data-scene ref={ref} aria-label={t.contactLabel}>
       <div className="ct-tile">
-        <p className="label" data-b="fade" data-label="Label">
-          Say hello
+        <p className="label" data-b="fade" data-label={lbl("Label")}>
+          {t.contactLabel}
         </p>
         <h2 className="ct-big">
-          <Words lines={CONTACT.big} />
+          <Words lines={pick(lang, CONTACT.big, CONTACT.bigAr)} />
         </h2>
-        <p className="ct-line" data-b="fade" data-label="Text">
-          {CONTACT.line}
+        <p className="ct-line" data-b="fade" data-label={lbl("Text")}>
+          {pick(lang, CONTACT.line, CONTACT.lineAr)}
         </p>
-        <div className="ct-row" data-b="fade" data-label="Email">
+        <div className="ct-row" data-b="fade" data-label={lbl("Email")}>
           <a className="ct-mail" href={`mailto:${CONTACT.email}`}>
             {CONTACT.email}
           </a>
           <button type="button" className="btn" onClick={copy} style={copied ? { background: "var(--c2)" } : undefined}>
-            {copied ? "Copied ✓" : "Copy email"}
+            {copied ? t.copied : t.copyEmail}
           </button>
           <p className="ct-time">
             <i />
-            {CONTACT.city} · <span>{time}</span>
+            {pick(lang, CONTACT.city, CONTACT.cityAr)} · <span>{time}</span>
           </p>
         </div>
       </div>
       <div className="ct-foot">
-        <span className="ct-name" data-b="fade" data-label="Name">
-          {SITE.name}
+        <span className="ct-name" data-b="fade" data-label={lbl("Name")}>
+          {pick(lang, SITE.name, SITE.nameAr)}
         </span>
-        <nav data-b="fade" data-label="Links" aria-label="Social links">
+        <nav data-b="fade" data-label={lbl("Links")} aria-label="Social links">
           {CONTACT.socials.map(([label, href]) => (
             <a key={label} href={href} target="_blank" rel="noreferrer">
               {label} ↗
             </a>
           ))}
         </nav>
-        <span data-b="fade" data-label="Copyright">
-          {SITE.version}
+        <span data-b="fade" data-label={lbl("Copyright")}>
+          {pick(lang, SITE.version, SITE.versionAr)}
         </span>
       </div>
     </section>

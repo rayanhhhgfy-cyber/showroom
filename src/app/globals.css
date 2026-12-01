@@ -8,6 +8,9 @@
   --mono: var(--font-mono), "Spline Sans Mono", ui-monospace, monospace;
   --pad: clamp(20px, 3.9vw, 60px);
 }
+/* Arabic: Rubik carries the display and mono faces (Gloock and Spline Sans Mono have no Arabic glyphs) */
+html[dir="rtl"] { --font-display: var(--font-ar); --font-mono: var(--font-ar); }
+[dir="rtl"] body { font-family: var(--font-ar), var(--font-sans), ui-sans-serif, system-ui, sans-serif; }
 * { box-sizing: border-box; }
 html, body { margin: 0; overflow-x: clip; background: var(--bg); }
 html { font-synthesis: none; } /* Gloock has one weight: never fake a bold */ /* clip, never hidden: hidden breaks position: sticky */
@@ -36,7 +39,10 @@ a { color: inherit; text-decoration: none; }
 .nav { position: absolute; left: 0; right: 0; top: 0; z-index: 5; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 84px; padding: 0 4vw; }
 .nav-brand { justify-self: start; }
 .links { justify-self: center; }
-.talk { justify-self: end; }
+.nav-end { justify-self: end; display: flex; align-items: center; gap: 8px; }
+.lang-toggle { display: inline-flex; align-items: center; height: 46px; padding: 0 18px; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .75); color: var(--ink); font: 600 15px var(--sans); cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: background .3s; }
+.lang-toggle:hover { background: #fff; }
+.pill-nav .lang-toggle { height: 40px; padding: 0 14px; background: var(--bg); }
 .brand { display: inline-flex; align-items: center; gap: 12px; font: 400 24px var(--display); letter-spacing: -.01em; }
 .brand img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 8%; background: var(--c5); box-shadow: 0 0 0 2px #fff; }
 .menu { position: relative; display: inline-flex; gap: 2px; padding: 5px; border-radius: 999px; background: rgba(255, 255, 255, .7); box-shadow: 0 0 0 1px var(--line), 0 8px 24px -16px rgba(20, 24, 40, .4);
@@ -109,6 +115,22 @@ a { color: inherit; text-decoration: none; }
 .is-done .scroll { opacity: 0 !important; }
 .hero.is-done .ver { opacity: 0; }
 /* ───────── smaller screens ───────── */
+/* ───────── Arabic (RTL): mirror the composition, keep the build geometry ───────── */
+[dir="rtl"] .note { border-radius: 20px 4px 20px 20px; }
+[dir="rtl"] .note svg { left: auto; right: -16px; transform: scaleX(-1); }
+[dir="rtl"] .note b { padding-right: 0; padding-left: 8px; border-right: 0; border-left: 1px solid rgba(255, 255, 255, .4); }
+[dir="rtl"] .ab-note { right: auto; left: -14px; border-radius: 20px 4px 20px 20px; }
+[dir="rtl"] .ab-note b { padding-right: 0; padding-left: 8px; border-right: 0; border-left: 1px solid rgba(20, 20, 20, .25); }
+[dir="rtl"] .pr-track { padding-left: 0; padding-right: max(0px, calc((100vw - 1600px) / 2)); }
+[dir="rtl"] .pr-bar b { transform-origin: 100% 50%; }
+[dir="rtl"] .pr-dot { border-radius: 50% 50% 8px 50%; }
+[dir="rtl"] .replay { right: auto; left: 4vw; }
+[dir="rtl"] .hl .punct { margin-left: 0; margin-right: -.22em; }
+@media (min-width: 901px) {
+  [dir="rtl"] .copy { left: auto; right: 4vw; }
+  [dir="rtl"] .side { right: auto; left: 4vw; align-items: flex-start; }
+  [dir="rtl"] .stats li { align-items: flex-start; }
+}
 @media (max-width: 1100px) { .links { display: none; } .nav { grid-template-columns: 1fr auto; } }
 @media (max-height: 760px) and (min-width: 901px) { .intro { display: none; } }
 @media (max-width: 1200px) and (min-width: 901px) { .stats span { font-size: 12px; } .stats { gap: 22px; } }
@@ -118,8 +140,10 @@ a { color: inherit; text-decoration: none; }
   .nav { height: 68px; padding: 0 20px; }
   .brand { font-size: 20px; gap: 10px; } .brand img { width: 34px; height: 34px; }
   .talk { height: 40px; padding: 0 16px; font-size: 14px; }
+  .lang-toggle { height: 40px; padding: 0 14px; font-size: 14px; }
   .bigname { top: 76px; font-size: min(36vw, 26vh); }
-  .portrait { height: 70%; }
+  /* the portrait fills the gap between the name and the card, so her head and shoulders show above it */
+  .portrait { top: 200px; bottom: 212px; height: auto; max-width: calc(100% - 32px); aspect-ratio: 4 / 5; }
   .note { font-size: 12.5px; padding: 7px 12px 7px 10px; }
   .note b { display: none; }
   .note svg { width: 16px; height: 16px; left: -12px; top: -12px; }
@@ -214,20 +238,29 @@ section.work > *, section.services > *, .process .sec-head { max-width: 1600px; 
 .sv-tile li { padding: 7px 11px; border-radius: 999px; background: rgba(255, 255, 255, .26); font: 500 13px var(--sans); }
 .sv-tile.t3 li, .sv-tile.t4 li, .sv-tile.t5 li { background: rgba(255, 255, 255, .5); }
 /* process */
-.process { position: relative; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 0; padding: 0 24px; }
+/* the section is viewport-height with clear space above the cards (the fixed nav ends ~68px down) and a short band below */
+.process { position: relative; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 0; padding: 110px 24px 40px; }
 .process .sec-head { width: 100%; }
 .pr-bar { width: 220px; height: 6px; border-radius: 3px; background: rgba(20, 20, 20, .08); overflow: hidden; }
 .pr-bar b { display: block; height: 100%; background: linear-gradient(90deg, var(--c5), var(--c6), var(--c2), var(--c1)); transform: scaleX(0); transform-origin: 0 50%; }
 .pr-track { display: flex; gap: 12px; width: max-content; padding-left: max(0px, calc((100vw - 1600px) / 2)); }
-.pr-card { position: relative; display: flex; flex-direction: column; width: min(460px, 34vw); min-height: 380px; padding: 28px; border-radius: 26px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); }
+.pr-card { position: relative; display: flex; flex-direction: column; width: min(460px, 34vw); min-height: 520px; padding: 28px; border-radius: 26px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); }
+@media (max-height: 820px) and (min-width: 901px) { .pr-card { min-height: 400px; } }
 .pr-dot { width: 56px; height: 56px; border-radius: 50% 50% 50% 8px; }
 .pr-card h3 { margin: auto 0 10px; padding-top: 40px; font: 400 44px/1 var(--display); letter-spacing: -.02em; }
 .pr-card p { margin: 0; color: var(--dim); font-size: 16px; line-height: 1.55; }
 .pr-out { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); font: 500 14px var(--sans); color: var(--ink); }
 /* quotes */
 .q-tile { max-width: 1600px; margin: 0 auto; padding: clamp(28px, 5vw, 80px); border-radius: 30px; transition: background-color .8s, color .8s; }
-.q-tile.t1, .q-tile.t2 { color: #fff; }
+/* the tile takes its tone's colour: dark tones get white text, light tones dark ink text */
+.q-tile.t1 { background: var(--c1); color: #fff; }
+.q-tile.t2 { background: var(--c2); color: #fff; }
+.q-tile.t3 { background: var(--c3); color: var(--ink); }
+.q-tile.t4 { background: var(--c4); color: var(--ink); }
+.q-tile.t5 { background: var(--c5); color: var(--ink); }
+.q-tile.t6 { background: var(--c6); color: var(--ink); }
 .q-tile.t1 .label, .q-tile.t2 .label { color: rgba(255, 255, 255, .75); }
+.q-tile.t3 .label, .q-tile.t4 .label, .q-tile.t5 .label, .q-tile.t6 .label { color: rgba(17, 18, 22, .65); }
 .q-text { max-width: 1200px; min-height: 3.5em; margin: 26px 0 0; font: 400 clamp(28px, 3.6vw, 58px)/1.12 var(--display); letter-spacing: -.02em; }
 .qw { display: inline-block; white-space: pre; }
 .q-foot { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-top: 50px; }

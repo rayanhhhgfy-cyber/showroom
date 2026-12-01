@@ -1,5 +1,19 @@
 import gsap from "gsap";
 import { TEAM } from "@/data/site";
+import type { Lang } from "@/i18n";
+
+/** The status pill's lines, in both languages (numbers keep Western digits). */
+const statusMsg = {
+  joining: (lang: Lang) => (lang === "ar" ? "الجميع ينضم…" : "Everyone's joining…"),
+  building: (lang: Lang, label: string, v: number, layers: number) =>
+    lang === "ar" ? `جارٍ بناء ${label} · ${v}/${layers} طبقة` : `Building ${label} · ${v}/${layers} layers`,
+  people: (lang: Lang, n: number, v: number, layers: number) =>
+    lang === "ar" ? `${n} أشخاص · ${v}/${layers} طبقة` : `${n} people · ${v}/${layers} layers`,
+  done: (lang: Lang, secs: string, layers: number) =>
+    lang === "ar" ? `بُني معاً في ${secs} ث · ${layers} طبقة` : `Built together in ${secs}s · ${layers} layers`,
+  doneSection: (lang: Lang, label: string, layers: number) =>
+    lang === "ar" ? `بُني ${label} · ${layers} طبقة` : `Built ${label} · ${layers} layers`,
+};
 /**
  * The build engine: a crowd of multiplayer cursors builds a part of the page, the way a team builds in a shared
  * file. Every cursor has its own colour, and everything it draws (guides, skeletons, labels, the scan line) is
@@ -54,6 +68,8 @@ type Opts = {
   cluster?: boolean;
   /** the status pill to report into, its label, and how many layers it counts */
   status?: HTMLElement | null; label?: string; layers?: number;
+  /** the language the status pill reports in */
+  lang?: Lang;
   /** pace: seconds between skeletons and between fills */
   every?: number; fillEvery?: number;
   onDone?: () => void;
@@ -99,10 +115,11 @@ export function buildScene(root: HTMLElement, o: Opts = {}) {
   const click = (i: number, t: number) => { const r = agents[i].querySelector(".ripple"); if (r) tl.fromTo(r, { scale: 0.2, opacity: 0.8 }, { scale: 1, opacity: 0, duration: 0.5, ease: "power2.out" }, t); };
   const st = o.status, stText = st?.querySelector<HTMLElement>(".st-text"), stBar = st?.querySelector<HTMLElement>(".st-bar b");
   const layers = o.layers ?? parts.length * 7;
+  const lang: Lang = o.lang ?? "en";
   const say = (s: string) => { if (stText) stText.textContent = s; };
   // 1 · gather (hero only)
   let T2 = 0.15;
-  if (st) { tl.call(() => { st.classList.remove("ok"); say(o.cluster ? "Everyone's joining…" : `Building ${o.label ?? ""} · 0/${layers} layers`); }, undefined, 0); tl.fromTo(st, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0); }
+  if (st) { tl.call(() => { st.classList.remove("ok"); say(o.cluster ? statusMsg.joining(lang) : statusMsg.building(lang, o.label ?? "", 0, layers)); }, undefined, 0); tl.fromTo(st, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0); }
   if (o.cluster) {
     agents.forEach((_, i) => move(i, { x: W / 2 + (rnd(i, 2) - 0.5) * 170, y: H * 0.46 + (rnd(i, 3) - 0.5) * 120 }, rnd(i, 4) * 0.25, 0.75, "power3.out"));
     T2 = 0.95;
@@ -111,7 +128,7 @@ export function buildScene(root: HTMLElement, o: Opts = {}) {
   const T3 = T2 + 0.6 + Math.min(parts.length, 14) * every;
   // 2 · guides and skeletons
   const counter = { v: 0 };
-  if (st) tl.to(counter, { v: layers, duration: T3 - T2 + parts.length * fillEvery + 0.5, ease: "power1.inOut", onUpdate: () => { say(`${o.cluster ? `${N} people` : `Building ${o.label ?? ""}`} · ${Math.round(counter.v)}/${layers} layers`); if (stBar) stBar.style.transform = `scaleX(${counter.v / layers})`; } }, T2);
+  if (st) tl.to(counter, { v: layers, duration: T3 - T2 + parts.length * fillEvery + 0.5, ease: "power1.inOut", onUpdate: () => { say(o.cluster ? statusMsg.people(lang, N, Math.round(counter.v), layers) : statusMsg.building(lang, o.label ?? "", Math.round(counter.v), layers)); if (stBar) stBar.style.transform = `scaleX(${counter.v / layers})`; } }, T2);
   tl.to(hLines, { scaleX: 1, duration: 0.7, stagger: 0.04, ease: "power3.inOut" }, T2);
   tl.to(vLines, { scaleY: 1, duration: 0.7, stagger: 0.04, ease: "power3.inOut" }, T2 + 0.08);
   tl.to(crosses, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.025, ease: "back.out(3)" }, T2 + 0.4);
@@ -170,7 +187,7 @@ export function buildScene(root: HTMLElement, o: Opts = {}) {
   agents.forEach((_, i) => move(i, edge(i + 7), T4 + 0.05 + rnd(i, 5) * 0.25, 0.7, "power2.in"));
   tl.to(agents, { opacity: 0, duration: 0.3 }, T4 + 0.65); // gone, even where the page is taller than the screen
   if (st) {
-    tl.call(() => { say(o.cluster ? `Built together in ${(T4 + 0.3).toFixed(1)}s · ${layers} layers` : `Built ${o.label ?? ""} · ${layers} layers`); if (stBar) stBar.style.transform = "scaleX(1)"; st.classList.add("ok"); }, undefined, T4 + 0.15);
+    tl.call(() => { say(o.cluster ? statusMsg.done(lang, (T4 + 0.3).toFixed(1), layers) : statusMsg.doneSection(lang, o.label ?? "", layers)); if (stBar) stBar.style.transform = "scaleX(1)"; st.classList.add("ok"); }, undefined, T4 + 0.15);
     tl.to(st, { opacity: 0, y: 12, duration: 0.45 }, T4 + 1.3);
   }
   tl.to({}, { duration: 0.1 }, T4 + 1.4);

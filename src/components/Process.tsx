@@ -6,13 +6,18 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { STEPS } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { useBuildScene } from "@/components/SectionBuild";
+import { pick, useLang } from "@/i18n";
 
 /**
  * How a project with him goes: a pinned sideways track — vertical scrolling slides the four cards across,
  * and the rainbow bar at the top-right fills as you go through it.
+ * The travel is the track's full width minus the viewport, plus the section's padding on both sides, so the
+ * last card ends one padding inside the viewport instead of hanging off it. In Arabic the track slides the
+ * other way. On phones the track is a plain column and there is no pin at all.
  */
 export function Process() {
-  const sectionRef = useBuildScene<HTMLElement>("Process", { layers: 44, count: 8 });
+  const { lang, t, lbl } = useLang();
+  const sectionRef = useBuildScene<HTMLElement>(t.processLabel, { layers: 44, count: 8, lang });
   const trackRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLElement>(null);
 
@@ -22,9 +27,17 @@ export function Process() {
     const track = trackRef.current;
     const bar = barRef.current;
     if (!section || !track) return;
-    const amount = () => Math.max(0, track.scrollWidth - window.innerWidth);
+    const amount = () => {
+      if (getComputedStyle(track).flexDirection === "column") return 0;
+      const cs = getComputedStyle(section);
+      const padL = parseFloat(cs.paddingLeft) || 0;
+      const padR = parseFloat(cs.paddingRight) || 0;
+      // scrollWidth is the whole track (cards + gaps + its leading padding) and ignores transforms,
+      // so refreshes mid-scroll still measure the true width
+      return Math.max(0, track.scrollWidth - window.innerWidth + padL + padR);
+    };
     const tween = gsap.to(track, {
-      x: () => -amount(),
+      x: () => (document.documentElement.dir === "rtl" ? amount() : -amount()),
       ease: "none",
       scrollTrigger: {
         trigger: section,
@@ -43,24 +56,24 @@ export function Process() {
       tween.scrollTrigger?.kill();
       tween.kill();
     };
-  }, [sectionRef]);
+  }, [sectionRef, lang]);
 
   return (
-    <section className="process" data-scene ref={sectionRef} aria-label="How we'll work together">
+    <section className="process" data-scene ref={sectionRef} aria-label={t.processAria}>
       <div className="sec-head">
-        <p className="label" data-b="fade" data-label="Label">
-          How we&apos;ll work
+        <p className="label" data-b="fade" data-label={lbl("Label")}>
+          {t.processLabel}
         </p>
         <h2 className="sec-title">
-          <Words lines={["From hello to [launch.]"]} />
+          <Words lines={[t.processHeading]} />
         </h2>
-        <div className="pr-bar" data-b="line" data-label="Progress">
+        <div className="pr-bar" data-b="line" data-label={lbl("Progress")}>
           <b ref={barRef} />
         </div>
       </div>
       <div className="pr-track" ref={trackRef}>
         {STEPS.map((s, i) => (
-          <article className="pr-card" key={s.title} data-b="fade" data-label="Card">
+          <article className="pr-card" key={s.title} data-b="fade" data-label={lbl("Card")}>
             <span
               className="pr-dot"
               style={{ background: `var(--c${s.tone})`, display: "grid", placeItems: "center", color: "#fff", font: "600 15px var(--mono)" }}
@@ -68,9 +81,9 @@ export function Process() {
             >
               {String(i + 1).padStart(2, "0")}
             </span>
-            <h3>{s.title}</h3>
-            <p>{s.text}</p>
-            <p className="pr-out">{s.out}</p>
+            <h3>{pick(lang, s.title, s.titleAr)}</h3>
+            <p>{pick(lang, s.text, s.textAr)}</p>
+            <p className="pr-out">{pick(lang, s.out, s.outAr)}</p>
           </article>
         ))}
       </div>

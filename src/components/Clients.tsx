@@ -1,10 +1,13 @@
+"use client";
 import { CLIENTS } from "@/data/site";
+import { useLang } from "@/i18n";
 
 /** The moving strip of names under the hero — his projects and clients, looping. */
 export function Clients() {
+  const { t } = useLang();
   return (
     <div className="clients">
-      <p className="label">Projects I&apos;ve built and shipped</p>
+      <p className="label">{t.clientsLabel}</p>
       <div className="marquee">
         <div className="mq-track">
           {[...CLIENTS, ...CLIENTS].map((c, i) => (
