@@ -15,10 +15,6 @@ export function About() {
       <div className="ab-photo" data-b="scan" data-label={lbl("Photo")}>
         {/* eslint-disable-next-line @next/next/no-img-element -- his photo, shown as is */}
         <img src={ABOUT.photo} alt={name} />
-        <span className="ab-note" data-b="pop" data-label={lbl("Comment")}>
-          <b>{pick(lang, ABOUT.note.name, ABOUT.note.nameAr)}</b>
-          {pick(lang, ABOUT.note.text, ABOUT.note.textAr)}
-        </span>
       </div>
       <div className="ab-main">
         <p className="label" data-b="fade" data-label={lbl("Label")}>

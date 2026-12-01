@@ -105,8 +105,6 @@ export const ABOUT = {
     ["Currently", "Grade 10", "حالياً", "الصف العاشر"],
   ],
   tools: ["Next.js", "React", "TypeScript", "Node.js", "Roblox Studio", "Figma"],
-  /** the note on the photo, from Dana */
-  note: { name: "Dana", nameAr: "دانا", text: "love this one ♥", textAr: "أحب هذه ♥" },
 };
 
 /** what he does: one colour tile each */
