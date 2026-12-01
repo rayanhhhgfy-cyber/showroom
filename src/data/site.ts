@@ -97,7 +97,7 @@ export const FILTERS = ["All", "Web App", "Store", "AI"];
 export const ABOUT = {
   photo: "/about.jpg",
   lead: "I'm Rayyan. I started building websites at twelve and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.",
-  leadAr: "أنا ريان الجمل بديت أبني المواقع الإلكترونية من عمري 12 بدون توقف وهس الحمد لله ببني تطبيقات ،مواقع إلكترونيه ، ألعاب ، أدوات ذكاء اصطناعي ،منظومات كاملة لعملاء داخل الأردن وخارجة",
+  leadAr: "أنا ريان الجمل بديت أبني المواقع الإلكترونية من عمري 12 بدون توقف وهسا الحمد لله ببني تطبيقات ،مواقع إلكترونيه ، ألعاب ، أدوات ذكاء اصطناعي ،منظومات كاملة لعملاء داخل الأردن وخارجة",
   facts: [
     ["Based in", "Irbid, Jordan", "مقيم في", "إربد، الأردن"],
     ["Building since", "2022", "أبني منذ", "2022"],
