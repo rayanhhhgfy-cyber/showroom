@@ -300,6 +300,8 @@ section.work > *, section.services > *, .process .sec-head { max-width: 1600px; 
   .sec-head { grid-template-columns: 1fr; margin-bottom: 32px; padding: 0 6px; }
   .sec-line { grid-column: 1; grid-row: auto; }
   .sec-title { font-size: clamp(44px, 12vw, 80px); }
+  /* phones: let a section heading wrap to two lines instead of running off the right edge */
+  .sec-title .hl { flex-wrap: wrap; white-space: normal; }
   .wk-grid { grid-template-columns: 1fr; }
   .wk-card, .wk-card.wide { grid-column: auto; padding: 8px; border-radius: 22px; }
   .wk-media { height: auto; aspect-ratio: 4 / 3; cursor: pointer; border-radius: 15px; }
