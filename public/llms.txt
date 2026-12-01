@@ -1,0 +1,58 @@
+# Rayyan Aljamal — full-stack developer building websites, apps and games
+
+> Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.
+
+## Pages
+
+- [Home](https://rayyans-showroom.vercel.app/): Portfolio homepage, in English and Arabic (language toggle at the top). Sections: Work, About, Services, Process, Quotes, Contact.
+
+## Projects
+
+- [Gathering Hub](https://gatheringhub.vercel.app): 21 party games for friends and family, played together on one phone.
+- [Konoz Bag](https://konoz-bag.vercel.app): An online shop for stylish, premium bags.
+- [Quran Recitations](https://quran-recitings.vercel.app): Quran memorization and review, with recitation playback and a plan.
+- [UN Lab](https://un-lab.vercel.app): An interactive science lab: reactions, periodic table, 20 chemistry calculators.
+- [POS Rayyan](https://pos-rayyan.vercel.app): A point-of-sale system: sales, inventory and real-time reporting.
+- [Resume Creator](https://resume-creator2.vercel.app): A resume builder with templates, live preview and PDF export.
+- [IQ Test](https://IQ-test121.vercel.app): Timed quizzes and logic puzzles with an instant score.
+- [Noda Website Building](https://noda-websitebuilding.vercel.app): A website builder with a drag-and-drop interface.
+- [Rayyan Aljamal](https://rayyanaljamal.vercel.app): A bilingual personal portfolio and services site.
+- [Karkabeh](https://karkabeh.vercel.app): A demo site built to show design and functionality.
+- [AuraDirectory](https://auradirectory.vercel.app): A verified web directory and search engine for tools and sites.
+- [QR Code Generator](https://qr-code-generator-drab-theta.vercel.app): Create, save, manage and edit custom QR codes.
+- [Halal Currency](https://halal-currency.vercel.app): Crypto prices and market caps, with a Shariah ruling for each coin.
+- [School Attendance](https://school-attendance-woad.vercel.app): Attendance by period, timetables, and instant alerts to parents.
+- [Racket Lab](https://racket-lab-jo.com): A padel racket store for a Jordanian shop, prices in JOD, COD across Jordan.
+- [Future Thinkers](https://f-thinkers.vercel.app): The club site for Jordanian students who read more and think deeper.
+- [Loot Radar](https://loot-free.vercel.app): Tracks free games and giveaways across PC, PlayStation, Xbox and Switch.
+- [Salaty Game Hall Management](https://salaty-app.vercel.app): POS and management for billiard and PlayStation game halls, in Arabic.
+- [NOOR Quran Recitation App](https://noor-two-blond.vercel.app): Quran recitation and memorization: 114 surahs, eight reciters, prayer times.
+- [Tall Order](https://tall-order-burger-bar.vercel.app): A burger bar site with booking, in English and Arabic.
+- [Tumble](https://tumble-coffee-animation.vercel.app): A coffee shop site with a working roast shop, in English and Arabic.
+- [Kerb](https://kerb-sneaker-store.vercel.app): A sneaker store with a loud, modern look.
+- [Vesper](https://vesper-web-development.vercel.app): A luxury watch maison site: viewing reservations and anatomy studies.
+- [Interview Copilot](https://arabic-ai-interview-assistant.vercel.app): An Arabic AI interview coach that listens, transcribes and grades you.
+
+## Services
+
+- Websites: Sites that feel as good as they look, built to launch.
+- Web apps: Full-stack apps with real backends, auth and data.
+- Games: Roblox games with real systems, economies and playtests.
+- AI tools: AI features that actually work: chat, voice and vision.
+
+## Process
+
+1. Say hello: Tell me what you're making. We talk for half an hour and I send you a plan and a price the same week.
+2. Explore: We sketch the idea together — pages, features and data — and pick the stack that fits it best.
+3. Make: The chosen idea made real: site, app or game, with you watching it come together live.
+4. Launch: Every file, a simple guide and a launch-day checklist. I stay on call for the first month.
+
+## Contact
+
+- [WhatsApp](https://wa.me/962788809843): +962 788 809 843
+- [Telegram](https://t.me/Rayyanall): @Rayyanall
+- [Email](mailto:rayanaljamal550@gmail.com): rayanaljamal550@gmail.com
+- [GitHub](https://github.com/rayanhhhgfy-cyber): rayanhhhgfy-cyber
+- [LinkedIn](https://www.linkedin.com/in/rayan-aljamal-2087963a8): Rayyan Aljamal
+- [X](https://x.com/RayyanAljamal): @RayyanAljamal
+- [Instagram](https://www.instagram.com/ra.v25): @ra.v25

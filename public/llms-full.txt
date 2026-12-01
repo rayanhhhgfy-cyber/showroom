@@ -1,0 +1,169 @@
+# Rayyan Aljamal — full-stack developer building websites, apps and games
+
+Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.
+
+The site is a single page in English and Arabic (a language toggle at the top switches the whole page; there are no separate /ar URLs). The content below is the English version. Sections: Work, About, Services, Process, Quotes, Contact.
+
+## About
+
+I'm Rayyan. I started building websites at twelve and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.
+
+- 24+ projects shipped
+- 4 years building (since 2022)
+- 2 Roblox games live
+- Speaks Arabic and English
+- Currently Grade 10
+- Tools: Next.js, React, React Native, TypeScript, Node.js, Roblox Studio, Figma
+- Open for new projects
+
+## Services
+
+Business websites, web apps, games and AI tools, designed, built and deployed by Rayyan Aljamal in Jordan, in English and Arabic.
+
+### Websites
+
+Sites that feel as good as they look, built to launch. Web design, Next.js, landing pages.
+
+### Web apps
+
+Full-stack apps with real backends, auth and data. Next.js, APIs, databases.
+
+### Games
+
+Roblox games with real systems, economies and playtests. Roblox Studio, Luau, live ops.
+
+### AI tools
+
+AI features that actually work: chat, voice and vision. Chatbots, voice, vision.
+
+## Process
+
+How a project with Rayyan goes, in four steps:
+
+### 1. Say hello
+
+Tell me what you're making. We talk for half an hour and I send you a plan and a price the same week. Call · Plan · Quote.
+
+### 2. Explore
+
+We sketch the idea together — pages, features and data — and pick the stack that fits it best. Sketches · Stack.
+
+### 3. Make
+
+The chosen idea made real: site, app or game, with you watching it come together live. Site · App · Game.
+
+### 4. Launch
+
+Every file, a simple guide and a launch-day checklist. I stay on call for the first month. Files · Guide · Launch.
+
+## Projects
+
+All 24 projects are live. Open any of them and try it.
+
+### Gathering Hub
+
+https://gatheringhub.vercel.app — 21 party games for friends and family, played together on one phone, from Imposter and Hot Bomb to Truth or Dare.
+
+### Konoz Bag
+
+https://konoz-bag.vercel.app — An online shop for bags offering a curated collection of stylish and premium bags with a smooth, modern shopping experience.
+
+### Quran Recitations
+
+https://quran-recitings.vercel.app — A Quran memorization and review app with the full Quran text, recitation playback from renowned reciters, a memorization plan, and family tracking.
+
+### UN Lab
+
+https://un-lab.vercel.app — An interactive science laboratory: a chemical reaction simulator with a periodic table, more than 45 real reactions, and 20 chemistry calculators, plus physics, biology, and earth science labs.
+
+### POS Rayyan
+
+https://pos-rayyan.vercel.app — A point-of-sale system for managing sales, inventory, and transactions with an intuitive dashboard and real-time reporting.
+
+### Resume Creator
+
+https://resume-creator2.vercel.app — A modern resume builder with customizable templates, real-time preview, and export-to-PDF functionality for creating professional resumes.
+
+### IQ Test
+
+https://IQ-test121.vercel.app — An online intelligence quotient testing platform with timed quizzes, logic puzzles, and instant score calculation.
+
+### Noda Website Building
+
+https://noda-websitebuilding.vercel.app — A modern website building platform for creating and managing professional websites with an intuitive drag-and-drop interface.
+
+### Rayyan Aljamal
+
+https://rayyanaljamal.vercel.app — A bilingual personal portfolio and services site for Rayyan Aljamal, built with HTML, CSS, and JavaScript, offering web development, Meta verification help, phone troubleshooting, PC setup, and tech consultation.
+
+### Karkabeh
+
+https://karkabeh.vercel.app — A demo/showcase website made entirely for show, built to demonstrate design and functionality, not a live service.
+
+### AuraDirectory
+
+https://auradirectory.vercel.app — A bilingual verified web directory and search engine for discovering tools and websites, with instant fuzzy search, category filtering, bookmarks, and verified pricing info.
+
+### QR Code Generator
+
+https://qr-code-generator-drab-theta.vercel.app — A QR code generator for creating, saving, managing, and editing custom QR codes from one dashboard.
+
+### Halal Currency
+
+https://halal-currency.vercel.app — A cryptocurrency guide that lists major coins with live prices, market caps, and a Shariah ruling for each one, helping users check whether a coin is considered halal.
+
+### School Attendance
+
+https://school-attendance-woad.vercel.app — A school attendance platform for tracking student attendance by class period, managing weekly timetables, and sending instant WhatsApp and SMS alerts to parents of absent students.
+
+### Racket Lab
+
+https://racket-lab-jo.com — A premium padel store and showroom in Jordan selling 100% authentic NOX, Babolat, Adidas, and Bullpadel rackets with cash on delivery and delivery across Jordan in 24 to 48 hours.
+
+### Future Thinkers
+
+https://f-thinkers.vercel.app — The Future Thinkers Club platform: Jordanian school students networking, reading, and building entrepreneurial projects across Jordanian schools.
+
+### Loot Radar
+
+https://loot-free.vercel.app — Loot Radar, never miss a free game: tracks 100% free games and giveaways across PC, PlayStation, Xbox, and Switch, with alerts and savings tracking.
+
+### Salaty Game Hall Management
+
+https://salaty-app.vercel.app — Salaty, a point-of-sale and management system for billiard and PlayStation game halls in Jordan: live session timers, automatic invoices exact to the fils, per-device pricing and offers, orders, and an audit log — all in Arabic.
+
+### NOOR Quran Recitation App
+
+https://noor-two-blond.vercel.app — NOOR, a Quran recitation and memorization app: read all 114 surahs, listen to eight reciters, memorize with hifz mode, track a khatmah, and check prayer times, all in Arabic and English, installable as an app.
+
+### Tall Order
+
+https://tall-order-burger-bar.vercel.app — A burger bar site with booking, in English and Arabic.
+
+### Tumble
+
+https://tumble-coffee-animation.vercel.app — A coffee shop site with a working roast shop, in English and Arabic.
+
+### Kerb
+
+https://kerb-sneaker-store.vercel.app — A sneaker store with a loud, modern look.
+
+### Vesper
+
+https://vesper-web-development.vercel.app — A luxury watch maison site: viewing reservations and anatomy studies.
+
+### Interview Copilot
+
+https://arabic-ai-interview-assistant.vercel.app — An Arabic AI interview coach that listens, transcribes and grades you.
+
+## Contact
+
+- WhatsApp: +962 788 809 843 — https://wa.me/962788809843
+- Telegram: @Rayyanall — https://t.me/Rayyanall
+- Email: rayanaljamal550@gmail.com
+- GitHub: rayanhhhgfy-cyber — https://github.com/rayanhhhgfy-cyber
+- LinkedIn: Rayyan Aljamal — https://www.linkedin.com/in/rayan-aljamal-2087963a8
+- X: @RayyanAljamal — https://x.com/RayyanAljamal
+- Instagram: @ra.v25 — https://www.instagram.com/ra.v25
+
+This site was built entirely by Rayyan Aljamal.
