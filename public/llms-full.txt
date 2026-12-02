@@ -8,7 +8,7 @@ The site is a single page in English and Arabic (a language toggle at the top sw
 
 I'm Rayyan. I started building websites at twelve and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.
 
-- 25+ projects shipped
+- 26+ projects shipped
 - 4 years building (since 2022)
 - 2 Roblox games live
 - Speaks Arabic and English
@@ -58,7 +58,7 @@ Every file, a simple guide and a launch-day checklist. I stay on call for the fi
 
 ## Projects
 
-All 25 projects are live. Open any of them and try it.
+All 26 projects are live. Open any of them and try it.
 
 ### Gathering Hub
 
@@ -159,6 +159,10 @@ https://arabic-ai-interview-assistant.vercel.app — An Arabic AI interview coac
 ### Blue Lens
 
 https://bluelens-offcut.vercel.app — A marketing agency site for Blue Lens International, Kuwait: free diagnosis, services and the founder's story.
+
+### Telegram File Uploader
+
+https://telegram-file-uploader-sepia.vercel.app — Your files, stored on Telegram: split into parts, merged on download and SHA-256 verified. No passwords — one 32-character access code opens your files on any device, with upload, verify, download and delete, plus an admin dashboard.
 
 ## Contact
 
