@@ -33,6 +33,7 @@
 - [Vesper](https://vesper-web-development.vercel.app): A luxury watch maison site: viewing reservations and anatomy studies.
 - [Interview Copilot](https://arabic-ai-interview-assistant.vercel.app): An Arabic AI interview coach that listens, transcribes and grades you.
 - [Blue Lens](https://bluelens-offcut.vercel.app): A marketing agency site for Blue Lens International, Kuwait — free diagnosis, services and the founder's story.
+- [Telegram File Uploader](https://telegram-file-uploader-sepia.vercel.app): Your files, stored on Telegram — one 32-character code opens them on any device.
 
 ## Services
 
