@@ -38,7 +38,7 @@ export const SITE = {
   availableAr: "متاح لمشاريع جديدة",
   /** the numbers, each counted up by a cursor (Western digits in both languages) */
   stats: [
-    { value: 25, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
+    { value: 26, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
     { value: 4, suffix: "", label: "years building", labelAr: "سنوات بناء" },
     { value: 2, suffix: "", label: "Roblox games live", labelAr: "ألعاب روبلوكس مباشرة" },
   ],
@@ -57,10 +57,10 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens"];
+export const CLIENTS = ["Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader"];
 
 /**
- * The work grid — all 25 projects from his showroom, in showroom order. `img` is a cover in public/work/
+ * The work grid — all 26 projects from his showroom, in showroom order. `img` is a cover in public/work/
  * (3:2 works best; leave it empty for a colour stand-in), `tone` is the colour behind it (1–6, the --c
  * colours), `kind` the filter it sits under ("Web App" | "Store" | "AI"), `url` the live site.
  * The card shows the category only — no year.
@@ -91,6 +91,7 @@ export const WORK = [
   { id: "vesper", name: "Vesper", kind: "Web App", what: "A luxury watch maison site: viewing reservations and anatomy studies", whatAr: "موقع دار ساعات فاخرة: حجوزات معاينة ودراسات تشريحية", tone: 5, img: "/work/vesper.jpg", url: "https://vesper-web-development.vercel.app" },
   { id: "interview-copilot", name: "Interview Copilot", kind: "AI", what: "An Arabic AI interview coach that listens, transcribes and grades you", whatAr: "مدرب مقابلات بالذكاء الاصطناعي يستمع ويفرّغ ويقيّم", tone: 6, img: "/work/interview-copilot.jpg", url: "https://arabic-ai-interview-assistant.vercel.app" },
   { id: "blue-lens", name: "Blue Lens", kind: "Web App", what: "A marketing agency site for Blue Lens International, Kuwait — free diagnosis, services and the founder's story", whatAr: "موقع وكالة تسويق لبلولنس إنترناشونال في الكويت — تشخيص مجاني وخدمات وقصة المؤسس", tone: 1, img: "/work/bluelens.jpg", url: "https://bluelens-offcut.vercel.app" },
+  { id: "telegram-file-uploader", name: "Telegram File Uploader", kind: "Web App", what: "Your files, stored on Telegram — one 32-character code opens them on any device", whatAr: "ملفاتك مخزّنة على تيليجرام، يفتحها رمز واحد من 32 خانة على أي جهاز", tone: 2, img: "/work/telegram-file-uploader.jpg", url: "https://telegram-file-uploader-sepia.vercel.app" },
 ];
 export const FILTERS = ["All", "Web App", "Store", "AI"];
 
