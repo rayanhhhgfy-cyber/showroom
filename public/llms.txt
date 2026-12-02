@@ -32,6 +32,7 @@
 - [Kerb](https://kerb-sneaker-store.vercel.app): A sneaker store with a loud, modern look.
 - [Vesper](https://vesper-web-development.vercel.app): A luxury watch maison site: viewing reservations and anatomy studies.
 - [Interview Copilot](https://arabic-ai-interview-assistant.vercel.app): An Arabic AI interview coach that listens, transcribes and grades you.
+- [Blue Lens](https://bluelens-offcut.vercel.app): A marketing agency site for Blue Lens International, Kuwait — free diagnosis, services and the founder's story.
 
 ## Services
 
