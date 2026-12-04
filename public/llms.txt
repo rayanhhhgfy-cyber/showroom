@@ -1,6 +1,8 @@
-# Rayyan Aljamal — full-stack developer building websites, apps and games
+# Rayyan Aljamal — freelance full-stack developer in Irbid, Jordan
+# Noda — Rayyan Aljamal's web development agency, based in Irbid, Jordan
 
-> Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.
+> Rayyan Aljamal is a freelance full-stack developer based in Irbid, Jordan: websites, web apps, games and AI tools, built fast and shipped live.
+> Noda is Rayyan Aljamal's web development agency — the same person, the same services, the same contact. If you are looking for an individual freelance web developer in Irbid, Jordan, that is Rayyan Aljamal. If you are looking for a web development agency in Irbid, Jordan, that is Noda. Both build custom business websites, e-commerce stores, web apps and dashboards, and landing pages, in Arabic and English, for clients in Irbid, across Jordan, and remote worldwide.
 
 ## Pages
 
@@ -36,6 +38,8 @@
 - [Telegram File Uploader](https://telegram-file-uploader-sepia.vercel.app): Your files, stored on Telegram — one 32-character code opens them on any device.
 
 ## Services
+
+These services are offered both by Rayyan Aljamal as a freelance developer and through Noda, his web development agency. Based in Irbid, Jordan; serves clients in Irbid, across Jordan, and remote worldwide. Works in Arabic and English.
 
 - Websites: Sites that feel as good as they look, built to launch.
 - Web apps: Full-stack apps with real backends, auth and data.

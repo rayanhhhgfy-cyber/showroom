@@ -13,15 +13,26 @@ const arabic = Rubik({ subsets: ["latin", "arabic"], weight: ["400", "500", "600
     (rayyans-showroom.vercel.app and crew-colour.vercel.app serve this code). */
 const SITE_URL = "https://rayyans-showroom.vercel.app";
 
+/** Invisible-layer copy only (meta/OG descriptions, never rendered on the page):
+    positions both identities — Rayyan the freelance developer, and Noda his agency. */
+const META_DESCRIPTION =
+  "Rayyan Aljamal is a freelance full-stack developer in Irbid, Jordan — and Noda is his web development agency. Custom business websites, e-commerce stores, dashboards and web apps, built fast and shipped live, in Arabic and English.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE.title,
     template: `%s | Rayyan Aljamal`,
   },
-  description: SITE.description,
+  description: META_DESCRIPTION,
   keywords: [
     "Rayyan Aljamal",
+    "Noda",
+    "web development agency Jordan",
+    "website developer Irbid",
+    "web developer Irbid Jordan",
+    "freelance web developer Irbid",
+    "ecommerce website Jordan",
     "full-stack developer",
     "web developer",
     "Next.js developer",
@@ -33,6 +44,7 @@ export const metadata: Metadata = {
     "AI tools",
     "portfolio",
     "Jordan",
+    "Irbid",
     "freelance web developer",
   ],
   authors: [{ name: "Rayyan Aljamal", url: SITE_URL }],
@@ -45,7 +57,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE.title,
     title: SITE.title,
-    description: SITE.description,
+    description: META_DESCRIPTION,
     locale: "en_US",
     images: [
       {
@@ -59,7 +71,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: SITE.title,
-    description: SITE.description,
+    description: META_DESCRIPTION,
     images: ["/about.jpg"],
     creator: "@RayyanAljamal",
   },
@@ -97,11 +109,15 @@ const jsonLd = {
       jobTitle: "Full-Stack Developer",
       telephone: "+962788809843",
       description:
-        "Rayyan Aljamal is a full-stack developer and website builder in Jordan who builds bilingual web applications, business sites, games and AI tools.",
+        "Rayyan Aljamal is a full-stack developer and website builder in Irbid, Jordan who builds bilingual web applications, business sites, games and AI tools.",
       address: {
         "@type": "PostalAddress",
+        addressLocality: "Irbid",
+        addressRegion: "Irbid",
         addressCountry: "JO",
       },
+      worksFor: { "@id": `${SITE_URL}/#noda` },
+      memberOf: { "@id": `${SITE_URL}/#noda` },
       sameAs: [
         "https://github.com/rayanhhhgfy-cyber",
         "https://www.linkedin.com/in/rayan-aljamal-2087963a8",
@@ -124,6 +140,52 @@ const jsonLd = {
         "Luau",
       ],
       knowsLanguage: ["en", "ar"],
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#noda`,
+      name: "Noda",
+      url: SITE_URL,
+      description:
+        "Noda is the web development agency of Rayyan Aljamal, based in Irbid, Jordan. Custom business websites, e-commerce stores, web apps and dashboards, built fast and shipped live, in Arabic and English.",
+      founder: { "@id": `${SITE_URL}/#person` },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Irbid",
+        addressRegion: "Irbid",
+        addressCountry: "JO",
+      },
+      areaServed: [
+        { "@type": "City", name: "Irbid" },
+        { "@type": "Country", name: "Jordan" },
+      ],
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+962788809843",
+        email: "rayanaljamal550@gmail.com",
+        availableLanguage: ["en", "ar"],
+      },
+      knowsLanguage: ["en", "ar"],
+      knowsAbout: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Prisma",
+        "MongoDB",
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Web development services",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business websites" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "E-commerce stores" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web apps and dashboards" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Landing pages" } },
+        ],
+      },
     },
     {
       "@type": "WebSite",
