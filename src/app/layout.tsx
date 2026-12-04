@@ -59,12 +59,13 @@ export const metadata: Metadata = {
     title: SITE.title,
     description: META_DESCRIPTION,
     locale: "en_US",
+    alternateLocale: ["ar_JO"],
     images: [
       {
-        url: "/about.jpg",
-        width: 1290,
-        height: 1720,
-        alt: "Rayyan Aljamal",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Rayyan Aljamal — full-stack developer in Irbid, Jordan · Noda web development agency",
       },
     ],
   },
@@ -72,7 +73,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE.title,
     description: META_DESCRIPTION,
-    images: ["/about.jpg"],
+    images: ["/og-image.png"],
     creator: "@RayyanAljamal",
   },
   verification: {

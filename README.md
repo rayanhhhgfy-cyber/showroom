@@ -18,9 +18,14 @@ npm run dev
 
 Open http://localhost:3000.
 
+## Deploy
+
+Production is the Vercel project `showroom` (branch `main`), live at
+https://rayyans-showroom.vercel.app. Every push to `main` deploys.
+
 ## Notes
 
-- All pictures are local, in `public/` — the portrait cut-out, the about photo, and the six project covers.
+- All pictures are local, in `public/` — the portrait cut-out, the about photo, and the project covers.
 - No database is needed: `/api/health` returns `{"ok":true,"db":false}` when no `DATABASE_URL` is set.
 
 ---
