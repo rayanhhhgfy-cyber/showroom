@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Gloock, Onest, Rubik, Spline_Sans_Mono } from "next/font/google";
-import { SITE, WORK } from "@/data/site";
+import { FAQ, SITE, WORK } from "@/data/site";
 import "./globals.css";
 /** Gloock (a high-contrast serif) for her name and the headings, Onest for text, Spline Sans Mono for the build's labels, Rubik for Arabic */
 const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
@@ -214,6 +214,14 @@ const jsonLd = {
         url: p.url,
         applicationCategory: "WebApplication",
         author: { "@id": `${SITE_URL}/#person` },
+      })),
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQ.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
       })),
     },
   ],

@@ -69,9 +69,7 @@ function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean
   return (
     <a
       className={`wk-card${wide ? " wide" : ""}`}
-      href={w.url}
-      target="_blank"
-      rel="noreferrer"
+      href={`/projects/${w.id}`}
       data-scene
       ref={ref}
       style={hidden ? { display: "none" } : undefined}
@@ -87,7 +85,7 @@ function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean
           </div>
         )}
         <span className="wk-chip" ref={chip}>
-          <b>{t.viewSite}</b>
+          <b>{t.viewProject}</b>
         </span>
       </div>
       <div className="wk-cap">

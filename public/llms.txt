@@ -6,7 +6,8 @@
 
 ## Pages
 
-- [Home](https://rayyans-showroom.vercel.app/): Portfolio homepage, in English and Arabic (language toggle at the top). Sections: Work, About, Services, Process, Quotes, Contact.
+- [Home](https://rayyans-showroom.vercel.app/): Portfolio homepage, in English and Arabic (language toggle at the top). Sections: Work, About, Services, Process, Quotes, FAQ, Contact.
+- [Project pages](https://rayyans-showroom.vercel.app/projects/gathering-hub): every project has its own page with its description and a link to the live site — e.g. /projects/racket-lab, /projects/noor, /projects/salaty.
 
 ## Projects
 

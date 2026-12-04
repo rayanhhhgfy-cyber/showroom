@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
+import { WORK } from "@/data/site";
 
 // Canonical domain: the showroom URL is the one with the Search Console
-// history and verification, so the sitemap lists it. Crew Colour is a
-// single-page site (sections are anchors, not routes), so the homepage is
-// the only crawlable URL.
+// history and verification, so the sitemap lists it. The homepage plus one
+// detail page per project (/projects/<slug>).
 // No lastModified: the page changes only when the code changes, and a
 // build-time stamp on the URL is a false signal. lastModified is optional,
 // and no date beats a wrong one.
@@ -16,5 +16,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...WORK.map((w) => ({
+      url: `${SITE_URL}/projects/${w.id}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }

@@ -13,6 +13,7 @@ export const SITE = {
     { id: "work", en: "Work", ar: "الأعمال" },
     { id: "about", en: "About", ar: "عنّي" },
     { id: "services", en: "Services", ar: "الخدمات" },
+    { id: "faq", en: "FAQ", ar: "الأسئلة الشائعة" },
     { id: "contact", en: "Contact", ar: "تواصل" },
   ],
   talk: "Say hello",
@@ -142,6 +143,20 @@ export const QUOTES = [
   { text: "Make sure that you don't give me anything but the best you can do.", textAr: "تأكد أنك لا تعطيني إلا أفضل ما تستطيع.", who: "Rayyan Aljamal", whoAr: "ريان الجمل", role: "Full-stack developer", roleAr: "مطوّر متكامل", tone: 2 },
   { text: "We read more, think deeper, and build the future.", textAr: "«نقرأ أكثر، نفكر أعمق، ونصنع المستقبل»", who: "Future Thinkers Club", whoAr: "نادي مفكري المستقبل", role: "Club motto", roleAr: "شعار النادي", tone: 4 },
   { text: "This site was built entirely by Rayyan Aljamal.", textAr: "«هذا الموقع بُني بالكامل بواسطة ريان الجمل»", who: "Rayyan Aljamal", whoAr: "ريان الجمل", role: "On every site he ships", roleAr: "على كل موقع ينشره", tone: 3 },
+];
+
+/**
+ * Frequently asked questions, in both languages. Every answer is a fact
+ * already stated elsewhere on the site (services, process, contact) — no
+ * price is promised here: each project is quoted on its own.
+ */
+export const FAQ = [
+  { q: "What do you build?", qAr: "ماذا تبني؟", a: "Business websites, web apps and dashboards, e-commerce and POS systems, and landing pages.", aAr: "مواقع أعمال، وتطبيقات ويب ولوحات تحكم، ومتاجر إلكترونية وأنظمة نقاط بيع، وصفحات هبوط." },
+  { q: "How much does a website cost?", qAr: "كم يكلف الموقع؟", a: "Every project is priced on its own. Tell me what you're making and I'll send you a plan and a price the same week — the quote is free.", aAr: "كل مشروع له سعره الخاص. أخبرني بما تصنعه وسأرسل لك خطة وسعراً في الأسبوع نفسه — والعرض مجاني." },
+  { q: "Where are you based?", qAr: "أين تقيم؟", a: "Irbid, Jordan — and I work with clients worldwide, in Arabic and English.", aAr: "في إربد، الأردن — وأعمل مع عملاء حول العالم، بالعربية والإنجليزية." },
+  { q: "What do you build with?", qAr: "بماذا تبني؟", a: "Next.js, React, React Native, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Prisma and MongoDB — plus Roblox Studio and Luau for games.", aAr: "Next.js وReact وReact Native وTypeScript وTailwind CSS وNode.js وPostgreSQL وPrisma وMongoDB — إضافة إلى Roblox Studio وLuau للألعاب." },
+  { q: "How do we start?", qAr: "كيف نبدأ؟", a: "Message me on WhatsApp (+962 788 809 843) or Telegram (@Rayyanall), or use the contact form below. We talk for half an hour and I send you a plan and a price the same week.", aAr: "راسلني على واتساب (+962 788 809 843) أو تيليجرام (@Rayyanall)، أو استخدم نموذج التواصل أدناه. نتحدث نصف ساعة وأرسل لك خطة وسعراً في الأسبوع نفسه." },
+  { q: "Do you work with clients outside Jordan?", qAr: "هل تعمل مع عملاء خارج الأردن؟", a: "Yes — I work with clients anywhere in the world, in Arabic and English.", aAr: "نعم — أعمل مع عملاء في أي مكان في العالم، بالعربية والإنجليزية." },
 ];
 
 export const CONTACT = {

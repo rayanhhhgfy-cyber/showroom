@@ -8,7 +8,7 @@ Rayyan Aljamal is a freelance full-stack developer based in Irbid, Jordan: websi
 - **Rayyan Aljamal** — an individual freelance full-stack developer in Irbid, Jordan. Hire him directly for a custom website, web app, game or AI tool.
 - **Noda** — Rayyan Aljamal's web development agency, based in Irbid, Jordan. The same person, the same services, the same contact — Noda is the agency name for the same work: custom business websites, e-commerce stores, web apps and dashboards, and landing pages, in Arabic and English, for clients in Irbid, across Jordan, and remote worldwide.
 
-The site is a single page in English and Arabic (a language toggle at the top switches the whole page; there are no separate /ar URLs). The content below is the English version. Sections: Work, About, Services, Process, Quotes, Contact.
+The site is a single page in English and Arabic (a language toggle at the top switches the whole page; there are no separate /ar URLs), plus one detail page per project under /projects/<slug>. The content below is the English version. Sections: Work, About, Services, Process, Quotes, FAQ, Contact.
 
 ## About
 

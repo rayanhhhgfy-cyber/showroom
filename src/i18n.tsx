@@ -26,7 +26,12 @@ export const STRINGS = {
     kindWebApp: "Web App",
     kindStore: "Store",
     kindAI: "AI",
-    viewSite: "View site ↗",
+    viewProject: "View project ↗",
+    faqLabel: "Frequently asked",
+    faqHeading: "Questions, [answered.]",
+    projectBack: "Back to projects",
+    projectLiveDemo: "View live site ↗",
+    projectSourceNote: "Source code available on request",
     aboutLabel: "About me",
     aboutHeading: "Hello, I'm [Rayyan.]",
     servicesLabel: "What I do",
@@ -55,7 +60,12 @@ export const STRINGS = {
     kindWebApp: "تطبيق ويب",
     kindStore: "متجر",
     kindAI: "ذكاء اصطناعي",
-    viewSite: "عرض الموقع ↗",
+    viewProject: "عرض المشروع ↗",
+    faqLabel: "الأسئلة الشائعة",
+    faqHeading: "الأسئلة [وأجوبتها.]",
+    projectBack: "العودة إلى الأعمال",
+    projectLiveDemo: "عرض الموقع المباشر ↗",
+    projectSourceNote: "الكود المصدري متاح عند الطلب",
     aboutLabel: "عنّي",
     aboutHeading: "مرحباً، أنا [ريان.]",
     servicesLabel: "ماذا أفعل",
@@ -120,7 +130,8 @@ const LangCtx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({
   setLang: () => {},
 });
 
-export function LangProvider({ children }: { children: ReactNode }) {
+/** `title` overrides the document title (project detail pages pass their own); without it the site title is used. */
+export function LangProvider({ children, title }: { children: ReactNode; title?: { en: string; ar: string } }) {
   const [lang, setLangState] = useState<Lang>(() => {
     try {
       return typeof window !== "undefined" && window.localStorage.getItem(LANG_KEY) === "ar" ? "ar" : "en";
@@ -136,8 +147,8 @@ export function LangProvider({ children }: { children: ReactNode }) {
     } catch {
       /* storage unavailable — the choice just doesn't persist */
     }
-    document.title = lang === "ar" ? AR_TITLE : EN_TITLE;
-  }, [lang]);
+    document.title = title ? pick(lang, title.en, title.ar) : lang === "ar" ? AR_TITLE : EN_TITLE;
+  }, [lang, title]);
   return <LangCtx.Provider value={{ lang, setLang: setLangState }}>{children}</LangCtx.Provider>;
 }
 

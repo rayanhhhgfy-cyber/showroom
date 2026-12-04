@@ -5,6 +5,7 @@ import { About } from "@/components/About";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
 import { Quotes } from "@/components/Quotes";
+import { FAQSection } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
 import { Smooth, FixedNav } from "@/components/Smooth";
 import { Selection } from "@/components/Selection";
@@ -31,6 +32,7 @@ export default function Page() {
         <Services />
         <Process />
         <Quotes />
+        <FAQSection />
         <Contact />
       </main>
       <Selection />
