@@ -1,12 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useRef, useState } from "react";
 import { FILTERS, WORK } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { T } from "@/components/T";
-import { useBuildScene } from "@/components/SectionBuild";
+import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
 
 /**
@@ -18,16 +16,11 @@ import { pick, useLang } from "@/i18n";
 export function Work() {
   const { lang, t, lbl } = useLang();
   const [filter, setFilter] = useState("All");
-  const headRef = useBuildScene<HTMLDivElement>(t.workLabel, { layers: 35, count: 8, lang });
+  const headRef = useReveal<HTMLDivElement>();
   const shown = WORK.filter((w) => filter === "All" || w.kind === filter);
   const countFor = (f: string) => (f === "All" ? WORK.length : WORK.filter((w) => w.kind === f).length);
   const filterLabel = (f: string) =>
     f === "All" ? t.filterAll : f === "Web App" ? t.kindWebApp : f === "Store" ? t.kindStore : t.kindAI;
-
-  // the grid re-forms when a filter changes: let ScrollTrigger re-measure it
-  useEffect(() => {
-    ScrollTrigger.refresh();
-  }, [filter]);
 
   return (
     <section className="work" id="work" aria-label={t.workLabel}>
@@ -58,7 +51,7 @@ export function Work() {
 
 function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean; hidden: boolean }) {
   const { lang, t, lbl } = useLang();
-  const ref = useBuildScene<HTMLAnchorElement>(w.name, { layers: 35, count: 6, lang });
+  const ref = useReveal<HTMLAnchorElement>();
   const chip = useRef<HTMLSpanElement>(null);
   const onMove = (e: React.PointerEvent<HTMLDivElement>) => {
     const r = e.currentTarget.getBoundingClientRect();
@@ -77,8 +70,10 @@ function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean
     >
       <div className="wk-media" data-b="scan" data-label={lbl("Image")} onPointerMove={onMove}>
         {w.img ? (
+          /* Konoz Bag's cover is 16:9 and its card is narrow: object-fit: cover cropped the text off
+             both edges, so this one shows the whole image instead. */
           // eslint-disable-next-line @next/next/no-img-element -- a project cover, shown as is
-          <img src={w.img} alt="" />
+          <img src={w.img} alt="" style={w.id === "konoz-bag" ? { objectFit: "contain", background: "var(--paper)" } : undefined} />
         ) : (
           <div className="stand" style={{ background: `var(--c${w.tone})` }}>
             {w.name[0]}

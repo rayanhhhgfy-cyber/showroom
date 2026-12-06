@@ -2,13 +2,13 @@
 
 import { ABOUT, SITE } from "@/data/site";
 import { Words } from "@/components/Heading";
-import { useBuildScene } from "@/components/SectionBuild";
+import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
 
 /** About him: his photo on the left, the words on the right, facts and tools below. */
 export function About() {
   const { lang, t, lbl } = useLang();
-  const ref = useBuildScene<HTMLElement>(t.aboutLabel, { layers: 52, count: 8, lang });
+  const ref = useReveal<HTMLElement>();
   const name = pick(lang, SITE.name, SITE.nameAr);
   return (
     <section className="about" id="about" data-scene ref={ref} aria-label={t.aboutLabel}>

@@ -17,7 +17,7 @@ const AR_TITLE = "ريان الجمل — مطوّر متكامل يبني ال�
 /** Fixed UI strings that are not part of the content in src/data/site.ts. */
 export const STRINGS = {
   en: {
-    langShort: "عربي",
+    langShort: "AR",
     langLabel: "Switch to Arabic",
     clientsLabel: "Projects I've built and shipped",
     workLabel: "Selected work",

@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Gloock, Onest, Rubik, Spline_Sans_Mono } from "next/font/google";
+import { Gloock, IBM_Plex_Sans_Arabic, Onest, Spline_Sans_Mono } from "next/font/google";
 import { FAQ, SITE, WORK } from "@/data/site";
 import "./globals.css";
-/** Gloock (a high-contrast serif) for her name and the headings, Onest for text, Spline Sans Mono for the build's labels, Rubik for Arabic */
+/** Gloock (a high-contrast serif) for her name and the headings, Onest for text, Spline Sans Mono for the build's labels, IBM Plex Sans Arabic for Arabic (all three faces in RTL — Gloock, Onest and Spline Sans Mono have no Arabic glyphs) */
 const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
 const sans = Onest({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 const mono = Spline_Sans_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
-const arabic = Rubik({ subsets: ["latin", "arabic"], weight: ["400", "500", "600", "700", "800"], variable: "--font-ar", display: "swap" });
+const arabic = IBM_Plex_Sans_Arabic({ subsets: ["latin", "arabic"], weight: ["400", "500", "600", "700"], variable: "--font-ar", display: "swap" });
 
 /** Canonical domain: the showroom URL carries the Search Console history
     and verification, so it is the canonical for both deployments

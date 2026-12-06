@@ -5,7 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { STEPS } from "@/data/site";
 import { Words } from "@/components/Heading";
-import { useBuildScene } from "@/components/SectionBuild";
+import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
 
 /**
@@ -17,7 +17,7 @@ import { pick, useLang } from "@/i18n";
  */
 export function Process() {
   const { lang, t, lbl } = useLang();
-  const sectionRef = useBuildScene<HTMLElement>(t.processLabel, { layers: 44, count: 8, lang });
+  const sectionRef = useReveal<HTMLElement>();
   const trackRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLElement>(null);
 

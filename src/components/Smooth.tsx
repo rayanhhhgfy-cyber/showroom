@@ -17,13 +17,14 @@ export function Smooth() {
     lenis.on("scroll", ScrollTrigger.update);
     const tick = (t: number) => lenis.raf(t * 1000);
     gsap.ticker.add(tick); gsap.ticker.lagSmoothing(0);
-    // in-page links glide
+    // in-page links glide — the offset matches scroll-margin-top in globals.css, so the section
+    // lands below the fixed pill nav instead of under it
     const go = (e: MouseEvent) => {
       const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
       const id = a?.getAttribute("href");
       if (!a || !id || id === "#") return;
       const t = document.querySelector(id); if (!t) return;
-      e.preventDefault(); lenis.scrollTo(t as HTMLElement, { offset: -20, duration: 1.4 });
+      e.preventDefault(); lenis.scrollTo(t as HTMLElement, { offset: -110, duration: 1.4 });
     };
     document.addEventListener("click", go);
     return () => { document.removeEventListener("click", go); gsap.ticker.remove(tick); lenis.destroy(); };

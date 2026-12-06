@@ -36,7 +36,6 @@ export default function Page() {
         <Contact />
       </main>
       <Selection />
-      <div className="status sec-status" aria-live="polite"><i /><span className="st-text" /><span className="st-bar"><b /></span></div>
     </LangProvider>
   );
 }

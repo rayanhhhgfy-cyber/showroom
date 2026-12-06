@@ -3,13 +3,13 @@
 import { useEffect, useState } from "react";
 import { CONTACT, SITE } from "@/data/site";
 import { Words } from "@/components/Heading";
-import { useBuildScene } from "@/components/SectionBuild";
+import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
 
 /** Contact: the big line, his email with a copy button, his live time, and the footer. */
 export function Contact() {
   const { lang, t, lbl } = useLang();
-  const ref = useBuildScene<HTMLElement>(t.contactLabel, { layers: 91, count: 10, lang });
+  const ref = useReveal<HTMLElement>();
   const [copied, setCopied] = useState(false);
   const [time, setTime] = useState("");
   useEffect(() => {

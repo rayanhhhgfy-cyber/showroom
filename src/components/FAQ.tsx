@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FAQ } from "@/data/site";
 import { Words } from "@/components/Heading";
-import { useBuildScene } from "@/components/SectionBuild";
+import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
 
 /**
@@ -14,7 +14,7 @@ import { pick, useLang } from "@/i18n";
  */
 export function FAQSection() {
   const { lang, t, lbl } = useLang();
-  const headRef = useBuildScene<HTMLDivElement>(t.faqLabel, { layers: 24, count: 6, lang });
+  const headRef = useReveal<HTMLDivElement>();
   const [open, setOpen] = useState(0);
   return (
     <section className="faq" id="faq" aria-label={t.faqLabel}>

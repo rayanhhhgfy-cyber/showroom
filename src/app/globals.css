@@ -8,9 +8,16 @@
   --mono: var(--font-mono), "Spline Sans Mono", ui-monospace, monospace;
   --pad: clamp(20px, 3.9vw, 60px);
 }
-/* Arabic: Rubik carries the display and mono faces (Gloock and Spline Sans Mono have no Arabic glyphs) */
-html[dir="rtl"] { --font-display: var(--font-ar); --font-mono: var(--font-ar); }
+/* Arabic: IBM Plex Sans Arabic carries ALL THREE faces in RTL (Gloock, Onest and Spline Sans Mono have no
+   Arabic glyphs) — the --font-sans override is what keeps nav links, buttons and eyebrows from falling back
+   to missing-glyph boxes. */
+html[dir="rtl"] { --font-display: var(--font-ar); --font-sans: var(--font-ar); --font-mono: var(--font-ar); }
 [dir="rtl"] body { font-family: var(--font-ar), var(--font-sans), ui-sans-serif, system-ui, sans-serif; }
+/* anchored sections sit below the fixed pill nav instead of under it (the Lenis offset in Smooth.tsx matches) */
+section[id] { scroll-margin-top: 110px; }
+/* fast scroll reveal for everything below the hero: a short fade-and-rise, in as soon as 10% shows */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .2s ease-out, transform .2s ease-out; }
+.reveal.in { opacity: 1; transform: none; }
 * { box-sizing: border-box; }
 html, body { margin: 0; overflow-x: clip; background: var(--bg); }
 html { font-synthesis: none; } /* Gloock has one weight: never fake a bold */ /* clip, never hidden: hidden breaks position: sticky */
@@ -29,8 +36,13 @@ a { color: inherit; text-decoration: none; }
    keeps it from getting too tall on ultra-wide screens. */
 .bigname { position: absolute; left: 0; right: 0; top: 7%; z-index: 1; margin: 0; text-align: center; font: 400 min(29vw, 62vh)/.8 var(--display); letter-spacing: -.02em; color: var(--c1); white-space: nowrap; }
 .bigname span { display: inline-block; }
-.portrait { position: absolute; left: 50%; bottom: 0; z-index: 2; translate: -50% 0; height: 95%; aspect-ratio: 2 / 3; }
+/* Width-capped (not height-driven): at 95% height the 2:3 cut-out was ~40vw wide on a 16:9 screen and its
+   dark sleeve ran over the copy on the left and the stats on the right. At 32vw the portrait ends at 34vw /
+   66vw, clear of the copy (ends 28vw) and the stats (start ~72vw). */
+.portrait { position: absolute; left: 50%; bottom: 0; z-index: 2; translate: -50% 0; width: min(32vw, 480px); height: auto; aspect-ratio: 2 / 3; max-height: 95%; }
 .portrait img, .silhouette { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+/* soften the flat bottom crop right above the marquee: the cut-out fades out over its last 12% */
+.portrait img { -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%); mask-image: linear-gradient(to bottom, #000 88%, transparent 100%); }
 .note { position: absolute; z-index: 4; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px 9px 12px; border-radius: 4px 20px 20px 20px; background: var(--c); color: #fff;
   font: 600 clamp(14px, 1.1vw, 17px) var(--sans); white-space: nowrap; box-shadow: 0 10px 24px -12px rgba(20, 24, 40, .5); }
 .note svg { position: absolute; left: -16px; top: -16px; fill: var(--c); stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; }
@@ -57,8 +69,8 @@ a { color: inherit; text-decoration: none; }
 .menu-hl.on { opacity: 1; scale: 1; }
 .talk { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: var(--ink); color: #fff; font: 600 15px var(--sans); white-space: nowrap; transition: background .3s; }
 .talk:hover { background: var(--c1); }
-/* the words, bottom left */
-.copy { position: absolute; left: 4vw; bottom: 7%; z-index: 3; width: min(26vw, 420px); }
+/* the words, bottom left — narrowed so the column ends well clear of the portrait's left edge */
+.copy { position: absolute; left: 4vw; bottom: 7%; z-index: 3; width: min(24vw, 380px); }
 .hello { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font: 600 clamp(17px, 1.4vw, 21px) var(--sans); }
 .hello i { font-style: normal; }
 .line { margin: 0; font: 400 clamp(34px, 3.4vw, 58px)/.98 var(--display); letter-spacing: -.02em; }
@@ -136,7 +148,7 @@ a { color: inherit; text-decoration: none; }
 }
 @media (max-width: 1100px) { .links { display: none; } .nav { grid-template-columns: 1fr auto; } }
 @media (max-height: 760px) and (min-width: 901px) { .intro { display: none; } }
-@media (max-width: 1200px) and (min-width: 901px) { .stats span { font-size: 12px; } .stats { gap: 22px; } }
+@media (max-width: 1200px) and (min-width: 901px) { .stats span { font-size: 12px; } .stats { gap: 22px; } /* narrower portrait here too: at 1024×768 the 32vw cut-out ran 12px into the "26+" stat */ .portrait { width: min(26vw, 400px); } }
 /* phones and tablets held upright: her name on top, the portrait below, the words over its foot */
 @media (max-width: 900px), (max-aspect-ratio: 4 / 5) {
   .hero { min-height: 660px; }
@@ -146,7 +158,7 @@ a { color: inherit; text-decoration: none; }
   .lang-toggle { height: 40px; padding: 0 14px; font-size: 14px; }
   .bigname { top: 76px; font-size: min(29vw, 26vh); } /* same 3.18x ratio: 36vw made the word ~115vw on a phone */
   /* the portrait fills the gap between the name and the card, so her head and shoulders show above it */
-  .portrait { top: 160px; bottom: 190px; height: auto; max-width: 100%; aspect-ratio: 4 / 5; }
+  .portrait { top: 160px; bottom: 190px; width: auto; height: auto; max-width: 100%; aspect-ratio: 4 / 5; }
   .note { font-size: 12.5px; padding: 7px 12px 7px 10px; }
   .note b { display: none; }
   .note svg { width: 16px; height: 16px; left: -12px; top: -12px; }
@@ -162,7 +174,7 @@ a { color: inherit; text-decoration: none; }
   .st-bar { width: 50px; }
   .replay { left: auto; right: 20px; top: auto; bottom: 230px; }
 }
-@media (prefers-reduced-motion: reduce) { .status i { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .status i { animation: none; } .reveal { opacity: 1; transform: none; transition: none; } }
 /* ═════════════════ the rest of the page ═════════════════ */
 [data-scene] { position: relative; }
 .label { margin: 0; font: 500 16px var(--sans); color: var(--dim); }
@@ -173,14 +185,17 @@ a { color: inherit; text-decoration: none; }
 section.work, section.services, section.quotes, section.faq { padding: 130px 14px 0; }
 section.work > *, section.services > *, section.faq > *, .process .sec-head { max-width: 1600px; margin-left: auto; margin-right: auto; }
 .sec-head { padding: 0 10px; }
-/* the fixed bar, after the hero */
-.pill-nav { position: fixed; left: 50%; top: 14px; z-index: 50; display: flex; align-items: center; gap: 14px; padding: 6px 6px 6px 8px; border-radius: 999px;
+/* the fixed bar, after the hero — avatar only, no name: the full "Rayyan Aljamal" label squeezed the
+   Work/About links until they overlapped and wrapped. max-width keeps the pill inside the viewport. */
+.pill-nav { position: fixed; left: 50%; top: 14px; z-index: 50; display: flex; align-items: center; gap: 14px; max-width: calc(100vw - 28px); padding: 6px 6px 6px 8px; border-radius: 999px; white-space: nowrap;
   background: rgba(255, 255, 255, .8); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); box-shadow: 0 0 0 1px var(--line), 0 12px 30px -14px rgba(20, 24, 40, .35);
   translate: -50% -140%; opacity: 0; transition: translate .6s cubic-bezier(.2, .8, .2, 1), opacity .4s; }
 .pill-nav.on { translate: -50% 0; opacity: 1; }
-.pill-nav .brand { font-size: 19px; }
+.pill-nav .brand { flex: none; font-size: 19px; }
+.pill-nav .brand span { display: none; }
 .pill-nav .brand img { width: 34px; height: 34px; }
-.pill-nav .menu { padding: 0; background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.pill-nav .menu { flex: none; padding: 0; background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.pill-nav .menu a { white-space: nowrap; }
 .pill-nav .menu-hl { top: 0; bottom: 0; }
 .pill-nav .pn-talk { padding: 11px 18px; border-radius: 999px; background: var(--ink); color: #fff; font: 600 14px var(--sans); white-space: nowrap; transition: background .3s; }
 .pill-nav .pn-talk:hover { background: var(--c1); }
@@ -233,9 +248,13 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
 .ab-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 30px 0 0; padding: 0; list-style: none; }
 .ab-tools li { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); font: 500 14px var(--sans); }
 .ab-tools li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
-/* services */
+/* services — shorter tiles with a numbered accent at the top, so the upper half is no longer empty */
 .sv-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.sv-tile { position: relative; display: flex; flex-direction: column; min-height: 460px; padding: 26px; border-radius: 26px; overflow: hidden; isolation: isolate; transition: translate .5s cubic-bezier(.2, .8, .2, 1); }
+.sv-tile { position: relative; display: flex; flex-direction: column; min-height: 380px; padding: 26px; border-radius: 26px; overflow: hidden; isolation: isolate; transition: translate .5s cubic-bezier(.2, .8, .2, 1); }
+.sv-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.sv-num { display: inline-grid; place-items: center; min-width: 44px; height: 30px; padding: 0 10px; border-radius: 999px; background: rgba(255, 255, 255, .28); font: 600 13px var(--mono); letter-spacing: .04em; }
+.sv-tile.t3 .sv-num, .sv-tile.t4 .sv-num, .sv-tile.t5 .sv-num { background: rgba(255, 255, 255, .55); }
+.sv-dot { width: 12px; height: 12px; border-radius: 50%; background: rgba(255, 255, 255, .85); box-shadow: 0 0 0 4px rgba(255, 255, 255, .25); }
 .sv-tile:hover { translate: 0 -6px; }
 .sv-bg { position: absolute; inset: 0; z-index: -1; }
 .sv-tile.t1, .sv-tile.t2 { color: #fff; }
@@ -319,11 +338,9 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
 .pd-what { max-width: 760px; margin: 20px 0 0; font-size: clamp(18px, 1.4vw, 22px); line-height: 1.55; color: #2a2d34; }
 .pd-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 34px; }
 .pd-note { color: var(--dim); font-size: 15px; }
-/* the status pill for the builds below the hero */
-.sec-status { position: fixed; bottom: 22px; z-index: 60; }
 @media (max-width: 1100px) {
   .sv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .sv-tile { min-height: 360px; }
+  .sv-tile { min-height: 320px; }
 }
 @media (max-width: 900px) {
   .pill-nav { top: 12px; gap: 0; }
@@ -355,7 +372,6 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
   .ct-time { margin: 0; }
   .ct-foot { flex-direction: column; align-items: flex-start; }
   .ct-foot nav { flex-wrap: wrap; gap: 14px; }
-  .sec-status { bottom: 14px; }
   .pd { padding: 24px 16px 90px; }
   .pd-name { display: none; }
   .pd-hero img, .pd-hero .stand { aspect-ratio: 4 / 3; max-height: none; }
@@ -364,6 +380,6 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
 }
 @media (max-width: 600px) {
   .sv-grid { grid-template-columns: 1fr; }
-  .sv-tile { min-height: 300px; }
+  .sv-tile { min-height: 280px; }
 }
 @media (prefers-reduced-motion: reduce) { .mq-track, .ct-time i { animation: none; } .faq-a, .faq-plus { transition: none; } }
