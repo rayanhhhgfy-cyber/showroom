@@ -16,10 +16,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    {
+      url: `${SITE_URL}/services`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     ...WORK.map((w) => ({
       url: `${SITE_URL}/projects/${w.id}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    // Arabic versions of the project pages (same content, Arabic UI).
+    ...WORK.map((w) => ({
+      url: `${SITE_URL}/ar/projects/${w.id}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    {
+      url: `${SITE_URL}/ar/web-developer-irbid`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
   ];
 }

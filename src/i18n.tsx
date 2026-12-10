@@ -130,9 +130,12 @@ const LangCtx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({
   setLang: () => {},
 });
 
-/** `title` overrides the document title (project detail pages pass their own); without it the site title is used. */
-export function LangProvider({ children, title }: { children: ReactNode; title?: { en: string; ar: string } }) {
+/** `title` overrides the document title (project detail pages pass their own); without it the site title is used.
+ * `initial` pins the starting language (the /ar routes pass "ar"); without it the saved choice in
+ * localStorage decides, as before. */
+export function LangProvider({ children, title, initial }: { children: ReactNode; title?: { en: string; ar: string }; initial?: Lang }) {
   const [lang, setLangState] = useState<Lang>(() => {
+    if (initial) return initial;
     try {
       return typeof window !== "undefined" && window.localStorage.getItem(LANG_KEY) === "ar" ? "ar" : "en";
     } catch {
