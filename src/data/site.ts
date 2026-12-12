@@ -58,15 +58,17 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader"];
+export const CLIENTS = ["Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens"];
 
 /**
- * The work grid — all 26 projects from his showroom, in showroom order. `img` is a cover in public/work/
+ * The work grid — all 28 projects from his showroom, in showroom order. `img` is a cover in public/work/
  * (3:2 works best; leave it empty for a colour stand-in), `tone` is the colour behind it (1–6, the --c
  * colours), `kind` the filter it sits under ("Web App" | "Store" | "AI"), `url` the live site.
  * The card shows the category only — no year.
  */
 export const WORK = [
+  { id: "skillguard", name: "SkillGuard", kind: "AI", what: "Scans AI agent skills for malware before you install them — static rules plus optional AI, nothing executed, nothing stored", whatAr: "يفحص سكيلات وكلاء الذكاء الاصطناعي من البرمجيات الخبيثة قبل تثبيتها — قواعد ثابتة وذكاء اصطناعي اختياري، بدون تنفيذ وبدون حفظ", tone: 5, img: "/work/skillguard.jpg", url: "https://skillguard-eight.vercel.app" },
+  { id: "metalens", name: "MetaLens", kind: "Web App", what: "Reads any photo's hidden metadata — EXIF, GPS, camera settings — entirely in your browser, and strips it for a clean copy", whatAr: "يقرأ البيانات المخفية لأي صورة — EXIF والموقع وإعدادات الكاميرا — داخل متصفحك بالكامل، ويمسحها لنسخة نظيفة", tone: 6, img: "/work/metalens.jpg", url: "https://metalens-alpha.vercel.app" },
   { id: "gathering-hub", name: "Gathering Hub", kind: "Web App", what: "21 party games for friends and family, played together on one phone", whatAr: "21 لعبة جماعية للأصدقاء والعائلة، تُلعب معاً على هاتف واحد", tone: 1, img: "/work/gathering-hub.jpg", url: "https://gatheringhub.vercel.app" },
   { id: "konoz-bag", name: "Konoz Bag", kind: "Store", what: "An online shop for stylish, premium bags", whatAr: "متجر إلكتروني للحقائب الأنيقة والفاخرة", tone: 2, img: "/work/konoz-bag.jpg", url: "https://konoz-bag.vercel.app" },
   { id: "quran-recitings", name: "Quran Recitations", kind: "Web App", what: "Quran memorization and review, with recitation playback and a plan", whatAr: "حفظ ومراجعة القرآن الكريم، مع تشغيل التلاوات وخطة حفظ", tone: 3, img: "/work/quran-recitings.jpg", url: "https://quran-recitings.vercel.app" },
