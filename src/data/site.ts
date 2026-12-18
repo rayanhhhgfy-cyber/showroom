@@ -40,7 +40,6 @@ export const SITE = {
   /** the numbers, each counted up by a cursor (Western digits in both languages) */
   stats: [
     { value: 26, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
-    { value: 4, suffix: "", label: "years building", labelAr: "سنوات بناء" },
     { value: 2, suffix: "", label: "Roblox games live", labelAr: "ألعاب روبلوكس مباشرة" },
   ],
   /**
@@ -103,13 +102,11 @@ export const FILTERS = ["All", "Web App", "Store", "AI"];
 /** about him: the photo, the lead, a few facts and the tools he lives in */
 export const ABOUT = {
   photo: "/about.jpg",
-  lead: "I'm Rayyan. I started building websites at twelve and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.",
-  leadAr: "أنا ريان الجمل بديت أبني المواقع الإلكترونية من عمري 12 بدون توقف وهسا الحمد لله ببني تطبيقات ،مواقع إلكترونيه ، ألعاب ، أدوات ذكاء اصطناعي ،منظومات كاملة لعملاء داخل الأردن وخارجة",
+  lead: "I'm Rayyan. I build websites and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.",
+  leadAr: "أنا ريان الجمل أبني المواقع الإلكترونية بدون توقف وهسا الحمد لله ببني تطبيقات ،مواقع إلكترونيه ، ألعاب ، أدوات ذكاء اصطناعي ،منظومات كاملة لعملاء داخل الأردن وخارجة",
   facts: [
     ["Based in", "Irbid, Jordan", "مقيم في", "إربد، الأردن"],
-    ["Building since", "2022", "أبني منذ", "2022"],
     ["Speaks", "Arabic · English", "أتكلم", "العربية · الإنجليزية"],
-    ["Currently", "Grade 10", "حالياً", "الصف العاشر"],
   ],
   tools: ["Next.js", "React", "React Native", "TypeScript", "Node.js", "Roblox Studio", "Figma"],
 };
