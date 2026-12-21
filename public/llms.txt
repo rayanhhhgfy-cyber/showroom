@@ -11,6 +11,8 @@
 
 ## Projects
 
+- [Qassimha قسّمها](https://qassimha-arena.vercel.app): Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline.
+
 - [Gathering Hub](https://gatheringhub.vercel.app): 21 party games for friends and family, played together on one phone.
 - [Konoz Bag](https://konoz-bag.vercel.app): An online shop for stylish, premium bags.
 - [Quran Recitations](https://quran-recitings.vercel.app): Quran memorization and review, with recitation playback and a plan.

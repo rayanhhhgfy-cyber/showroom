@@ -14,7 +14,7 @@ The site is a single page in English and Arabic (a language toggle at the top sw
 
 I'm Rayyan. I build websites and never stopped. Today I build full-stack web apps, games and AI tools for clients in Jordan and beyond — from the first idea to the live link.
 
-- 26+ projects shipped
+- 31+ projects shipped
 - 2 Roblox games live
 - Speaks Arabic and English
 - Tools: Next.js, React, React Native, TypeScript, Node.js, Roblox Studio, Figma
@@ -61,6 +61,8 @@ The chosen idea made real: site, app or game, with you watching it come together
 Every file, a simple guide and a launch-day checklist. I stay on call for the first month. Files · Guide · Launch.
 
 ## Projects
+
+- [Qassimha قسّمها](https://qassimha-arena.vercel.app): Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline.
 
 All 26 projects are live. Open any of them and try it.
 
