@@ -6,6 +6,7 @@
 
 ## Pages
 
+- [Gesso](https://gesso-gallery.vercel.app): Walk-through 3D art-print shop — a ring-shaped gallery hall lit only by per-print brass picture lamps, 36 prints across three rooms, click to step up and open, sizes A3 to A1 with unframed, oak or black frames and live pricing, bag drawer and checkout. Project page: https://rayyans-showroom.vercel.app/projects/gesso (Arabic: https://rayyans-showroom.vercel.app/ar/projects/gesso).
 - [Pulse P–08](https://pulse-drum-machine-zeta.vercel.app): Playable 3D browser drum machine with 32 pads, live Web Audio kick/snare/hat/synth, draggable tempo/tone/level knobs, preset beats, keyboard access and WAV loop export. Project page: https://rayyans-showroom.vercel.app/projects/pulse (Arabic: https://rayyans-showroom.vercel.app/ar/projects/pulse).
 - [GRAVITY](https://gravity-studio-tau.vercel.app): Studio website as one long 3D flight past an astronaut, rocks and rings of light, three projects hung in space, studio statements and a contact burst; pointer-reactive rocks and a stop rail. Project page: https://rayyans-showroom.vercel.app/projects/gravity (Arabic: https://rayyans-showroom.vercel.app/ar/projects/gravity).
 - [Home](https://rayyans-showroom.vercel.app/): Portfolio homepage, in English and Arabic (language toggle at the top). Sections: Work, About, Services, Process, Quotes, FAQ, Contact.

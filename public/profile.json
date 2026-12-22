@@ -41,9 +41,9 @@
   ],
   "projectsShipped": "231+",
   "latestProject": {
-    "id": "rift",
-    "name": "RIFT",
-    "url": "https://rift-field-equipment.vercel.app",
-    "showroom": "https://rayyans-showroom.vercel.app/projects/rift"
+    "id": "gesso",
+    "name": "Gesso",
+    "url": "https://gesso-gallery.vercel.app",
+    "showroom": "https://rayyans-showroom.vercel.app/projects/gesso"
   }
 }
