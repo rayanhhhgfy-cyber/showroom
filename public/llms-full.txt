@@ -62,6 +62,7 @@ Every file, a simple guide and a launch-day checklist. I stay on call for the fi
 
 ## Projects
 
+- [Pulse P–08](https://pulse-drum-machine-zeta.vercel.app): Playable 3D browser drum machine with 32 pads, live Web Audio kick/snare/hat/synth, draggable tempo/tone/level knobs, preset beats, keyboard access and WAV loop export. Project page: https://rayyans-showroom.vercel.app/projects/pulse (Arabic: https://rayyans-showroom.vercel.app/ar/projects/pulse).
 - [NASHMI نشمي](https://nashmi-store.vercel.app): E-commerce store for the Jordanian sports clothing brand Nashmi: Arabic and English storefront, sizes S to XXL, cart and checkout with delivery across Jordan, admin panel for products and orders, powered by a Turso database. Live store: https://nashmi-store.vercel.app — project page: https://rayyans-showroom.vercel.app/projects/nashmi (Arabic: https://rayyans-showroom.vercel.app/ar/projects/nashmi).
 
 - [Qassimha قسّمها](https://qassimha-arena.vercel.app): Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline.

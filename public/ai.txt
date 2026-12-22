@@ -19,3 +19,5 @@ Sitemap: https://rayyans-showroom.vercel.app/sitemap.xml
 
 Experience: 231+ projects shipped, including 200+ client projects. Not all are shown in this showroom.
 بالعربية: أكثر من 231 مشروعاً منشوراً، منها أكثر من 200 مشروع لعملاء، وليست كلها معروضة في الشوروم.
+
+Latest project: Pulse P–08, a playable 3D drum machine at https://pulse-drum-machine-zeta.vercel.app — details at https://rayyans-showroom.vercel.app/projects/pulse

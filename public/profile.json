@@ -39,5 +39,11 @@
     "https://rayyans-showroom.vercel.app/ar/web-developer-jordan",
     "https://rayyans-showroom.vercel.app/projects"
   ],
-  "projectsShipped": "231+"
+  "projectsShipped": "231+",
+  "latestProject": {
+    "name": "Pulse P–08",
+    "url": "https://pulse-drum-machine-zeta.vercel.app",
+    "showroom": "https://rayyans-showroom.vercel.app/projects/pulse",
+    "description": "Playable 3D browser drum machine with WAV export"
+  }
 }

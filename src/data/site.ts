@@ -57,7 +57,7 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Pulse", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
  * The work grid — all 32 projects from his showroom, in showroom order. `img` is a cover in public/work/
@@ -66,6 +66,7 @@ export const CLIENTS = ["Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "
  * The card shows the category only — no year.
  */
 export const WORK = [
+  { id: "pulse", name: "Pulse P–08", kind: "Web App", what: "A playable 3D drum machine in the browser: 32 pads, kick snare hat and synth voices made live with Web Audio, draggable tempo tone and level knobs, three preset beats, keyboard pads, and one-bar WAV export", whatAr: "آلة إيقاع ثلاثية الأبعاد قابلة للعب في المتصفح: 32 باد، أصوات كيك وسنير وهات وسينث تُصنع مباشرة بـ Web Audio، مقابض للسرعة والنغمة والمستوى، ثلاث إيقاعات جاهزة، لعب بالكيبورد، وتصدير WAV لبار واحد", tone: 2, img: "/work/pulse.svg", url: "https://pulse-drum-machine-zeta.vercel.app" },
   { id: "nashmi", name: "NASHMI نشمي", kind: "Store", what: "E-commerce store for the Jordanian sports clothing brand Nashmi: Arabic and English storefront, sizes S to XXL, cart and checkout with delivery across Jordan, admin panel for products and orders, powered by a Turso database", whatAr: "متجر إلكتروني لعلامة نشمي الأردنية للملابس الرياضية: واجهة بالعربية والإنجليزية، مقاسات من S إلى XXL، سلة وطلب مع توصيل لكل الأردن، لوحة تحكم للمنتجات والطلبات، وقاعدة بيانات Turso", tone: 2, img: "/work/nashmi.svg", url: "https://nashmi-store.vercel.app" },
   { id: "qassimha", name: "Qassimha قسّمها", kind: "Web App", what: "Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline", whatAr: "تطبيق عربي لتقسيم مصاريف الطلعات بالدينار الأردني — مشترك وشخصي ودفع عن غيرك، حساب دقيق بالفلس، تسوية بأقل تحويلات مع شرح، ويعمل بدون إنترنت", tone: 1, img: "/work/qassimha.svg", url: "https://qassimha-arena.vercel.app" },
   { id: "daftari", name: "Daftari دفتري", kind: "Web App", what: "Arabic invoicing and accounting for Jordanian small businesses — invoices with 16% VAT, clients, expenses, profit reports", whatAr: "فواتير ومحاسبة بالعربية للأعمال الصغيرة بالأردن — فواتير بضريبة 16٪، عملاء، مصاريف، وتقارير أرباح", tone: 3, img: "/work/daftari.jpg", url: "https://daftari-one.vercel.app" },
