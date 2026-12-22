@@ -3,28 +3,21 @@ import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-      },
-      // Explicitly allow AI crawlers
+      { userAgent: "*", allow: "/", disallow: ["/api/"] },
       {
         userAgent: [
-          "GPTBot",
-          "ChatGPT-User",
-          "OAI-SearchBot",
-          "ClaudeBot",
-          "anthropic-ai",
-          "PerplexityBot",
-          "Google-Extended",
-          "CCBot",
-          "Meta-ExternalAgent",
-          "Applebot-Extended",
-          "DuckAssistBot",
+          "Googlebot", "Bingbot", "GPTBot", "ChatGPT-User", "OAI-SearchBot",
+          "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai",
+          "PerplexityBot", "Perplexity-User", "Google-Extended", "CCBot",
+          "Meta-ExternalAgent", "Meta-ExternalFetcher", "Applebot",
+          "Applebot-Extended", "DuckAssistBot", "cohere-ai", "YouBot",
+          "Amazonbot", "Bytespider",
         ],
-        allow: "/",
+        allow: ["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml"],
+        disallow: ["/api/"],
       },
     ],
     sitemap: "https://rayyans-showroom.vercel.app/sitemap.xml",
+    host: "https://rayyans-showroom.vercel.app",
   };
 }

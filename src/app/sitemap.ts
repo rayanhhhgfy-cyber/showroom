@@ -1,12 +1,6 @@
 import type { MetadataRoute } from "next";
 import { WORK } from "@/data/site";
 
-// Canonical domain: the showroom URL is the one with the Search Console
-// history and verification, so the sitemap lists it. The homepage plus one
-// detail page per project (/projects/<slug>).
-// No lastModified: the page changes only when the code changes, and a
-// build-time stamp on the URL is a false signal. lastModified is optional,
-// and no date beats a wrong one.
 const SITE_URL = "https://rayyans-showroom.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,27 +9,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: SITE_URL,
       changeFrequency: "weekly",
       priority: 1,
+      images: [`${SITE_URL}/og-image.png`, ...WORK.slice(0, 8).filter((w) => w.img).map((w) => `${SITE_URL}${w.img}`)],
+      alternates: { languages: { en: SITE_URL, "ar-JO": `${SITE_URL}/ar/web-developer-irbid`, "x-default": SITE_URL } },
     },
-    {
-      url: `${SITE_URL}/services`,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    ...WORK.map((w) => ({
-      url: `${SITE_URL}/projects/${w.id}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    // Arabic versions of the project pages (same content, Arabic UI).
-    ...WORK.map((w) => ({
-      url: `${SITE_URL}/ar/projects/${w.id}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
+    { url: `${SITE_URL}/services`, changeFrequency: "monthly", priority: 0.9 },
+    ...WORK.flatMap((w) => [
+      {
+        url: `${SITE_URL}/projects/${w.id}`,
+        changeFrequency: "monthly" as const,
+        priority: w.id === "nashmi" ? 0.95 : 0.8,
+        images: w.img ? [`${SITE_URL}${w.img}`] : undefined,
+        alternates: { languages: { en: `${SITE_URL}/projects/${w.id}`, "ar-JO": `${SITE_URL}/ar/projects/${w.id}`, "x-default": `${SITE_URL}/projects/${w.id}` } },
+      },
+      {
+        url: `${SITE_URL}/ar/projects/${w.id}`,
+        changeFrequency: "monthly" as const,
+        priority: w.id === "nashmi" ? 0.95 : 0.8,
+        images: w.img ? [`${SITE_URL}${w.img}`] : undefined,
+        alternates: { languages: { en: `${SITE_URL}/projects/${w.id}`, "ar-JO": `${SITE_URL}/ar/projects/${w.id}`, "x-default": `${SITE_URL}/projects/${w.id}` } },
+      },
+    ]),
     {
       url: `${SITE_URL}/ar/web-developer-irbid`,
       changeFrequency: "monthly",
-      priority: 0.8,
+      priority: 0.9,
+      alternates: { languages: { en: SITE_URL, "ar-JO": `${SITE_URL}/ar/web-developer-irbid`, "x-default": SITE_URL } },
     },
   ];
 }

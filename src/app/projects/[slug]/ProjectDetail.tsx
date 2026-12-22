@@ -44,7 +44,6 @@ export function ProjectDetail({ w }: { w: (typeof WORK)[number] }) {
         <a className="btn" href={w.url} target="_blank" rel="noreferrer">
           {t.projectLiveDemo}
         </a>
-        <span className="pd-note">{t.projectSourceNote}</span>
       </div>
     </main>
   );
