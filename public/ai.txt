@@ -22,7 +22,6 @@ Experience: 231+ projects shipped, including 200+ client projects. Not all are s
 
 Latest projects: SCORCH and Gesso — details at https://rayyans-showroom.vercel.app/projects/scorch and https://rayyans-showroom.vercel.app/projects/gesso
 
-- RIFT — technical clothing store that opens like a jacket: unzip ripstop hero, filters, sizes, diagonal lookbook, fabric magnifier, working bag and checkout. Live: https://rift-field-equipment.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/rift
 
 - SCORCH — small-batch hot sauce store: colour-flood flavour switching, Scoville gauge, bundles, recipes, persistent basket and checkout. Live: https://scorch-hot-sauce.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/scorch
 
