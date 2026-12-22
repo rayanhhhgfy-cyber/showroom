@@ -36,6 +36,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: { languages: { en: `${SITE_URL}/projects/${w.id}`, "ar-JO": `${SITE_URL}/ar/projects/${w.id}`, "x-default": `${SITE_URL}/projects/${w.id}` } },
       },
     ]),
+    ...SEO_PAGES.flatMap((p) => [
+      { url: `${SITE_URL}/${p.kind}/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.85, alternates: { languages: { en: `${SITE_URL}/${p.kind}/${p.slug}`, "ar-JO": `${SITE_URL}/ar/${p.kind}/${p.slug}`, "x-default": `${SITE_URL}/${p.kind}/${p.slug}` } } },
+      { url: `${SITE_URL}/ar/${p.kind}/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.85, alternates: { languages: { en: `${SITE_URL}/${p.kind}/${p.slug}`, "ar-JO": `${SITE_URL}/ar/${p.kind}/${p.slug}`, "x-default": `${SITE_URL}/${p.kind}/${p.slug}` } } },
+    ]),
     {
       url: `${SITE_URL}/ar/web-developer-irbid`,
       changeFrequency: "monthly",
