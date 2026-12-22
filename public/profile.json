@@ -41,9 +41,9 @@
   ],
   "projectsShipped": "231+",
   "latestProject": {
-    "id": "scorch",
-    "name": "SCORCH",
-    "url": "https://scorch-hot-sauce.vercel.app",
-    "showroom": "https://rayyans-showroom.vercel.app/projects/scorch"
+    "id": "baro",
+    "name": "Baro",
+    "url": "https://baro-espresso.vercel.app",
+    "showroom": "https://rayyans-showroom.vercel.app/projects/baro"
   }
 }

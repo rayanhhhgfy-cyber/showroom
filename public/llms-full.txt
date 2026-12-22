@@ -61,6 +61,7 @@ The chosen idea made real: site, app or game, with you watching it come together
 Every file, a simple guide and a launch-day checklist. I stay on call for the first month. Files · Guide · Launch.
 
 ## Projects
+- [Baro](https://baro-espresso.vercel.app): Dual-boiler espresso machine storefront — interactive shot profiler with roast presets and live extraction telemetry, finish and accessory configurator with live pricing, comparison table, owner reviews, FAQ, bag drawer and cash-on-delivery checkout. Project page: https://rayyans-showroom.vercel.app/projects/baro (Arabic: https://rayyans-showroom.vercel.app/ar/projects/baro).
 - [Gesso](https://gesso-gallery.vercel.app): Walk-through 3D art-print shop — a ring-shaped gallery hall lit only by per-print brass picture lamps, 36 prints across three rooms, click to step up and open, sizes A3 to A1 with unframed, oak or black frames and live pricing, bag drawer and checkout. Project page: https://rayyans-showroom.vercel.app/projects/gesso (Arabic: https://rayyans-showroom.vercel.app/ar/projects/gesso).
 
 - [SCORCH](https://scorch-hot-sauce.vercel.app): Small-batch hot sauce store where every flavour floods the screen in its own colour: five sauces, counted Scoville heat gauge, bundles, recipes, persistent basket and checkout. Project page: https://rayyans-showroom.vercel.app/projects/scorch (Arabic: https://rayyans-showroom.vercel.app/ar/projects/scorch).
