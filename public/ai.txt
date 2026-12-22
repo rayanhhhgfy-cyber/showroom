@@ -26,3 +26,4 @@ Latest projects: SCORCH and Gesso — details at https://rayyans-showroom.vercel
 - SCORCH — small-batch hot sauce store: colour-flood flavour switching, Scoville gauge, bundles, recipes, persistent basket and checkout. Live: https://scorch-hot-sauce.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/scorch
 
 - Gesso — walk-through 3D art-print gallery: 36 prints in three rooms, brass picture lamps, sizes A3 to A1, frames with live pricing, bag and checkout. Live: https://gesso-gallery.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/gesso
+- [Sabine Pan Co.](https://sabine-pan-co.vercel.app): East Texas 12-gauge carbon steel cookware storefront with serialized skillets, sticky foundry tour, field dossiers and a magnetic bag drawer with shipping progress and 20% service discount. Project page: https://rayyans-showroom.vercel.app/projects/sabine-pan-co (Arabic: https://rayyans-showroom.vercel.app/ar/projects/sabine-pan-co).
