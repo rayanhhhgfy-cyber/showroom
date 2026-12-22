@@ -73,7 +73,7 @@ function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean
           /* Konoz Bag's cover is 16:9 and its card is narrow: object-fit: cover cropped the text off
              both edges, so this one shows the whole image instead. */
           // eslint-disable-next-line @next/next/no-img-element -- a project cover, shown as is
-          <img src={w.img} alt="" style={w.id === "konoz-bag" ? { objectFit: "contain", background: "var(--paper)" } : undefined} />
+          <img src={w.img} alt={`${w.name} — ${w.what}`} loading="lazy" decoding="async" style={w.id === "konoz-bag" ? { objectFit: "contain", background: "var(--paper)" } : undefined} />
         ) : (
           <div className="stand" style={{ background: `var(--c${w.tone})` }}>
             {w.name[0]}

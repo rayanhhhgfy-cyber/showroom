@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Gloock, IBM_Plex_Sans_Arabic, Onest, Spline_Sans_Mono } from "next/font/google";
-import { FAQ, SITE, WORK } from "@/data/site";
+import { SITE } from "@/data/site";
 import "./globals.css";
 /** Gloock (a high-contrast serif) for her name and the headings, Onest for text, Spline Sans Mono for the build's labels, IBM Plex Sans Arabic for Arabic (all three faces in RTL — Gloock, Onest and Spline Sans Mono have no Arabic glyphs) */
 const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
@@ -54,7 +54,6 @@ export const metadata: Metadata = {
     "Arabic RTL website developer",
     "admin dashboard developer",
     "hire web developer Jordan",
-    "best web developer Irbid",
   ],
   authors: [{ name: "Rayyan Aljamal", url: SITE_URL }],
   creator: "Rayyan Aljamal",
@@ -201,7 +200,7 @@ const jsonLd = {
       },
       areaServed: [
         { "@type": "City", name: "Irbid" },
-        { "@type": "Country", name: "Jordan" },
+        ...["Jordan", "Saudi Arabia", "United Arab Emirates", "Kuwait", "Qatar", "Oman", "Bahrain"].map((name) => ({ "@type": "Country", name })),
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -224,9 +223,9 @@ const jsonLd = {
         "@type": "OfferCatalog",
         name: "Web development services",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business websites" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "E-commerce stores" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web apps and dashboards" } },
+          { "@type": "Offer", url: `${SITE_URL}/services/business-websites`, itemOffered: { "@type": "Service", name: "Business websites" } },
+          { "@type": "Offer", url: `${SITE_URL}/services/ecommerce-websites`, itemOffered: { "@type": "Service", name: "E-commerce stores" } },
+          { "@type": "Offer", url: `${SITE_URL}/services/web-apps-dashboards`, itemOffered: { "@type": "Service", name: "Web apps and dashboards" } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Landing pages" } },
         ],
       },
@@ -239,44 +238,6 @@ const jsonLd = {
       description: SITE.description,
       author: { "@id": `${SITE_URL}/#person` },
       inLanguage: ["en", "ar"],
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": `${SITE_URL}/#profile`,
-      url: SITE_URL,
-      name: SITE.title,
-      about: { "@id": `${SITE_URL}/#person` },
-    },
-    {
-      "@type": "ItemList",
-      name: "Projects by Rayyan Aljamal",
-      numberOfItems: WORK.length,
-      itemListElement: WORK.map((p, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "SoftwareApplication",
-          "@id": `${SITE_URL}/projects/${p.id}#project`,
-          name: p.name,
-          description: p.what,
-          url: p.url,
-          sameAs: [`${SITE_URL}/projects/${p.id}`, `${SITE_URL}/ar/projects/${p.id}`],
-          image: p.img ? `${SITE_URL}${p.img}` : undefined,
-          applicationCategory: p.kind === "Store" ? "BusinessApplication" : "WebApplication",
-          operatingSystem: "Web browser",
-          inLanguage: ["en", "ar"],
-          author: { "@id": `${SITE_URL}/#person` },
-          creator: { "@id": `${SITE_URL}/#person` },
-        },
-      })),
-    },
-    {
-      "@type": "FAQPage",
-      mainEntity: FAQ.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
     },
   ],
 };

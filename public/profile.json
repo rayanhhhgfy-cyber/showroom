@@ -21,5 +21,22 @@
   "llms": "https://rayyans-showroom.vercel.app/llms.txt",
   "projects": "https://rayyans-showroom.vercel.app/projects.txt",
   "clientProjectsBuilt": "200+",
-  "portfolioNote": "Not all client projects are shown in the showroom."
+  "portfolioNote": "Not all client projects are shown in the showroom.",
+  "areaServed": [
+    "Jordan",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "Oman",
+    "Bahrain"
+  ],
+  "servicePages": [
+    "https://rayyans-showroom.vercel.app/services/ecommerce-websites",
+    "https://rayyans-showroom.vercel.app/services/business-websites",
+    "https://rayyans-showroom.vercel.app/services/web-apps-dashboards",
+    "https://rayyans-showroom.vercel.app/web-developer-jordan",
+    "https://rayyans-showroom.vercel.app/ar/web-developer-jordan",
+    "https://rayyans-showroom.vercel.app/projects"
+  ]
 }

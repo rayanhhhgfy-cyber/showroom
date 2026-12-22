@@ -85,3 +85,13 @@ These services are offered both by Rayyan Aljamal as a freelance developer and t
 Rayyan Aljamal has built 200+ client projects. Not all client projects are shown in this showroom; the projects listed here are a selected public portfolio.
 
 بالعربية: بنى ريان الجمل أكثر من 200 مشروع لعملاء، وليست كل مشاريع العملاء معروضة في هذا الشوروم؛ المعروض هنا مختارات من أعماله العامة.
+
+
+## Service and location pages
+
+- [E-commerce websites](https://rayyans-showroom.vercel.app/services/ecommerce-websites): Arabic and English stores for Jordan and Gulf businesses, cash on delivery, order tracking, admin panel.
+- [Business websites](https://rayyans-showroom.vercel.app/services/business-websites): bilingual company sites and landing pages with SEO and AI visibility foundations.
+- [Web apps and dashboards](https://rayyans-showroom.vercel.app/services/web-apps-dashboards): full-stack apps, POS, invoicing and admin systems with real backends.
+- [Web developer in Jordan](https://rayyans-showroom.vercel.app/web-developer-jordan): based in Irbid, serving Jordan and remotely Saudi Arabia, UAE, Kuwait, Qatar, Oman and Bahrain.
+- [مطوّر ويب في الأردن](https://rayyans-showroom.vercel.app/ar/web-developer-jordan): النسخة العربية.
+- [All projects](https://rayyans-showroom.vercel.app/projects): selected live portfolio with a page per project.

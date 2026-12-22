@@ -58,6 +58,9 @@ export function Contact() {
           {pick(lang, SITE.name, SITE.nameAr)}
         </span>
         <nav data-b="fade" data-label={lbl("Links")} aria-label="Social links">
+          {[[pick(lang, "Projects", "المشاريع"), "/projects"], [pick(lang, "E-commerce", "متاجر إلكترونية"), "/services/ecommerce-websites"], [pick(lang, "Web apps", "تطبيقات ويب"), "/services/web-apps-dashboards"], [pick(lang, "Jordan & Gulf", "الأردن والخليج"), lang === "ar" ? "/ar/web-developer-jordan" : "/web-developer-jordan"]].map(([label, href]) => (
+            <a key={href} href={href}>{label}</a>
+          ))}
           {CONTACT.socials.map(([label, href]) => (
             <a key={label} href={href} target="_blank" rel="noreferrer">
               {label} ↗

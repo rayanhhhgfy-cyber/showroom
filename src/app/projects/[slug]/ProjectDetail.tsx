@@ -30,7 +30,7 @@ export function ProjectDetail({ w }: { w: (typeof WORK)[number] }) {
       <div className="pd-hero">
         {w.img ? (
           // eslint-disable-next-line @next/next/no-img-element -- a project cover, shown as is
-          <img src={w.img} alt="" />
+          <img src={w.img} alt={`${w.name} — ${w.what}`} loading="lazy" decoding="async" />
         ) : (
           <div className="stand" style={{ background: `var(--c${w.tone})` }}>
             {w.name[0]}

@@ -13,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { en: SITE_URL, "ar-JO": `${SITE_URL}/ar/web-developer-irbid`, "x-default": SITE_URL } },
     },
     { url: `${SITE_URL}/services`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/projects`, changeFrequency: "weekly", priority: 0.95 },
+    { url: `${SITE_URL}/services/ecommerce-websites`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/services/business-websites`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/services/web-apps-dashboards`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/web-developer-jordan`, changeFrequency: "monthly", priority: 0.9, alternates: { languages: { en: `${SITE_URL}/web-developer-jordan`, "ar-JO": `${SITE_URL}/ar/web-developer-jordan`, "x-default": `${SITE_URL}/web-developer-jordan` } } },
+    { url: `${SITE_URL}/ar/web-developer-jordan`, changeFrequency: "monthly", priority: 0.9, alternates: { languages: { en: `${SITE_URL}/web-developer-jordan`, "ar-JO": `${SITE_URL}/ar/web-developer-jordan`, "x-default": `${SITE_URL}/web-developer-jordan` } } },
     ...WORK.flatMap((w) => [
       {
         url: `${SITE_URL}/projects/${w.id}`,

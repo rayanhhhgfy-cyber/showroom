@@ -10,6 +10,22 @@ import { Contact } from "@/components/Contact";
 import { Smooth, FixedNav } from "@/components/Smooth";
 import { Selection } from "@/components/Selection";
 import { LangProvider } from "@/i18n";
+import { FAQ, WORK } from "@/data/site";
+
+const SITE_URL = "https://rayyans-showroom.vercel.app";
+/* Homepage-only schema: profile, project list and FAQ live here, not in the
+   root layout, so project and service pages do not repeat them. */
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "ProfilePage", "@id": `${SITE_URL}/#profile`, url: SITE_URL, about: { "@id": `${SITE_URL}/#person` } },
+    {
+      "@type": "ItemList", name: "Projects by Rayyan Aljamal", numberOfItems: WORK.length,
+      itemListElement: WORK.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "SoftwareApplication", "@id": `${SITE_URL}/projects/${p.id}#project`, name: p.name, description: p.what, url: p.url, sameAs: [`${SITE_URL}/projects/${p.id}`, `${SITE_URL}/ar/projects/${p.id}`], image: p.img ? `${SITE_URL}${p.img}` : undefined, applicationCategory: p.kind === "Store" ? "BusinessApplication" : "WebApplication", operatingSystem: "Web browser", inLanguage: ["en", "ar"], author: { "@id": `${SITE_URL}/#person` } } })),
+    },
+    { "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  ],
+};
 
 /**
  * A designer's portfolio whose hero is built live by a crowd of coloured multiplayer cursors, and every section
@@ -22,6 +38,7 @@ import { LangProvider } from "@/i18n";
 export default function Page() {
   return (
     <LangProvider>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <Smooth />
       <FixedNav />
       <main suppressHydrationWarning>
