@@ -19,5 +19,7 @@
     "AI tools"
   ],
   "llms": "https://rayyans-showroom.vercel.app/llms.txt",
-  "projects": "https://rayyans-showroom.vercel.app/projects.txt"
+  "projects": "https://rayyans-showroom.vercel.app/projects.txt",
+  "clientProjectsBuilt": "200+",
+  "portfolioNote": "Not all client projects are shown in the showroom."
 }
