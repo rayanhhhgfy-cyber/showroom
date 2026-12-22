@@ -18,7 +18,17 @@ const SITE_URL = "https://rayyans-showroom.vercel.app";
 const homeJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "ProfilePage", "@id": `${SITE_URL}/#profile`, url: SITE_URL, about: { "@id": `${SITE_URL}/#person` } },
+    {
+      "@type": "ProfilePage", "@id": `${SITE_URL}/#profile`, url: SITE_URL,
+      name: "Rayyan Aljamal — full-stack developer in Jordan",
+      mainEntity: {
+        "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Rayyan Aljamal", alternateName: "ريان الجمل",
+        url: SITE_URL, image: `${SITE_URL}/og-image.png`, jobTitle: "Full-Stack Developer",
+        email: "rayanaljamal550@gmail.com", telephone: "+962788809843",
+        address: { "@type": "PostalAddress", addressLocality: "Irbid", addressCountry: "JO" },
+        sameAs: ["https://github.com/rayanhhhgfy-cyber", "https://www.linkedin.com/in/rayan-aljamal-2087963a8"],
+      },
+    },
     {
       "@type": "ItemList", name: "Projects by Rayyan Aljamal", numberOfItems: WORK.length,
       itemListElement: WORK.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "SoftwareApplication", "@id": `${SITE_URL}/projects/${p.id}#project`, name: p.name, description: p.what, url: p.url, sameAs: [`${SITE_URL}/projects/${p.id}`, `${SITE_URL}/ar/projects/${p.id}`], image: p.img ? `${SITE_URL}${p.img}` : undefined, applicationCategory: p.kind === "Store" ? "BusinessApplication" : "WebApplication", operatingSystem: "Web browser", inLanguage: ["en", "ar"], author: { "@id": `${SITE_URL}/#person` } } })),
