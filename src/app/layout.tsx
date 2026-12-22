@@ -82,6 +82,8 @@ export const metadata: Metadata = {
       "text/plain": [
         { url: `${SITE_URL}/llms.txt`, title: "LLMs summary" },
         { url: `${SITE_URL}/llms-full.txt`, title: "LLMs full profile" },
+        { url: `${SITE_URL}/ai.txt`, title: "AI access policy" },
+        { url: `${SITE_URL}/projects.txt`, title: "Projects plain text" },
       ],
     },
   },

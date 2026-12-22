@@ -13,7 +13,7 @@ export default function robots(): MetadataRoute.Robots {
           "Applebot-Extended", "DuckAssistBot", "cohere-ai", "YouBot",
           "Amazonbot", "Bytespider",
         ],
-        allow: ["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml"],
+        allow: ["/", "/llms.txt", "/llms-full.txt", "/ai.txt", "/profile.json", "/projects.txt", "/sitemap.xml"],
         disallow: ["/api/"],
       },
     ],

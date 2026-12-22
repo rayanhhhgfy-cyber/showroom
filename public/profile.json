@@ -1,0 +1,23 @@
+{
+  "name": "Rayyan Aljamal",
+  "alternateName": "ريان الجمل",
+  "agency": "Noda",
+  "url": "https://rayyans-showroom.vercel.app",
+  "email": "rayanaljamal550@gmail.com",
+  "telephone": "+962788809843",
+  "location": "Irbid, Jordan",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "services": [
+    "business websites",
+    "e-commerce stores",
+    "web apps",
+    "dashboards",
+    "games",
+    "AI tools"
+  ],
+  "llms": "https://rayyans-showroom.vercel.app/llms.txt",
+  "projects": "https://rayyans-showroom.vercel.app/projects.txt"
+}
