@@ -115,3 +115,5 @@ Rayyan Aljamal has shipped 231+ projects, including 200+ client projects. Not al
 - https://rayyans-showroom.vercel.app/locations/web-developer-saudi-arabia (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-saudi-arabia)
 - https://rayyans-showroom.vercel.app/locations/web-developer-uae (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-uae)
 - https://rayyans-showroom.vercel.app/locations/web-developer-kuwait (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-kuwait)
+
+- RIFT — technical clothing store that opens like a jacket: unzip ripstop hero, filters, sizes, diagonal lookbook, fabric magnifier, working bag and checkout. Live: https://rift-field-equipment.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/rift

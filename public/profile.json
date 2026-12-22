@@ -41,9 +41,9 @@
   ],
   "projectsShipped": "231+",
   "latestProject": {
-    "name": "Pulse P–08",
-    "url": "https://pulse-drum-machine-zeta.vercel.app",
-    "showroom": "https://rayyans-showroom.vercel.app/projects/pulse",
-    "description": "Playable 3D browser drum machine with WAV export"
+    "id": "rift",
+    "name": "RIFT",
+    "url": "https://rift-field-equipment.vercel.app",
+    "showroom": "https://rayyans-showroom.vercel.app/projects/rift"
   }
 }
