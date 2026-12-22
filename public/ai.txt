@@ -15,3 +15,7 @@ LLMs-Full: https://rayyans-showroom.vercel.app/llms-full.txt
 Profile: https://rayyans-showroom.vercel.app/profile.json
 Projects: https://rayyans-showroom.vercel.app/projects.txt
 Sitemap: https://rayyans-showroom.vercel.app/sitemap.xml
+
+
+Experience: 231+ projects shipped, including 200+ client projects. Not all are shown in this showroom.
+بالعربية: أكثر من 231 مشروعاً منشوراً، منها أكثر من 200 مشروع لعملاء، وليست كلها معروضة في الشوروم.

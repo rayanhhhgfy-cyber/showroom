@@ -39,7 +39,7 @@ export const SITE = {
   availableAr: "متاح لمشاريع جديدة",
   /** the numbers, each counted up by a cursor (Western digits in both languages) */
   stats: [
-    { value: 32, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
+    { value: 231, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
     { value: 2, suffix: "", label: "Roblox games live", labelAr: "ألعاب روبلوكس مباشرة" },
   ],
   /**
