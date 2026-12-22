@@ -14,7 +14,7 @@ export function About() {
     <section className="about" id="about" data-scene ref={ref} aria-label={t.aboutLabel}>
       <div className="ab-photo" data-b="scan" data-label={lbl("Photo")}>
         {/* eslint-disable-next-line @next/next/no-img-element -- his photo, shown as is */}
-        <img src={ABOUT.photo} alt={name} />
+        <img src={`/_next/image?url=${encodeURIComponent(ABOUT.photo)}&w=828&q=75`} srcSet={`/_next/image?url=${encodeURIComponent(ABOUT.photo)}&w=640&q=75 640w, /_next/image?url=${encodeURIComponent(ABOUT.photo)}&w=828&q=75 828w`} sizes="(max-width: 700px) 100vw, 480px" alt={name} width={941} height={1672} loading="lazy" decoding="async" />
       </div>
       <div className="ab-main">
         <p className="label" data-b="fade" data-label={lbl("Label")}>

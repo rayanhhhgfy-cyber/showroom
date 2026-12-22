@@ -30,7 +30,7 @@ export function ProjectDetail({ w }: { w: (typeof WORK)[number] }) {
       <div className="pd-hero">
         {w.img ? (
           // eslint-disable-next-line @next/next/no-img-element -- a project cover, shown as is
-          <img src={w.img} alt={`${w.name} — ${w.what}`} loading="lazy" decoding="async" />
+          <img src={w.img.endsWith(".svg") ? w.img : `/_next/image?url=${encodeURIComponent(w.img)}&w=828&q=75`} srcSet={w.img.endsWith(".svg") ? undefined : `/_next/image?url=${encodeURIComponent(w.img)}&w=640&q=75 640w, /_next/image?url=${encodeURIComponent(w.img)}&w=828&q=75 828w, /_next/image?url=${encodeURIComponent(w.img)}&w=1200&q=75 1200w`} sizes="(max-width: 900px) 100vw, 900px" alt={`${w.name} — ${w.what}`} width={1200} height={675} loading="lazy" decoding="async" />
         ) : (
           <div className="stand" style={{ background: `var(--c${w.tone})` }}>
             {w.name[0]}

@@ -1,9 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
 import { SITE } from "@/data/site";
 import { asset } from "@/lib/asset";
-import { AGENT_HTML, NAMES, buildScene, prepare } from "@/lib/build";
+import { AGENT_HTML, NAMES } from "@/lib/build-const";
 import { T } from "@/components/T";
 import { Words } from "@/components/Heading";
 import { Brand, Menu } from "@/components/Menu";
@@ -26,10 +25,10 @@ export function Hero() {
   const [ready, setReady] = useState(false); // the parts stay hidden until the build has hidden them itself
   useEffect(() => {
     const el = root.current!;
-    let ctx: gsap.Context | null = null, killed = false, layer: HTMLElement | null = null;
+    let ctx: { revert: () => void } | null = null, killed = false, layer: HTMLElement | null = null;
     setDone(false);
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) { queueMicrotask(() => { setReady(true); setDone(true); }); return; }
-    document.fonts.ready.then(() => {
+    Promise.all([import("gsap"), import("@/lib/build")]).then(([{ default: gsap }, { buildScene, prepare }]) => {
       if (killed) return;
       ctx = gsap.context(() => {
         prepare(el);
@@ -49,7 +48,7 @@ export function Hero() {
       {/* her portrait */}
       <div className="portrait" data-o="12" data-b="scan" data-label={lbl("Image · cut-out")}>
         {/* eslint-disable-next-line @next/next/no-img-element -- a cut-out PNG, shown as is */}
-        {SITE.portrait ? <img src={asset(SITE.portrait)} alt={name} /> : <Silhouette />}
+        {SITE.portrait ? <img src={asset(SITE.portrait)} alt={name} width={768} height={1042} fetchPriority="high" decoding="async" /> : <Silhouette />}
       </div>
       {/* the comments pinned round her, each by its own coloured cursor */}
       {notes.map((n, k) => (

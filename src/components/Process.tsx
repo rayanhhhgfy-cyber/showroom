@@ -1,8 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { STEPS } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { useReveal } from "@/components/SectionBuild";
@@ -22,6 +20,9 @@ export function Process() {
   const barRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    let cleanup: (() => void) | undefined, cancelled = false;
+    Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(([{ default: gsap }, { ScrollTrigger }]) => {
+    if (cancelled) return;
     gsap.registerPlugin(ScrollTrigger);
     const section = sectionRef.current;
     const track = trackRef.current;
@@ -52,10 +53,9 @@ export function Process() {
         },
       },
     });
-    return () => {
-      tween.scrollTrigger?.kill();
-      tween.kill();
-    };
+    cleanup = () => { tween.scrollTrigger?.kill(); tween.kill(); };
+    });
+    return () => { cancelled = true; cleanup?.(); };
   }, [sectionRef, lang]);
 
   return (

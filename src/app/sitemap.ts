@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { WORK } from "@/data/site";
+import { SEO_PAGES } from "@/data/seo-pages";
 
 const SITE_URL = "https://rayyans-showroom.vercel.app";
 

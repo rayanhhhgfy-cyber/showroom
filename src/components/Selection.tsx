@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useRef } from "react";
-import gsap from "gsap";
 /**
  * Your own selection, Figma-style, across the whole page: hover anything the agents built (any [data-label])
  * and a white box hugs it, tagged "You" with what it is and its size. The box stays on the element while the
@@ -10,6 +9,9 @@ export function Selection() {
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!matchMedia("(pointer: fine)").matches) return;
+    let cleanup: (() => void) | undefined, cancelled = false;
+    import("gsap").then(({ default: gsap }) => {
+    if (cancelled) return;
     const b = box.current!;
     let target: HTMLElement | null = null;
     const place = (instant = false) => {
@@ -31,7 +33,9 @@ export function Selection() {
     document.addEventListener("pointerover", over);
     document.documentElement.addEventListener("pointerleave", leave);
     addEventListener("scroll", scroll, { passive: true });
-    return () => { document.removeEventListener("pointerover", over); document.documentElement.removeEventListener("pointerleave", leave); removeEventListener("scroll", scroll); };
+    cleanup = () => { document.removeEventListener("pointerover", over); document.documentElement.removeEventListener("pointerleave", leave); removeEventListener("scroll", scroll); };
+    });
+    return () => { cancelled = true; cleanup?.(); };
   }, []);
   return <div className="you" ref={box} aria-hidden="true"><span>You</span></div>;
 }

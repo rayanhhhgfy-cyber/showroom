@@ -95,3 +95,22 @@ Rayyan Aljamal has built 200+ client projects. Not all client projects are shown
 - [Web developer in Jordan](https://rayyans-showroom.vercel.app/web-developer-jordan): based in Irbid, serving Jordan and remotely Saudi Arabia, UAE, Kuwait, Qatar, Oman and Bahrain.
 - [مطوّر ويب في الأردن](https://rayyans-showroom.vercel.app/ar/web-developer-jordan): النسخة العربية.
 - [All projects](https://rayyans-showroom.vercel.app/projects): selected live portfolio with a page per project.
+
+
+## More service and location pages
+
+- https://rayyans-showroom.vercel.app/services/website-builder-jordan (Arabic: https://rayyans-showroom.vercel.app/ar/services/website-builder-jordan)
+- https://rayyans-showroom.vercel.app/services/online-store-jordan (Arabic: https://rayyans-showroom.vercel.app/ar/services/online-store-jordan)
+- https://rayyans-showroom.vercel.app/services/web-app-development (Arabic: https://rayyans-showroom.vercel.app/ar/services/web-app-development)
+- https://rayyans-showroom.vercel.app/services/admin-dashboard-development (Arabic: https://rayyans-showroom.vercel.app/ar/services/admin-dashboard-development)
+- https://rayyans-showroom.vercel.app/services/ai-automation (Arabic: https://rayyans-showroom.vercel.app/ar/services/ai-automation)
+- https://rayyans-showroom.vercel.app/services/ai-chatbot-development (Arabic: https://rayyans-showroom.vercel.app/ar/services/ai-chatbot-development)
+- https://rayyans-showroom.vercel.app/services/pos-system-jordan (Arabic: https://rayyans-showroom.vercel.app/ar/services/pos-system-jordan)
+- https://rayyans-showroom.vercel.app/services/invoicing-system (Arabic: https://rayyans-showroom.vercel.app/ar/services/invoicing-system)
+- https://rayyans-showroom.vercel.app/services/landing-page-design (Arabic: https://rayyans-showroom.vercel.app/ar/services/landing-page-design)
+- https://rayyans-showroom.vercel.app/services/website-redesign (Arabic: https://rayyans-showroom.vercel.app/ar/services/website-redesign)
+- https://rayyans-showroom.vercel.app/services/arabic-website-development (Arabic: https://rayyans-showroom.vercel.app/ar/services/arabic-website-development)
+- https://rayyans-showroom.vercel.app/locations/web-developer-amman (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-amman)
+- https://rayyans-showroom.vercel.app/locations/web-developer-saudi-arabia (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-saudi-arabia)
+- https://rayyans-showroom.vercel.app/locations/web-developer-uae (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-uae)
+- https://rayyans-showroom.vercel.app/locations/web-developer-kuwait (Arabic: https://rayyans-showroom.vercel.app/ar/locations/web-developer-kuwait)

@@ -32,7 +32,7 @@ export function Brand({ tab = 0 }: { tab?: number }) {
   return (
     <a className="brand" href="#" tabIndex={tab}>
       {/* eslint-disable-next-line @next/next/no-img-element -- a small round crop of the portrait */}
-      {SITE.portrait && <img src={asset(SITE.portrait)} alt="" />}
+      {SITE.portrait && <img src={asset(SITE.portrait)} alt="" width={64} height={64} loading="lazy" decoding="async" />}
       <span>{pick(lang, SITE.name, SITE.nameAr)}</span>
     </a>
   );
