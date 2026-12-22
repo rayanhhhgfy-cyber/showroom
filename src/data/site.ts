@@ -10,6 +10,7 @@ export const SITE = {
   description: "Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.",
   /** the nav links: `id` is the section anchor, `en`/`ar` the label */
   nav: [
+  { id: "strata", name: "Strata", kind: "Store", what: "Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog", whatAr: "متجر أواني سيراميك معاصرة: الإناء رقم 01 النحتي، ثلاث تشطيبات (حجر جيري وبركاني وطيني)، قصة الحرفة والمجموعة، ونافذة استفسار شغالة", tone: 2, img: "/work/strata.svg", url: "https://strata-ceramics.vercel.app" },
     { id: "work", en: "Work", ar: "الأعمال" },
     { id: "about", en: "About", ar: "عنّي" },
     { id: "services", en: "Services", ar: "الخدمات" },
@@ -57,7 +58,7 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
  * The work grid — all 36 projects from his showroom, in showroom order. `img` is a cover in public/work/
