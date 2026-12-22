@@ -10,7 +10,6 @@ export const SITE = {
   description: "Rayyan Aljamal is a full-stack developer from Jordan: websites, web apps, games and AI tools, built fast and shipped live.",
   /** the nav links: `id` is the section anchor, `en`/`ar` the label */
   nav: [
-  { id: "strata", name: "Strata", kind: "Store", what: "Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog", whatAr: "متجر أواني سيراميك معاصرة: الإناء رقم 01 النحتي، ثلاث تشطيبات (حجر جيري وبركاني وطيني)، قصة الحرفة والمجموعة، ونافذة استفسار شغالة", tone: 2, img: "/work/strata.svg", url: "https://strata-ceramics.vercel.app" },
     { id: "work", en: "Work", ar: "الأعمال" },
     { id: "about", en: "About", ar: "عنّي" },
     { id: "services", en: "Services", ar: "الخدمات" },
@@ -58,7 +57,7 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Strata", "Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
  * The work grid — all 36 projects from his showroom, in showroom order. `img` is a cover in public/work/
@@ -67,6 +66,7 @@ export const CLIENTS = ["Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi"
  * The card shows the category only — no year.
  */
 export const WORK = [
+  { id: "strata", name: "Strata", kind: "Store", what: "Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog", whatAr: "متجر أواني سيراميك معاصرة: الإناء رقم 01 النحتي، ثلاث تشطيبات (حجر جيري وبركاني وطيني)، قصة الحرفة والمجموعة، ونافذة استفسار شغالة", tone: 2, img: "/work/strata.svg", url: "https://strata-ceramics.vercel.app" },
   { id: "baro", name: "Baro", kind: "Store", what: "Dual-boiler espresso machine storefront: interactive shot profiler with roast presets and live extraction telemetry, finish and accessory configurator with live pricing, engineering tour, comparison table, owner reviews, FAQ, bag drawer and cash-on-delivery checkout", whatAr: "متجر ماكينة إسبريسو بغلايتين: محلل شوت تفاعلي بإعدادات تحميص وقياسات استخلاص مباشرة، مهيئ تشطيبات وإكسسوارات بسعر مباشر، جولة هندسية، جدول مقارنة، آراء مالكين، أسئلة شائعة، سلة منزلقة ودفع عند الاستلام", tone: 2, img: "/work/baro.svg", url: "https://baro-espresso.vercel.app" },
   { id: "gesso", name: "Gesso", kind: "Store", what: "A walk-through 3D art-print shop: scroll, drag or swipe round a ring-shaped gallery hall lit only by brass picture lamps, step up to any of 36 prints in three rooms, choose size A3 to A1 and frame with live pricing, then add to bag and check out", whatAr: "متجر مطبوعات فنية ثلاثي الأبعاد تمشي فيه: مرّر أو اسحب أو امسح حول قاعة معرض دائرية مضاءة فقط بمصابيح صور نحاسية، اقترب من أي من 36 مطبوعة في ثلاث غرف، اختر المقاس من A3 إلى A1 والإطار بسعر مباشر، ثم أضف للسلة وأتمم الطلب", tone: 3, img: "/work/gesso.svg", url: "https://gesso-gallery.vercel.app" },
   { id: "scorch", name: "SCORCH", kind: "Store", what: "Small-batch hot sauce store where every flavour floods the screen in its own colour: five sauces, counted Scoville heat gauge, bundles, recipes, a persistent basket and checkout", whatAr: "متجر صوص حار بدفعات صغيرة، كل نكهة تغمر الشاشة بلونها: خمس صوصات، مقياس حرارة سكوفيل بعدّاد، باقات، وصفات، سلة محفوظة وإتمام طلب", tone: 2, img: "/work/scorch.svg", url: "https://scorch-hot-sauce.vercel.app" },

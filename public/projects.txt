@@ -6,6 +6,7 @@
 
 ## Pages
 - [Strata](https://strata-ceramics.vercel.app): Contemporary ceramic vessels storefront with sculptural Vessel No. 01, three finishes, craft story and working inquiry dialog. Project page: https://rayyans-showroom.vercel.app/projects/strata (Arabic: https://rayyans-showroom.vercel.app/ar/projects/strata).
+- [Strata](https://strata-ceramics.vercel.app): Contemporary ceramic vessels storefront with sculptural Vessel No. 01, three finishes, craft story and working inquiry dialog. Project page: https://rayyans-showroom.vercel.app/projects/strata (Arabic: https://rayyans-showroom.vercel.app/ar/projects/strata).
 - [Baro](https://baro-espresso.vercel.app): Dual-boiler espresso machine storefront — interactive shot profiler with roast presets and live extraction telemetry, finish and accessory configurator with live pricing, comparison table, owner reviews, FAQ, bag drawer and cash-on-delivery checkout. Project page: https://rayyans-showroom.vercel.app/projects/baro (Arabic: https://rayyans-showroom.vercel.app/ar/projects/baro).
 - [Gesso](https://gesso-gallery.vercel.app): Walk-through 3D art-print shop — a ring-shaped gallery hall lit only by per-print brass picture lamps, 36 prints across three rooms, click to step up and open, sizes A3 to A1 with unframed, oak or black frames and live pricing, bag drawer and checkout. Project page: https://rayyans-showroom.vercel.app/projects/gesso (Arabic: https://rayyans-showroom.vercel.app/ar/projects/gesso).
 
