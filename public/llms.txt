@@ -11,6 +11,8 @@
 
 ## Projects
 
+- [NASHMI نشمي](https://nashmi-arena.vercel.app): E-commerce store for the Jordanian sports clothing brand Nashmi: Arabic and English storefront, sizes S to XXL, cart and checkout with delivery across Jordan, admin panel for products and orders, powered by a Turso database.
+
 - [Qassimha قسّمها](https://qassimha-arena.vercel.app): Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline.
 
 - [Gathering Hub](https://gatheringhub.vercel.app): 21 party games for friends and family, played together on one phone.

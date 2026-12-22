@@ -39,7 +39,7 @@ export const SITE = {
   availableAr: "متاح لمشاريع جديدة",
   /** the numbers, each counted up by a cursor (Western digits in both languages) */
   stats: [
-    { value: 31, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
+    { value: 32, suffix: "+", label: "projects shipped", labelAr: "مشاريع منشورة" },
     { value: 2, suffix: "", label: "Roblox games live", labelAr: "ألعاب روبلوكس مباشرة" },
   ],
   /**
@@ -57,15 +57,16 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
- * The work grid — all 31 projects from his showroom, in showroom order. `img` is a cover in public/work/
+ * The work grid — all 32 projects from his showroom, in showroom order. `img` is a cover in public/work/
  * (3:2 works best; leave it empty for a colour stand-in), `tone` is the colour behind it (1–6, the --c
  * colours), `kind` the filter it sits under ("Web App" | "Store" | "AI"), `url` the live site.
  * The card shows the category only — no year.
  */
 export const WORK = [
+  { id: "nashmi", name: "NASHMI نشمي", kind: "Store", what: "E-commerce store for the Jordanian sports clothing brand Nashmi: Arabic and English storefront, sizes S to XXL, cart and checkout with delivery across Jordan, admin panel for products and orders, powered by a Turso database", whatAr: "متجر إلكتروني لعلامة نشمي الأردنية للملابس الرياضية: واجهة بالعربية والإنجليزية، مقاسات من S إلى XXL، سلة وطلب مع توصيل لكل الأردن، لوحة تحكم للمنتجات والطلبات، وقاعدة بيانات Turso", tone: 2, img: "/work/nashmi.svg", url: "https://nashmi-arena.vercel.app" },
   { id: "qassimha", name: "Qassimha قسّمها", kind: "Web App", what: "Arabic trip-expense splitter PWA in Jordanian dinars — shared, personal and paid-for expenses, exact fils math, fewest-transfer settlement with explanations, works offline", whatAr: "تطبيق عربي لتقسيم مصاريف الطلعات بالدينار الأردني — مشترك وشخصي ودفع عن غيرك، حساب دقيق بالفلس، تسوية بأقل تحويلات مع شرح، ويعمل بدون إنترنت", tone: 1, img: "/work/qassimha.svg", url: "https://qassimha-arena.vercel.app" },
   { id: "daftari", name: "Daftari دفتري", kind: "Web App", what: "Arabic invoicing and accounting for Jordanian small businesses — invoices with 16% VAT, clients, expenses, profit reports", whatAr: "فواتير ومحاسبة بالعربية للأعمال الصغيرة بالأردن — فواتير بضريبة 16٪، عملاء، مصاريف، وتقارير أرباح", tone: 3, img: "/work/daftari.jpg", url: "https://daftari-one.vercel.app" },
   { id: "aqari", name: "Aqari عقاري", kind: "Web App", what: "Arabic real-estate platform for Jordan — 20 listings across Amman, Irbid, Aqaba and Zarqa, filters, mortgage calculator, add your property", whatAr: "منصة عقارات عربية للأردن — 20 إعلاناً بعمان وإربد والعقبة والزرقاء، فلاتر، حاسبة تمويل، وأضف عقارك", tone: 4, img: "/work/aqari.jpg", url: "https://aqari-blue-beta.vercel.app" },
