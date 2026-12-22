@@ -57,7 +57,7 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Snoot", "Strata", "Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Echolog", "Snoot", "Strata", "Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
  * The work grid — all 36 projects from his showroom, in showroom order. `img` is a cover in public/work/
@@ -66,6 +66,7 @@ export const CLIENTS = ["Snoot", "Strata", "Strata", "Baro", "Gesso", "Scorch", 
  * The card shows the category only — no year.
  */
 export const WORK = [
+  { id: "echolog", name: "Echolog", kind: "Web App", what: "Personal sonic archive for voice memories: record real microphone clips in the browser or run the visual simulation, save them to a session library with category filters, journey chapters and soundscape studies", whatAr: "أرشيف صوتي شخصي للذكريات الصوتية: سجّل مقاطع حقيقية بالميكروفون داخل المتصفح أو شغّل المحاكاة البصرية، واحفظها بمكتبة الجلسة مع فلاتر تصنيفات وفصول رحلة ودراسات صوتية", tone: 2, img: "/work/echolog.svg", url: "https://echolog-voice-journal.vercel.app" },
   { id: "snoot", name: "Snoot", kind: "Web App", what: "Neighbourhood vet clinic where scrolling walks a stethoscope along Frank the dachshund, nose to tail: six check-up chapters with ECG, boopable nose, species tabs, pet plans with monthly/yearly pricing, live open-now sign and a working booking form", whatAr: "عيادة بيطرية يمشي فيها التمرير بسماعة الطبيب على فرانك كلب الداشهند من الأنف للذيل: ستة فصول فحص مع تخطيط قلب، أنف قابل للبووب، تبويبات أنواع، خطط حيوانات بأسعار شهرية وسنوية، لافتة مفتوح الآن حية ونموذج حجز شغال", tone: 4, img: "/work/snoot.svg", url: "https://snoot-vet-clinic.vercel.app" },
   { id: "strata", name: "Strata", kind: "Store", what: "Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog", whatAr: "متجر أواني سيراميك معاصرة: الإناء رقم 01 النحتي، ثلاث تشطيبات (حجر جيري وبركاني وطيني)، قصة الحرفة والمجموعة، ونافذة استفسار شغالة", tone: 2, img: "/work/strata.svg", url: "https://strata-ceramics.vercel.app" },
   { id: "baro", name: "Baro", kind: "Store", what: "Dual-boiler espresso machine storefront: interactive shot profiler with roast presets and live extraction telemetry, finish and accessory configurator with live pricing, engineering tour, comparison table, owner reviews, FAQ, bag drawer and cash-on-delivery checkout", whatAr: "متجر ماكينة إسبريسو بغلايتين: محلل شوت تفاعلي بإعدادات تحميص وقياسات استخلاص مباشرة، مهيئ تشطيبات وإكسسوارات بسعر مباشر، جولة هندسية، جدول مقارنة، آراء مالكين، أسئلة شائعة، سلة منزلقة ودفع عند الاستلام", tone: 2, img: "/work/baro.svg", url: "https://baro-espresso.vercel.app" },
