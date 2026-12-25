@@ -8,7 +8,7 @@ export function LangToggle({ tab = 0 }: { tab?: number }) {
     <button
       type="button"
       className="lang-toggle"
-      aria-label={t.langLabel}
+      aria-label={`${t.langShort} — ${t.langLabel}`}
       tabIndex={tab}
       onClick={() => setLang(lang === "en" ? "ar" : "en")}
     >

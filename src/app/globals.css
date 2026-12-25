@@ -285,13 +285,15 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
 .q-tile.t4 { background: var(--c4); color: var(--ink); }
 .q-tile.t5 { background: var(--c5); color: var(--ink); }
 .q-tile.t6 { background: var(--c6); color: var(--ink); }
-.q-tile.t1 .label, .q-tile.t2 .label { color: rgba(255, 255, 255, .75); }
-.q-tile.t3 .label, .q-tile.t4 .label, .q-tile.t5 .label, .q-tile.t6 .label { color: rgba(17, 18, 22, .65); }
+.q-tile.t1 .label { color: rgba(17, 18, 22, .82); }
+.q-tile.t2 .label { color: rgba(255, 255, 255, .88); }
+.q-tile.t3 .label, .q-tile.t4 .label, .q-tile.t5 .label, .q-tile.t6 .label { color: rgba(17, 18, 22, .82); }
 .q-text { max-width: 1200px; min-height: 3.5em; margin: 26px 0 0; font: 400 clamp(28px, 3.6vw, 58px)/1.12 var(--display); letter-spacing: -.02em; }
 .qw { display: inline-block; white-space: pre; }
 .q-foot { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-top: 50px; }
 .q-who b { display: block; font-size: 18px; font-weight: 600; }
-.q-who span { font: 500 14px var(--sans); opacity: .75; }
+.q-who span { font: 500 14px var(--sans); opacity: .88; }
+.q-tile.t1 .q-who span { color: var(--ink); }
 .q-nav { display: flex; align-items: center; gap: 10px; }
 .q-count { margin-right: 10px; font: 500 14px var(--sans); }
 .q-nav button { display: grid; place-items: center; width: 50px; height: 50px; padding: 0; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .9); color: var(--ink); cursor: pointer; transition: background .25s, color .25s; }
