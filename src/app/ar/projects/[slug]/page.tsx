@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const w = WORK.find((p) => p.id === slug);
   if (!w) return {};
+  const ogImage = w.img && !w.img.endsWith(".svg") ? w.img : "/og-image.png";
   return {
     title: `${w.name} | Rayyan Aljamal`,
     description: w.whatAr,
@@ -26,13 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `${SITE_URL}/ar/projects/${w.id}`,
       title: `${w.name} | Rayyan Aljamal`,
       description: w.whatAr,
-      images: w.img ? [{ url: w.img, alt: w.name }] : undefined,
+      images: [{ url: ogImage, alt: w.name }],
     },
     twitter: {
       card: "summary_large_image",
       title: `${w.name} | Rayyan Aljamal`,
       description: w.whatAr,
-      images: w.img ? [w.img] : undefined,
+      images: [ogImage],
     },
   };
 }

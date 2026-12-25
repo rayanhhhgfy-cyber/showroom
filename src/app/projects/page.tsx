@@ -3,7 +3,10 @@ import Link from "next/link";
 import { WORK } from "@/data/site";
 import { seoMetadata } from "@/components/SeoPage";
 
-export const metadata: Metadata = seoMetadata("/projects", "Projects by Rayyan Aljamal", "Live projects by Rayyan Aljamal: e-commerce stores, web apps, dashboards and AI tools in Arabic and English, built in Jordan for clients in Jordan and the Gulf.");
+export const metadata: Metadata = {
+  ...seoMetadata("/projects", "Projects by Rayyan Aljamal", "Live projects by Rayyan Aljamal: e-commerce stores, web apps, dashboards and AI tools in Arabic and English, built in Jordan for clients in Jordan and the Gulf."),
+  alternates: { canonical: "https://rayyans-showroom.vercel.app/projects", languages: { en: "https://rayyans-showroom.vercel.app/projects", "ar-JO": "https://rayyans-showroom.vercel.app/ar/projects", "x-default": "https://rayyans-showroom.vercel.app/projects" } },
+};
 
 export default function ProjectsPage() {
   const jsonLd = {

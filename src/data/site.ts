@@ -57,7 +57,7 @@ export const SITE = {
 };
 
 /** the names in the moving strip under the hero — his projects and clients */
-export const CLIENTS = ["Echolog", "Snoot", "Strata", "Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
+export const CLIENTS = ["Echolog", "Snoot", "Strata", "Baro", "Gesso", "Scorch", "Gravity", "Nashmi", "Qassimha", "Racket Lab", "Future Thinkers", "Carmen", "Jarvis", "Shanab", "Tall Order", "Tumble", "Kerb", "Vesper", "Interview Copilot", "Blue Lens", "Telegram File Uploader", "SkillGuard", "MetaLens", "Daftari", "Aqari"];
 
 /**
  * The work grid — all 36 projects from his showroom, in showroom order. `img` is a cover in public/work/

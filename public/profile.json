@@ -18,10 +18,26 @@
     "games",
     "AI tools"
   ],
+  "stack": [
+    "Next.js",
+    "React",
+    "React Native",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "PostgreSQL",
+    "Prisma",
+    "MongoDB",
+    "Roblox Studio",
+    "Luau"
+  ],
   "llms": "https://rayyans-showroom.vercel.app/llms.txt",
+  "llmsFull": "https://rayyans-showroom.vercel.app/llms-full.txt",
   "projects": "https://rayyans-showroom.vercel.app/projects.txt",
+  "sitemap": "https://rayyans-showroom.vercel.app/sitemap.xml",
+  "projectsShipped": "231+",
   "clientProjectsBuilt": "200+",
-  "portfolioNote": "Not all client projects are shown in the showroom.",
+  "portfolioNote": "Not all client projects are shown in the showroom; 40 selected live projects are listed.",
   "areaServed": [
     "Jordan",
     "Saudi Arabia",
@@ -32,18 +48,90 @@
     "Bahrain"
   ],
   "servicePages": [
+    "https://rayyans-showroom.vercel.app/services",
+    "https://rayyans-showroom.vercel.app/ar/services",
     "https://rayyans-showroom.vercel.app/services/ecommerce-websites",
     "https://rayyans-showroom.vercel.app/services/business-websites",
     "https://rayyans-showroom.vercel.app/services/web-apps-dashboards",
     "https://rayyans-showroom.vercel.app/web-developer-jordan",
     "https://rayyans-showroom.vercel.app/ar/web-developer-jordan",
-    "https://rayyans-showroom.vercel.app/projects"
+    "https://rayyans-showroom.vercel.app/projects",
+    "https://rayyans-showroom.vercel.app/ar/projects",
+    "https://rayyans-showroom.vercel.app/services/website-builder-jordan",
+    "https://rayyans-showroom.vercel.app/ar/services/website-builder-jordan",
+    "https://rayyans-showroom.vercel.app/services/online-store-jordan",
+    "https://rayyans-showroom.vercel.app/ar/services/online-store-jordan",
+    "https://rayyans-showroom.vercel.app/services/web-app-development",
+    "https://rayyans-showroom.vercel.app/ar/services/web-app-development",
+    "https://rayyans-showroom.vercel.app/services/admin-dashboard-development",
+    "https://rayyans-showroom.vercel.app/ar/services/admin-dashboard-development",
+    "https://rayyans-showroom.vercel.app/services/ai-automation",
+    "https://rayyans-showroom.vercel.app/ar/services/ai-automation",
+    "https://rayyans-showroom.vercel.app/services/ai-chatbot-development",
+    "https://rayyans-showroom.vercel.app/ar/services/ai-chatbot-development",
+    "https://rayyans-showroom.vercel.app/services/pos-system-jordan",
+    "https://rayyans-showroom.vercel.app/ar/services/pos-system-jordan",
+    "https://rayyans-showroom.vercel.app/services/invoicing-system",
+    "https://rayyans-showroom.vercel.app/ar/services/invoicing-system",
+    "https://rayyans-showroom.vercel.app/services/landing-page-design",
+    "https://rayyans-showroom.vercel.app/ar/services/landing-page-design",
+    "https://rayyans-showroom.vercel.app/services/website-redesign",
+    "https://rayyans-showroom.vercel.app/ar/services/website-redesign",
+    "https://rayyans-showroom.vercel.app/services/arabic-website-development",
+    "https://rayyans-showroom.vercel.app/ar/services/arabic-website-development",
+    "https://rayyans-showroom.vercel.app/locations/web-developer-amman",
+    "https://rayyans-showroom.vercel.app/ar/locations/web-developer-amman",
+    "https://rayyans-showroom.vercel.app/locations/web-developer-saudi-arabia",
+    "https://rayyans-showroom.vercel.app/ar/locations/web-developer-saudi-arabia",
+    "https://rayyans-showroom.vercel.app/locations/web-developer-uae",
+    "https://rayyans-showroom.vercel.app/ar/locations/web-developer-uae",
+    "https://rayyans-showroom.vercel.app/locations/web-developer-kuwait",
+    "https://rayyans-showroom.vercel.app/ar/locations/web-developer-kuwait"
   ],
-  "projectsShipped": "231+",
-  "latestProject": {
-    "id": "baro",
-    "name": "Baro",
-    "url": "https://baro-espresso.vercel.app",
-    "showroom": "https://rayyans-showroom.vercel.app/projects/baro"
-  }
+  "latestProjects": [
+    {
+      "id": "echolog",
+      "name": "Echolog",
+      "url": "https://echolog-voice-journal.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/echolog",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/echolog"
+    },
+    {
+      "id": "snoot",
+      "name": "Snoot",
+      "url": "https://snoot-vet-clinic.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/snoot",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/snoot"
+    },
+    {
+      "id": "strata",
+      "name": "Strata",
+      "url": "https://strata-ceramics.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/strata",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/strata"
+    },
+    {
+      "id": "baro",
+      "name": "Baro",
+      "url": "https://baro-espresso.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/baro",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/baro"
+    },
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "url": "https://gesso-gallery.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/gesso",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/gesso"
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/rayanhhhgfy-cyber",
+    "linkedin": "https://www.linkedin.com/in/rayan-aljamal-2087963a8",
+    "instagram": "https://www.instagram.com/ra.v25",
+    "x": "https://x.com/RayyanAljamal",
+    "telegram": "https://t.me/Rayyanall",
+    "whatsapp": "https://wa.me/962788809843"
+  },
+  "updated": "2026-12-26"
 }

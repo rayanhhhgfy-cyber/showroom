@@ -142,7 +142,7 @@ const jsonLd = {
       name: "Rayyan Aljamal",
       alternateName: ["ريان الجمل", "Rayyan Aljamal", "Noda"],
       url: SITE_URL,
-      image: `${SITE_URL}/og-image.png`,
+      image: `${SITE_URL}/portrait.webp`,
       email: "rayanaljamal550@gmail.com",
       jobTitle: "Full-Stack Developer",
       telephone: "+962788809843",
@@ -180,7 +180,7 @@ const jsonLd = {
       knowsLanguage: ["en", "ar"],
     },
     {
-      "@type": "Organization",
+      "@type": ["Organization", "ProfessionalService"],
       "@id": `${SITE_URL}/#noda`,
       name: "Noda",
       alternateName: "Noda web development agency",
@@ -246,7 +246,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable} ${arabic.variable}`}>
       <head>
-        <link rel="preload" as="image" href="/portrait.webp" fetchPriority="high" />
+        <link rel="me" href="https://github.com/rayanhhhgfy-cyber" />
+        <link rel="me" href="https://www.linkedin.com/in/rayan-aljamal-2087963a8" />
+        <link rel="me" href="https://www.instagram.com/ra.v25" />
+        <link rel="me" href="https://x.com/RayyanAljamal" />
+        <link rel="me" href="https://t.me/Rayyanall" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

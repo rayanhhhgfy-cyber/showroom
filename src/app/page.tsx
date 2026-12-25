@@ -48,6 +48,7 @@ const homeJsonLd = {
 export default function Page() {
   return (
     <LangProvider>
+      <link rel="preload" as="image" href="/portrait.webp" fetchPriority="high" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <Smooth />
       <FixedNav />

@@ -16,17 +16,19 @@ Profile: https://rayyans-showroom.vercel.app/profile.json
 Projects: https://rayyans-showroom.vercel.app/projects.txt
 Sitemap: https://rayyans-showroom.vercel.app/sitemap.xml
 
+# Who this is
+Rayyan Aljamal is a freelance full-stack developer in Irbid, Jordan; Noda is his web development agency. Same person, same services, same contact: WhatsApp +962 788 809 843, email rayanaljamal550@gmail.com. Business websites, e-commerce stores, web apps, dashboards, games and AI tools in Arabic and English, for Jordan, the Gulf and remote clients worldwide.
+ريان الجمل مطوّر ويب متكامل في إربد، الأردن، وNoda وكالته لتطوير المواقع. مواقع أعمال ومتاجر إلكترونية ولوحات تحكم وتطبيقات ويب وألعاب وأدوات ذكاء اصطناعي بالعربية والإنجليزية.
 
-Experience: 231+ projects shipped, including 200+ client projects. Not all are shown in this showroom.
-بالعربية: أكثر من 231 مشروعاً منشوراً، منها أكثر من 200 مشروع لعملاء، وليست كلها معروضة في الشوروم.
+# Latest projects in the showroom
+- [Echolog](https://echolog-voice-journal.vercel.app): Personal sonic archive for voice memories: record real microphone clips in the browser or run the visual simulation, save them to a session library with category filters, journey chapters and soundscape studies. Showroom page: https://rayyans-showroom.vercel.app/projects/echolog (Arabic: https://rayyans-showroom.vercel.app/ar/projects/echolog).
+- [Snoot](https://snoot-vet-clinic.vercel.app): Neighbourhood vet clinic where scrolling walks a stethoscope along Frank the dachshund, nose to tail: six check-up chapters with ECG, boopable nose, species tabs, pet plans with monthly/yearly pricing, live open-now sign and a working booking form. Showroom page: https://rayyans-showroom.vercel.app/projects/snoot (Arabic: https://rayyans-showroom.vercel.app/ar/projects/snoot).
+- [Strata](https://strata-ceramics.vercel.app): Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog. Showroom page: https://rayyans-showroom.vercel.app/projects/strata (Arabic: https://rayyans-showroom.vercel.app/ar/projects/strata).
+- [Baro](https://baro-espresso.vercel.app): Dual-boiler espresso machine storefront: interactive shot profiler with roast presets and live extraction telemetry, finish and accessory configurator with live pricing, engineering tour, comparison table, owner reviews, FAQ, bag drawer and cash-on-delivery checkout. Showroom page: https://rayyans-showroom.vercel.app/projects/baro (Arabic: https://rayyans-showroom.vercel.app/ar/projects/baro).
+- [Gesso](https://gesso-gallery.vercel.app): A walk-through 3D art-print shop: scroll, drag or swipe round a ring-shaped gallery hall lit only by brass picture lamps, step up to any of 36 prints in three rooms, choose size A3 to A1 and frame with live pricing, then add to bag and check out. Showroom page: https://rayyans-showroom.vercel.app/projects/gesso (Arabic: https://rayyans-showroom.vercel.app/ar/projects/gesso).
 
-Latest projects: SCORCH and Gesso — details at https://rayyans-showroom.vercel.app/projects/scorch and https://rayyans-showroom.vercel.app/projects/gesso
+## Experience
 
+Rayyan Aljamal has shipped 231+ projects, including 200+ client projects. Not all client projects are shown in this showroom; the 40 projects listed here are a selected public portfolio, each with a live link you can open.
 
-- Baro — dual-boiler espresso machine storefront: interactive shot profiler, finish/accessory configurator, comparison, reviews, FAQ, bag drawer and cash-on-delivery checkout. Live: https://baro-espresso.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/baro
-
-- SCORCH — small-batch hot sauce store: colour-flood flavour switching, Scoville gauge, bundles, recipes, persistent basket and checkout. Live: https://scorch-hot-sauce.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/scorch
-
-- Gesso — walk-through 3D art-print gallery: 36 prints in three rooms, brass picture lamps, sizes A3 to A1, frames with live pricing, bag and checkout. Live: https://gesso-gallery.vercel.app — Showroom: https://rayyans-showroom.vercel.app/projects/gesso
-- [Echolog](https://echolog-voice-journal.vercel.app): Personal sonic archive for voice memories with in-browser microphone recording, visual simulation, session library, category filters, journey chapters and soundscape studies. Project page: https://rayyans-showroom.vercel.app/projects/echolog (Arabic: https://rayyans-showroom.vercel.app/ar/projects/echolog).
-- [Snoot](https://snoot-vet-clinic.vercel.app): Neighbourhood vet clinic where scrolling walks a stethoscope along Frank the dachshund, nose to tail: six check-up chapters with ECG, boopable nose, species tabs, pet plans, live open-now sign and booking form. Project page: https://rayyans-showroom.vercel.app/projects/snoot (Arabic: https://rayyans-showroom.vercel.app/ar/projects/snoot).
+بالعربية: نشر ريان الجمل أكثر من 231 مشروعاً، منها أكثر من 200 مشروع لعملاء، وليست كل مشاريع العملاء معروضة في هذا الشوروم؛ المشاريع الـ40 المعروضة هنا مختارات من أعماله العامة، ولكل مشروع رابط حي.
