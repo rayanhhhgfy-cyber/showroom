@@ -1,4 +1,4 @@
-# Projects by Rayyan Aljamal (Noda) — 40 selected live projects
+# Projects by Rayyan Aljamal (Noda) — 43 selected live projects
 # Canonical site: https://rayyans-showroom.vercel.app · Last updated: 2026-12-26
 
 - [ZAYRA زايرا](https://zayra-kuwait.vercel.app): Kuwaiti perfume house site built around three scent scenes — Azure Wadi, Golden Wadi and Ruby Moon: move between fragrance worlds, explore each scent's layers and ingredients, try the spray, and pick your perfume. Showroom page: https://rayyans-showroom.vercel.app/projects/zayra (Arabic: https://rayyans-showroom.vercel.app/ar/projects/zayra).
