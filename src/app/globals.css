@@ -363,15 +363,15 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
   .sec-title { font-size: clamp(44px, 12vw, 80px); }
   /* phones: let a section heading wrap to two lines instead of running off the right edge */
   .sec-title .hl { flex-wrap: wrap; white-space: normal; }
-  /* phones: 3 projects side by side, compact cards (name + category only) */
-  .wk-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
-  .wk-card, .wk-card.wide { grid-column: auto; padding: 5px; border-radius: 16px; }
-  .wk-media { height: auto; aspect-ratio: 3 / 4; cursor: pointer; border-radius: 12px; }
+  /* phones: 2 projects side by side, compact cards (name + category only); first 10 = 5 full rows, no orphan */
+  .wk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .wk-card, .wk-card.wide { grid-column: auto; padding: 7px; border-radius: 20px; }
+  .wk-media { height: auto; aspect-ratio: 3 / 4; cursor: pointer; border-radius: 14px; }
   .wk-chip { display: none; }
-  .wk-cap { grid-template-columns: 1fr; gap: 1px; padding: 8px 4px 5px; }
-  .wk-cap h3 { font-size: 12.5px; line-height: 1.15; overflow-wrap: anywhere; }
+  .wk-cap { grid-template-columns: 1fr; gap: 2px; padding: 10px 6px 6px; }
+  .wk-cap h3 { font-size: 16px; line-height: 1.15; overflow-wrap: anywhere; }
   .wk-cap p { display: none; }
-  .wk-meta { font-size: 10px; margin-top: 1px; }
+  .wk-meta { font-size: 12px; margin-top: 1px; }
   .wk-cap .go { display: none; }
   .wk-more { padding: 14px 26px; font-size: 15px; }
   .process { height: auto; padding: 90px 16px 0; }
