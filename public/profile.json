@@ -37,7 +37,7 @@
   "sitemap": "https://rayyans-showroom.vercel.app/sitemap.xml",
   "projectsShipped": "231+",
   "clientProjectsBuilt": "200+",
-  "portfolioNote": "Not all client projects are shown in the showroom; 40 selected live projects are listed.",
+  "portfolioNote": "Not all client projects are shown in the showroom; 43 selected live projects are listed.",
   "areaServed": [
     "Jordan",
     "Saudi Arabia",
@@ -90,6 +90,27 @@
   ],
   "latestProjects": [
     {
+      "id": "zayra",
+      "name": "ZAYRA زايرا",
+      "url": "https://zayra-kuwait.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/zayra",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/zayra"
+    },
+    {
+      "id": "nabtan",
+      "name": "NABTAN نبتان",
+      "url": "https://nabtan-agri.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/nabtan",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/nabtan"
+    },
+    {
+      "id": "athar",
+      "name": "ATHAR أثر",
+      "url": "https://athar-stone-silence.vercel.app",
+      "showroom": "https://rayyans-showroom.vercel.app/projects/athar",
+      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/athar"
+    },
+    {
       "id": "echolog",
       "name": "Echolog",
       "url": "https://echolog-voice-journal.vercel.app",
@@ -102,27 +123,6 @@
       "url": "https://snoot-vet-clinic.vercel.app",
       "showroom": "https://rayyans-showroom.vercel.app/projects/snoot",
       "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/snoot"
-    },
-    {
-      "id": "strata",
-      "name": "Strata",
-      "url": "https://strata-ceramics.vercel.app",
-      "showroom": "https://rayyans-showroom.vercel.app/projects/strata",
-      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/strata"
-    },
-    {
-      "id": "baro",
-      "name": "Baro",
-      "url": "https://baro-espresso.vercel.app",
-      "showroom": "https://rayyans-showroom.vercel.app/projects/baro",
-      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/baro"
-    },
-    {
-      "id": "gesso",
-      "name": "Gesso",
-      "url": "https://gesso-gallery.vercel.app",
-      "showroom": "https://rayyans-showroom.vercel.app/projects/gesso",
-      "showroomAr": "https://rayyans-showroom.vercel.app/ar/projects/gesso"
     }
   ],
   "socials": {

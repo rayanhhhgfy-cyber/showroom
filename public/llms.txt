@@ -17,8 +17,11 @@
 - [مطوّر ويب في الأردن](https://rayyans-showroom.vercel.app/ar/web-developer-jordan): النسخة العربية من صفحة مطوّر الويب في الأردن.
 - [مطوّر ويب في إربد](https://rayyans-showroom.vercel.app/ar/web-developer-irbid): صفحة عربية لمطوّر ويب في إربد، الأردن.
 
-## Projects (40 selected live projects)
+## Projects (43 selected live projects)
 
+- [ZAYRA زايرا](https://zayra-kuwait.vercel.app): Kuwaiti perfume house site built around three scent scenes — Azure Wadi, Golden Wadi and Ruby Moon: move between fragrance worlds, explore each scent's layers and ingredients, try the spray, and pick your perfume. Showroom page: https://rayyans-showroom.vercel.app/projects/zayra (Arabic: https://rayyans-showroom.vercel.app/ar/projects/zayra).
+- [NABTAN نبتان](https://nabtan-agri.vercel.app): Agricultural solutions for Jordanian farmers from seed to harvest: seed selection, irrigation network design, aerial survey and harvesting, with an irrigation-duration calculator and a wheat-season journey. Showroom page: https://rayyans-showroom.vercel.app/projects/nabtan (Arabic: https://rayyans-showroom.vercel.app/ar/projects/nabtan).
+- [ATHAR أثر](https://athar-stone-silence.vercel.app): An immersive bilingual digital museum of Petra, Wadi Rum and Amman — stone, silence and life, explored entirely by scrolling through chapters of Jordan's heritage. Showroom page: https://rayyans-showroom.vercel.app/projects/athar (Arabic: https://rayyans-showroom.vercel.app/ar/projects/athar).
 - [Echolog](https://echolog-voice-journal.vercel.app): Personal sonic archive for voice memories: record real microphone clips in the browser or run the visual simulation, save them to a session library with category filters, journey chapters and soundscape studies. Showroom page: https://rayyans-showroom.vercel.app/projects/echolog (Arabic: https://rayyans-showroom.vercel.app/ar/projects/echolog).
 - [Snoot](https://snoot-vet-clinic.vercel.app): Neighbourhood vet clinic where scrolling walks a stethoscope along Frank the dachshund, nose to tail: six check-up chapters with ECG, boopable nose, species tabs, pet plans with monthly/yearly pricing, live open-now sign and a working booking form. Showroom page: https://rayyans-showroom.vercel.app/projects/snoot (Arabic: https://rayyans-showroom.vercel.app/ar/projects/snoot).
 - [Strata](https://strata-ceramics.vercel.app): Contemporary ceramic vessels storefront: sculptural Vessel No. 01, three finishes (Limestone, Volcanic, Terracotta), craft and collection story, and a working inquiry dialog. Showroom page: https://rayyans-showroom.vercel.app/projects/strata (Arabic: https://rayyans-showroom.vercel.app/ar/projects/strata).
@@ -115,6 +118,6 @@ These services are offered both by Rayyan Aljamal as a freelance developer and t
 
 ## Experience
 
-Rayyan Aljamal has shipped 231+ projects, including 200+ client projects. Not all client projects are shown in this showroom; the 40 projects listed here are a selected public portfolio, each with a live link you can open.
+Rayyan Aljamal has shipped 231+ projects, including 200+ client projects. Not all client projects are shown in this showroom; the 43 projects listed here are a selected public portfolio, each with a live link you can open.
 
-بالعربية: نشر ريان الجمل أكثر من 231 مشروعاً، منها أكثر من 200 مشروع لعملاء، وليست كل مشاريع العملاء معروضة في هذا الشوروم؛ المشاريع الـ40 المعروضة هنا مختارات من أعماله العامة، ولكل مشروع رابط حي.
+بالعربية: نشر ريان الجمل أكثر من 231 مشروعاً، منها أكثر من 200 مشروع لعملاء، وليست كل مشاريع العملاء معروضة في هذا الشوروم؛ المشاريع الـ43 المعروضة هنا مختارات من أعماله العامة، ولكل مشروع رابط حي.
