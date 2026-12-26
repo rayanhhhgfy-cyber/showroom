@@ -28,10 +28,12 @@ export const SITE = {
   /** the line under the hello; [brackets] put a word in a colour block, {braces} give it a highlighter mark */
   line: ["I build [websites]", "people {love to use.}"],
   lineAr: ["أبني [مواقع]", "{يحبها} الناس."],
-  intro: "Full-stack developer from Jordan, building websites, web apps and games for clients worldwide. From the first idea to the live link — fast, modern, and in Arabic and English.",
-  introAr: "مطوّر متكامل من الأردن، أبني المواقع والتطبيقات والألعاب لعملاء حول العالم. من الفكرة الأولى إلى الرابط المباشر — بسرعة، وبشكل عصري، وبالعربية والإنجليزية.",
-  primary: { label: "See my work", labelAr: "شاهد أعمالي", href: "#work" },
-  secondary: { label: "About me", labelAr: "عنّي", href: "#about" },
+  intro: "I build fast, bilingual web apps, POS systems, and custom software that help businesses in Jordan & MENA automate operations and grow.",
+  introAr: "أبني مواقع وتطبيقات وأنظمة إدارة سريعة باللغتين العربية والإنجليزية تساعد الشركات في الأردن والمنطقة على أتمتة أعمالها وزيادة مبيعاتها.",
+  primary: { label: "Start Your Project", labelAr: "ابدأ مشروعك", href: "https://wa.me/962788809843" },
+  secondary: { label: "View Case Studies", labelAr: "استكشف المشاريع", href: "#case-studies" },
+  trust: ["10+ Deployed Systems", "Native Arabic & English", "100% Code Ownership"],
+  trustAr: ["+10 أنظمة منشورة", "عربي وإنجليزي أصلي", "ملكية كود 100%"],
   /** the comments pinned round him, like notes in a shared file (each in a cursor colour) */
   notes: ["Web apps", "Game dev", "AI tools"],
   notesAr: ["تطبيقات ويب", "تطوير ألعاب", "أدوات ذكاء اصطناعي"],
@@ -165,6 +167,10 @@ export const QUOTES = [
  * price is promised here: each project is quoted on its own.
  */
 export const FAQ = [
+  { q: "Do I own the code, domain and database?", qAr: "هل أملك الكود والدومين وقاعدة البيانات؟", a: "Yes — 100% source code, domain, and database ownership is yours upon final payment.", aAr: "نعم — ملكية الكود المصدري والدومين وقاعدة البيانات 100% لك عند الدفع النهائي." },
+  { q: "What support do I get after launch?", qAr: "ما الدعم بعد الإطلاق؟", a: "A 30-day free post-launch bug-fix warranty, with optional maintenance plans after that.", aAr: "ضمان إصلاح أخطاء مجاني لمدة 30 يوماً بعد الإطلاق، مع خطط صيانة اختيارية بعد ذلك." },
+  { q: "Which integrations do you support?", qAr: "ما التكاملات التي تدعمها؟", a: "Local and international integrations including WhatsApp API, payment gateways, and full Arabic RTL / English LTR.", aAr: "تكاملات محلية ودولية تشمل واتساب API وبوابات الدفع ودعماً كاملاً للعربية RTL والإنجليزية LTR." },
+  { q: "How do workflow and payments work?", qAr: "كيف يسير العمل والدفع؟", a: "Milestone-based: we agree scope and timeline first, you review each stage, and payment follows completed milestones.", aAr: "على مراحل: نتفق على النطاق والمدة أولاً، تراجع كل مرحلة، والدفع يتبع المراحل المنجزة." },
   { q: "What do you build?", qAr: "ماذا تبني؟", a: "Business websites, web apps and dashboards, e-commerce and POS systems, and landing pages.", aAr: "مواقع أعمال، وتطبيقات ويب ولوحات تحكم، ومتاجر إلكترونية وأنظمة نقاط بيع، وصفحات هبوط." },
   { q: "How much does a website cost?", qAr: "كم يكلف الموقع؟", a: "Every project is priced on its own. Tell me what you're making and I'll send you a plan and a price the same week — the quote is free.", aAr: "كل مشروع له سعره الخاص. أخبرني بما تصنعه وسأرسل لك خطة وسعراً في الأسبوع نفسه — والعرض مجاني." },
   { q: "Where are you based?", qAr: "أين تقيم؟", a: "Irbid, Jordan — and I work with clients worldwide, in Arabic and English.", aAr: "في إربد، الأردن — وأعمل مع عملاء حول العالم، بالعربية والإنجليزية." },
@@ -182,5 +188,19 @@ export const CONTACT = {
   zone: "Asia/Amman",
   city: "My time",
   cityAr: "وقتي",
-  socials: [["GitHub", "https://github.com/rayanhhhgfy-cyber"], ["Telegram", "https://t.me/Rayyanall"], ["WhatsApp", "https://wa.me/962788809843"]],
+  socials: [["LinkedIn", "https://www.linkedin.com/in/rayan-al-jamal-2087963a8/"], ["GitHub", "https://github.com/rayanhhhgfy-cyber"], ["WhatsApp", "https://wa.me/962788809843"], ["Telegram", "https://t.me/Rayyanall"]],
 };
+
+export const CASES = [
+  { id:"salaty", status:"Live System", statusAr:"نظام مباشر", problem:"Game halls tracked tables, time and sales by hand.", problemAr:"صالات الألعاب كانت تتابع الطاولات والوقت والمبيعات يدوياً.", solution:"Arabic POS and hall management in one system.", solutionAr:"نقاط بيع وإدارة صالة بالعربية في نظام واحد.", impact:"Faster billing and clear daily totals.", impactAr:"فوترة أسرع ومجاميع يومية واضحة.", stack:["Next.js","POS","Arabic RTL"] },
+  { id:"school-attendance", status:"Live System", statusAr:"نظام مباشر", problem:"Attendance by period was slow to record and share.", problemAr:"تسجيل الحضور حسب الحصة ومشاركته كان بطيئاً.", solution:"Period attendance, timetables and instant parent alerts.", solutionAr:"حضور حسب الحصة وجداول وتنبيهات فورية لأولياء الأمور.", impact:"Parents notified instantly, less admin work.", impactAr:"إشعار فوري للأهل وعمل إداري أقل.", stack:["Next.js","Alerts","Timetables"] },
+  { id:"pos-rayyan", status:"Interactive Demo", statusAr:"عرض تفاعلي", problem:"Small shops need billing and stock without heavy software.", problemAr:"المحلات الصغيرة تحتاج فوترة ومخزوناً بدون برامج ثقيلة.", solution:"Point of sale with inventory and real-time reporting.", solutionAr:"نقاط بيع مع مخزون وتقارير فورية.", impact:"Zero-latency billing and live stock view.", impactAr:"فوترة بدون تأخير وعرض مخزون مباشر.", stack:["React","Inventory","Reports"] },
+  { id:"future-thinkers", status:"Live System", statusAr:"نظام مباشر", problem:"A student reading club needed one home online.", problemAr:"نادي قراءة طلابي احتاج مقراً واحداً على الإنترنت.", solution:"Bilingual club site presenting activities and identity.", solutionAr:"موقع نادٍ ثنائي اللغة يعرض الأنشطة والهوية.", impact:"A clear public face for members and parents.", impactAr:"واجهة عامة واضحة للأعضاء والأهل.", stack:["Next.js","Bilingual","SEO"] },
+  { id:"noor", status:"Live System", statusAr:"نظام مباشر", problem:"Readers wanted recitation, memorization and prayer times together.", problemAr:"القراء أرادوا التلاوة والحفظ ومواقيت الصلاة معاً.", solution:"114 surahs, eight reciters and prayer times in one app.", solutionAr:"114 سورة وثمانية قراء ومواقيت صلاة في تطبيق واحد.", impact:"Everything for daily reading in one place.", impactAr:"كل ما يحتاجه القارئ يومياً في مكان واحد.", stack:["React","Audio","Prayer times"] },
+];
+export const PACKAGES = [
+  { title:"Business Website", titleAr:"موقع تعريفي", best:"Best for local businesses & clinics", bestAr:"الأفضل للأعمال المحلية والعيادات", time:"5–10 Days", timeAr:"5–10 أيام", items:["Bilingual responsive UI","SEO","WhatsApp integration"], itemsAr:["واجهة متجاوبة بلغتين","تحسين محركات البحث","تكامل واتساب"], tone:2 },
+  { title:"E-Commerce Store", titleAr:"متجر إلكتروني", best:"Best for retail brands", bestAr:"الأفضل لعلامات التجزئة", time:"2–3 Weeks", timeAr:"2–3 أسابيع", items:["Product catalog & cart","Payment gateway setup","Admin dashboard"], itemsAr:["كتالوج منتجات وسلة","إعداد بوابة دفع","لوحة تحكم"], tone:1 },
+  { title:"Custom Web App", titleAr:"نظام أو تطبيق مخصص", best:"Best for SaaS, POS & booking systems", bestAr:"الأفضل لأنظمة SaaS ونقاط البيع والحجز", time:"3–6 Weeks", timeAr:"3–6 أسابيع", items:["Custom database & user roles","Reports","AI/API integrations"], itemsAr:["قاعدة بيانات مخصصة وصلاحيات","تقارير","تكاملات ذكاء اصطناعي وAPI"], tone:4 },
+];
+export const TESTIMONIALS = [1,2,3].map((n)=>({ quote:"Client review coming soon — this space is reserved for a verified testimonial.", quoteAr:"رأي عميل قادم قريباً — هذا المكان محجوز لشهادة موثقة.", name:`Client Name ${n}`, nameAr:`اسم العميل ${n}`, role:"Role / Company", roleAr:"الدور / الشركة" }));

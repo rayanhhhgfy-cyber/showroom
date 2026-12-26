@@ -75,6 +75,7 @@ export function Hero() {
           <a className="btn" href={SITE.primary.href}>{pick(lang, SITE.primary.label, SITE.primary.labelAr)} <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span></a>
           <a className="btn ghost" href={SITE.secondary.href}>{pick(lang, SITE.secondary.label, SITE.secondary.labelAr)}</a>
         </div>
+        <ul className="trust-bar" data-o="24" data-b="fade" data-label={lbl("Label")}>{pick(lang, SITE.trust, SITE.trustAr).map((x)=><li key={x}>{x}</li>)}</ul>
       </div>
       {/* the numbers and availability, bottom right */}
       <div className="side">

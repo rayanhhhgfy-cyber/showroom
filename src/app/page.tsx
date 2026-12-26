@@ -7,6 +7,7 @@ import { Process } from "@/components/Process";
 import { Quotes } from "@/components/Quotes";
 import { FAQSection } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
+import { CaseStudies, Packages, Testimonials } from "@/components/AuditSections";
 import { Smooth, FixedNav } from "@/components/Smooth";
 import { Selection } from "@/components/Selection";
 import { LangProvider } from "@/i18n";
@@ -55,11 +56,14 @@ export default function Page() {
       <main suppressHydrationWarning>
         <Hero />
         <Clients />
+        <CaseStudies />
         <Work />
         <About />
         <Services />
+        <Packages />
         <Process />
         <Quotes />
+        <Testimonials />
         <FAQSection />
         <Contact />
       </main>

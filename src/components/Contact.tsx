@@ -52,6 +52,9 @@ export function Contact() {
             {pick(lang, CONTACT.city, CONTACT.cityAr)} · <span>{time}</span>
           </p>
         </div>
+        <nav className="ct-socials" data-b="fade" data-label={lbl("Links")} aria-label="Verified profiles">
+          {CONTACT.socials.slice(0,3).map(([label,href])=><a key={label} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}
+        </nav>
       </div>
       <div className="ct-foot">
         <span className="ct-name" data-b="fade" data-label={lbl("Name")}>
