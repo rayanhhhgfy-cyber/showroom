@@ -16,8 +16,12 @@ import { pick, useLang } from "@/i18n";
 export function Work() {
   const { lang, t, lbl } = useLang();
   const [filter, setFilter] = useState("All");
+  const [expanded, setExpanded] = useState(false);
   const headRef = useReveal<HTMLDivElement>();
   const shown = WORK.filter((w) => filter === "All" || w.kind === filter);
+  /* Initially only the first 10 (the 3D/template sites) show; View More expands the rest.
+     All cards stay in the DOM so crawlers and AI agents still see every project. */
+  const visible = expanded || filter !== "All" ? shown : shown.slice(0, 10);
   const countFor = (f: string) => (f === "All" ? WORK.length : WORK.filter((w) => w.kind === f).length);
   const filterLabel = (f: string) =>
     f === "All" ? t.filterAll : f === "Web App" ? t.kindWebApp : f === "Store" ? t.kindStore : t.kindAI;
@@ -33,23 +37,33 @@ export function Work() {
         </h2>
         <div className="filters" role="tablist" aria-label={t.workLabel} data-b="fade" data-label={lbl("Filters")}>
           {FILTERS.map((f) => (
-            <button key={f} role="tab" aria-selected={filter === f} onClick={() => setFilter(f)}>
+            <button key={f} role="tab" aria-selected={filter === f} onClick={() => { setFilter(f); setExpanded(false); }}>
               {filterLabel(f)}
               <sup>{countFor(f)}</sup>
             </button>
           ))}
         </div>
       </div>
-      <div className="wk-grid">
+      <div className={`wk-grid${expanded ? " expanded" : ""}`}>
         {WORK.map((w, i) => (
-          <WorkCard key={w.id} w={w} wide={i % 2 === 0} hidden={!shown.includes(w)} />
+          <WorkCard key={w.id} w={w} wide={i % 2 === 0} hidden={!visible.includes(w)} extra={i >= 10} />
         ))}
       </div>
+      {filter === "All" && WORK.length > 10 && (
+        <div className="wk-more-wrap">
+          <button type="button" className="wk-more" aria-expanded={expanded} onClick={() => setExpanded((v) => !v)}>
+            {expanded
+              ? lang === "ar" ? "اعرض أقل" : "View Less"
+              : lang === "ar" ? `View More — كل المشاريع (${WORK.length})` : `View More — all ${WORK.length} projects`}
+            <span aria-hidden="true" className="wk-more-arrow">↓</span>
+          </button>
+        </div>
+      )}
     </section>
   );
 }
 
-function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean; hidden: boolean }) {
+function WorkCard({ w, wide, hidden, extra }: { w: (typeof WORK)[number]; wide: boolean; hidden: boolean; extra?: boolean }) {
   const { lang, t, lbl } = useLang();
   const ref = useReveal<HTMLAnchorElement>();
   const chip = useRef<HTMLSpanElement>(null);
@@ -61,7 +75,7 @@ function WorkCard({ w, wide, hidden }: { w: (typeof WORK)[number]; wide: boolean
   const kind = w.kind === "Web App" ? t.kindWebApp : w.kind === "Store" ? t.kindStore : t.kindAI;
   return (
     <a
-      className={`wk-card${wide ? " wide" : ""}`}
+      className={`wk-card${wide ? " wide" : ""}${extra ? " wk-extra" : ""}`}
       href={`/projects/${w.id}`}
       data-scene
       ref={ref}
