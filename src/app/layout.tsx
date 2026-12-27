@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Gloock, IBM_Plex_Sans_Arabic, Onest, Spline_Sans_Mono } from "next/font/google";
 import { SITE } from "@/data/site";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 /** Gloock (a high-contrast serif) for her name and the headings, Onest for text, Spline Sans Mono for the build's labels, IBM Plex Sans Arabic for Arabic (all three faces in RTL — Gloock, Onest and Spline Sans Mono have no Arabic glyphs) */
 const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
@@ -258,6 +259,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <script dangerouslySetInnerHTML={{ __html: LANG_SCRIPT }} />
+        <GoogleAnalytics />
         {children}
       </body>
     </html>
