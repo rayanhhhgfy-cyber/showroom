@@ -29,7 +29,9 @@ export function seoEntryMetadata(slug: string, kind: "services" | "locations", a
 export function SeoEntryPage({ slug, kind, ar = false }: { slug: string; kind: "services" | "locations"; ar?: boolean }) {
   const p = seoEntry(slug, kind);
   if (!p) notFound();
-  const related = SEO_PAGES.filter((x) => x.slug !== p.slug).slice(0, 4);
+  const sameKind = SEO_PAGES.filter((x) => x.kind === p.kind && x.slug !== p.slug);
+  const start = Math.max(0, SEO_PAGES.findIndex((x) => x.slug === p.slug));
+  const related = [...sameKind.slice(start), ...sameKind.slice(0, start)].slice(0, 4);
   return (
     <SeoPage
       lang={ar ? "ar" : "en"}
@@ -50,7 +52,8 @@ export function SeoEntryPage({ slug, kind, ar = false }: { slug: string; kind: "
       ]}
       links={[
         { label: ar ? "مثال حي" : "Live example", href: ar && p.exampleHref.startsWith("/projects/") ? `/ar${p.exampleHref}` : p.exampleHref },
-        { label: ar ? "كل المشاريع" : "All projects", href: "/projects" },
+        { label: ar ? "كل المشاريع" : "All projects", href: ar ? "/ar/projects" : "/projects" },
+        { label: ar ? "كل الخدمات" : "All services", href: ar ? "/ar/services" : "/services" },
         ...related.map((r) => ({ label: ar ? r.titleAr : r.title, href: `${ar ? "/ar" : ""}/${r.kind}/${r.slug}` })),
       ]}
       faqs={[
