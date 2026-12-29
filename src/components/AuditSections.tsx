@@ -1,5 +1,5 @@
 "use client";
-import { CASES, PACKAGES, TESTIMONIALS, WORK } from "@/data/site";
+import { CASES, PACKAGES, WORK } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
@@ -47,20 +47,3 @@ export function Packages() {
   );
 }
 
-export function Testimonials() {
-  const { lang, lbl } = useLang();
-  const ref = useReveal<HTMLElement>();
-  return (
-    <section className="testimonials" id="testimonials" data-scene ref={ref} aria-label={pick(lang,"Client testimonials","آراء العملاء")}>
-      <div className="sec-head"><p className="label" data-b="fade" data-label={lbl("Label")}>{pick(lang,"Client testimonials","آراء العملاء")}</p>
-      <h2 className="sec-title"><Words lines={[pick(lang,"What clients [say.]","ماذا يقول [العملاء.]")]} /></h2></div>
-      <div className="pkg-grid">
-        {TESTIMONIALS.map((t,i)=>(
-          <article className="case-card" key={i} data-b="scan" data-label={lbl("Card")}>
-            <p>“{pick(lang,t.quote,t.quoteAr)}”</p>
-            <p><b>{pick(lang,t.name,t.nameAr)}</b><br/><span>{pick(lang,t.role,t.roleAr)}</span></p>
-          </article>))}
-      </div>
-    </section>
-  );
-}
