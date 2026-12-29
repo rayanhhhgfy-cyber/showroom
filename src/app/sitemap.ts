@@ -6,7 +6,7 @@ const SITE_URL = "https://rayyans-showroom.vercel.app";
 /** Date the sitewide metadata/AI files last changed. Google uses lastmod
  * (and ignores changefreq/priority), so keep this honest: bump it when
  * content or metadata actually changes, not on every deploy. */
-const UPDATED = "2026-12-26";
+const UPDATED = "2026-12-29";
 const pair = (en: string, ar: string) => ({
   languages: { en: `${SITE_URL}${en}`, "ar-JO": `${SITE_URL}${ar}`, "x-default": `${SITE_URL}${en}` },
 });
