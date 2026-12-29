@@ -8,6 +8,7 @@ export function Clients() {
   return (
     <div className="clients">
       <p className="label">{t.clientsLabel}</p>
+      <p className="clients-count">{t.clientsCount}</p>
       <div className="marquee">
         <div className="mq-track">
           {[...CLIENTS, ...CLIENTS].map((c, i) => (
