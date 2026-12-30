@@ -78,6 +78,14 @@ export const metadata: Metadata = {
       "ar-JO": `${SITE_URL}/ar/web-developer-irbid`,
       "x-default": SITE_URL,
     },
+    types: {
+      "text/plain": [
+        { url: `${SITE_URL}/llms.txt`, title: "LLMs summary" },
+        { url: `${SITE_URL}/llms-full.txt`, title: "LLMs full profile" },
+        { url: `${SITE_URL}/ai.txt`, title: "AI access policy" },
+        { url: `${SITE_URL}/projects.txt`, title: "Projects plain text" },
+      ],
+    },
   },
   openGraph: {
     type: "website",

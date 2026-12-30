@@ -30,12 +30,16 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      // Machine-readable AI files stay fetchable by AI crawlers, but must
-      // not be indexed by Google: llms.txt/ai.txt were outranking the
-      // homepage itself and cannibalising its search result.
+      // Machine-readable AI files stay fetchable and indexable for AI
+      // crawlers. Only Google/Bing are told not to index them: the txt
+      // files were outranking the homepage in web search and
+      // cannibalising its result. robots.txt still allows crawling.
       ...["/llms.txt", "/llms-full.txt", "/ai.txt", "/projects.txt", "/profile.json"].map((source) => ({
         source,
-        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+        headers: [
+          { key: "X-Robots-Tag", value: "googlebot: noindex" },
+          { key: "X-Robots-Tag", value: "bingbot: noindex" },
+        ],
       })),
       {
         // Project covers and the portrait change rarely: let browsers keep them
