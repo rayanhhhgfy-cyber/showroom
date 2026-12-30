@@ -6,7 +6,7 @@ const SITE_URL = "https://rayyans-showroom.vercel.app";
 /** Date the sitewide metadata/AI files last changed. Google uses lastmod
  * (and ignores changefreq/priority), so keep this honest: bump it when
  * content or metadata actually changes, not on every deploy. */
-const UPDATED = "2026-12-29";
+const UPDATED = "2026-12-30";
 const pair = (en: string, ar: string) => ({
   languages: { en: `${SITE_URL}${en}`, "ar-JO": `${SITE_URL}${ar}`, "x-default": `${SITE_URL}${en}` },
 });
@@ -52,6 +52,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: `${SITE_URL}/${p.kind}/${p.slug}`, lastModified: UPDATED, changeFrequency: "monthly" as const, priority: 0.85, alternates: { languages: { en: `${SITE_URL}/${p.kind}/${p.slug}`, "ar-JO": `${SITE_URL}/ar/${p.kind}/${p.slug}`, "x-default": `${SITE_URL}/${p.kind}/${p.slug}` } } },
       { url: `${SITE_URL}/ar/${p.kind}/${p.slug}`, lastModified: UPDATED, changeFrequency: "monthly" as const, priority: 0.85, alternates: { languages: { en: `${SITE_URL}/${p.kind}/${p.slug}`, "ar-JO": `${SITE_URL}/ar/${p.kind}/${p.slug}`, "x-default": `${SITE_URL}/${p.kind}/${p.slug}` } } },
     ]),
+    { url: `${SITE_URL}/privacy`, lastModified: UPDATED, changeFrequency: "yearly", priority: 0.3, alternates: pair("/privacy", "/ar/privacy") },
+    { url: `${SITE_URL}/ar/privacy`, lastModified: UPDATED, changeFrequency: "yearly", priority: 0.3, alternates: pair("/privacy", "/ar/privacy") },
+    { url: `${SITE_URL}/terms`, lastModified: UPDATED, changeFrequency: "yearly", priority: 0.3, alternates: pair("/terms", "/ar/terms") },
+    { url: `${SITE_URL}/ar/terms`, lastModified: UPDATED, changeFrequency: "yearly", priority: 0.3, alternates: pair("/terms", "/ar/terms") },
     {
       url: `${SITE_URL}/ar/web-developer-irbid`,
       lastModified: UPDATED,

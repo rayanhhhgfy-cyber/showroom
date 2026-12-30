@@ -1,0 +1,12 @@
+import type { Metadata } from "next";
+import { LegalPage } from "@/components/LegalPage";
+
+export const metadata: Metadata = {
+  title: "Terms of Use",
+  description: "Terms of use for the Rayyan Aljamal portfolio site: no binding offer, no guarantee, intellectual property, trademarks, and liability.",
+  alternates: { canonical: "https://rayyans-showroom.vercel.app/terms" },
+};
+
+export default function Page() {
+  return <LegalPage kind="terms" />;
+}

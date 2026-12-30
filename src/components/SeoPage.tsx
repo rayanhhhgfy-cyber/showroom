@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LegalFooter } from "@/components/LegalFooter";
 
 const SITE_URL = "https://rayyans-showroom.vercel.app";
 
@@ -87,6 +88,7 @@ export function SeoPage(props: {
         <p>{ar ? "احكيلي شو بدك تبني، وببعتلك خطة وسعر بنفس الأسبوع. العرض مجاني، والشغل بالعربي أو الإنجليزي." : "Tell me what you are making and I will send a plan and a price the same week. The quote is free, and we can work in Arabic or English."}</p>
         <p><a href="mailto:rayanaljamal550@gmail.com">rayanaljamal550@gmail.com</a> · <a href="https://wa.me/962788809843">+962 788 809 843</a></p>
       </section>
+      <LegalFooter ar={ar} />
     </main>
   );
 }

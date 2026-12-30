@@ -5,6 +5,7 @@ import { CONTACT, SITE } from "@/data/site";
 import { Words } from "@/components/Heading";
 import { useReveal } from "@/components/SectionBuild";
 import { pick, useLang } from "@/i18n";
+import { LegalFooter } from "@/components/LegalFooter";
 
 /** Contact: the big line, his email with a copy button, his live time, and the footer. */
 export function Contact() {
@@ -74,6 +75,7 @@ export function Contact() {
           {pick(lang, SITE.version, SITE.versionAr)}
         </span>
       </div>
+      <LegalFooter ar={lang === "ar"} />
     </section>
   );
 }
