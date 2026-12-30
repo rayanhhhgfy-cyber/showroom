@@ -441,21 +441,9 @@ section.work > *, section.services > *, section.faq > *, .process .sec-head { ma
 @media(max-width:900px){.pkg-grid{grid-template-columns:1fr}.ctas{flex-wrap:wrap}.trust-bar{max-width:92vw}}
 
 /* ═══ transitions pack (2026-12-29): growing card, shrinking headline, drawn underline,
-   button to tick, gallery stretch, soft shake, tab glide, grey shapes, page slide, curtain ═══ */
-/* 10 Curtain: a dark panel lifts off the page on load, never blocks clicks */
-body::after { content: ""; position: fixed; inset: 0; z-index: 999; pointer-events: none; background: var(--ink);
-  transform: translateY(0); animation: curtain-lift .85s cubic-bezier(.7, 0, .2, 1) .15s forwards; }
-@keyframes curtain-lift { to { transform: translateY(-101%); visibility: hidden; } }
-/* 9 Page slide: content slides in on load and between pages where view transitions exist */
-main, .seo-page, .pd { position: relative; z-index: 1; animation: page-slide .55s cubic-bezier(.2, .8, .2, 1) both; }
-@keyframes page-slide { from { opacity: 0; transform: translateX(26px); } to { opacity: 1; transform: none; } }
-[dir="rtl"] main, [dir="rtl"] .seo-page, [dir="rtl"] .pd { animation-name: page-slide-rtl; }
-@keyframes page-slide-rtl { from { opacity: 0; transform: translateX(-26px); } to { opacity: 1; transform: none; } }
-@view-transition { navigation: auto; }
-::view-transition-old(root) { animation: vt-out .35s ease both; }
-::view-transition-new(root) { animation: vt-in .45s cubic-bezier(.2, .8, .2, 1) both; }
-@keyframes vt-out { to { opacity: 0; transform: translateX(-22px); } }
-@keyframes vt-in { from { opacity: 0; transform: translateX(26px); } }
+   button to tick, gallery stretch, soft shake, tab glide, grey shapes ═══ */
+/* content stays above the grey shapes */
+main, .seo-page, .pd { position: relative; z-index: 1; }
 /* 8 Grey shapes: soft grey blobs drift slowly behind everything */
 body::before { content: ""; position: fixed; inset: -12%; z-index: 0; pointer-events: none; opacity: .55;
   background:
@@ -509,7 +497,6 @@ body::before { content: ""; position: fixed; inset: -12%; z-index: 0; pointer-ev
 .lang-toggle:hover { transform: translateY(-1px); }
 .lang-toggle:active { transform: scale(.95); }
 @media (prefers-reduced-motion: reduce) {
-  body::after, body::before, main, .seo-page, .pd, .sec-title, .ct-big, .pd-title { animation: none !important; }
-  body::after { display: none; }
+  body::before, .sec-title, .ct-big, .pd-title { animation: none !important; }
   .wk-card, .case-card, .pr-card, .sv-tile, .wk-media img, .filters button, .menu a { transition: none !important; }
 }
