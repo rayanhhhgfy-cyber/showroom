@@ -4,6 +4,9 @@ export function LegalFooter({ ar = false }: { ar?: boolean }) {
   return (
     <footer className="legal-foot" dir={ar ? "rtl" : "ltr"}>
       <nav aria-label={ar ? "روابط قانونية" : "Legal links"}>
+        <a href={ar ? "/ar/services" : "/services"}>{ar ? "الخدمات" : "Services"}</a>
+        <a href={ar ? "/ar/projects" : "/projects"}>{ar ? "المشاريع" : "Projects"}</a>
+        <a href={ar ? "/ar/web-developer-jordan" : "/web-developer-jordan"}>{ar ? "مطوّر ويب في الأردن" : "Web developer in Jordan"}</a>
         <a href={ar ? "/ar/privacy" : "/privacy"}>{ar ? "سياسة الخصوصية" : "Privacy Policy"}</a>
         <a href={ar ? "/ar/terms" : "/terms"}>{ar ? "الشروط والأحكام" : "Terms of Use"}</a>
         <a href="mailto:rayanaljamal550@gmail.com">{ar ? "تواصل: rayanaljamal550@gmail.com" : "Contact: rayanaljamal550@gmail.com"}</a>

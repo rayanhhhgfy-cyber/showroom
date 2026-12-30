@@ -5,6 +5,13 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Serve modern image formats from the optimizer where the browser supports them.
   images: { formats: ["image/avif", "image/webp"] },
+  async redirects() {
+    return [
+      // Legacy indexed URL from the previous showroom: send its ranking
+      // signals to the current e-commerce service page instead of 404ing.
+      { source: "/online-stores", destination: "/services/online-store-jordan", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
@@ -23,6 +30,13 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Machine-readable AI files stay fetchable by AI crawlers, but must
+      // not be indexed by Google: llms.txt/ai.txt were outranking the
+      // homepage itself and cannibalising its search result.
+      ...["/llms.txt", "/llms-full.txt", "/ai.txt", "/projects.txt", "/profile.json"].map((source) => ({
+        source,
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      })),
       {
         // Project covers and the portrait change rarely: let browsers keep them
         // for a week instead of revalidating on every visit.

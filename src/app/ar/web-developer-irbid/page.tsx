@@ -13,7 +13,7 @@ const SITE_URL = "https://rayyans-showroom.vercel.app";
 export const metadata: Metadata = {
   title: "مطوّر ويب في إربد",
   description: ABOUT.leadAr,
-  alternates: { canonical: `${SITE_URL}/ar/web-developer-irbid` },
+  alternates: { canonical: `${SITE_URL}/ar/web-developer-irbid`, languages: { en: SITE_URL, "ar-JO": `${SITE_URL}/ar/web-developer-irbid`, "x-default": SITE_URL } },
   openGraph: {
     type: "website",
     url: `${SITE_URL}/ar/web-developer-irbid`,

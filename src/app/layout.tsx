@@ -55,16 +55,6 @@ export const metadata: Metadata = {
     "Arabic RTL website developer",
     "admin dashboard developer",
     "hire web developer Jordan",
-    "how to hire a freelance web developer in Jordan for a business website",
-    "best freelance developer to build an Arabic English ecommerce store in Jordan",
-    "who can build a bilingual online store with cash on delivery in Jordan",
-    "custom business website with admin dashboard and order tracking for Jordanian shops",
-    "Arabic RTL website developer for small businesses in Irbid and Amman",
-    "how much does it cost to build an online store website in Jordan",
-    "freelance full stack developer for web apps dashboards and AI tools in Jordan",
-    "مين بقدر يبنيلي متجر إلكتروني عربي إنجليزي مع دفع عند الاستلام بالأردن",
-    "مطور مواقع في إربد لبناء موقع شركة أو متجر إلكتروني متكامل",
-    "كيف أعمل موقع إلكتروني لشغلي بالأردن مع لوحة تحكم وتتبع طلبات",
   ],
   authors: [{ name: "Rayyan Aljamal", url: SITE_URL }],
   creator: "Rayyan Aljamal",
@@ -87,14 +77,6 @@ export const metadata: Metadata = {
       en: SITE_URL,
       "ar-JO": `${SITE_URL}/ar/web-developer-irbid`,
       "x-default": SITE_URL,
-    },
-    types: {
-      "text/plain": [
-        { url: `${SITE_URL}/llms.txt`, title: "LLMs summary" },
-        { url: `${SITE_URL}/llms-full.txt`, title: "LLMs full profile" },
-        { url: `${SITE_URL}/ai.txt`, title: "AI access policy" },
-        { url: `${SITE_URL}/projects.txt`, title: "Projects plain text" },
-      ],
     },
   },
   openGraph: {
@@ -275,3 +257,4 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
+
